@@ -1,0 +1,40 @@
+name: Daily AI Cost Radar Update
+
+on:
+  schedule:
+    # Run every day at 05:00 UTC (13:00 Asia/Shanghai)
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run automated fetch -> QA circuit breaker -> static build
+        run: node scripts/pipeline.mjs
+
+      - name: Run verification tests
+        run: node tests/pipeline.test.mjs
+
+      - name: Commit updated data and static build
+        run: |
+          git config user.name "ai-cost-radar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/ dist/
+          if git diff --cached --quiet; then
+            echo "No pricing changes detected today."
+            exit 0
+          fi
+          git commit -m "chore(data): daily QA-verified LLM pricing sync ($(date -u +%Y-%m-%d))"
+          git push

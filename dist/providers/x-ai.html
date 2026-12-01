@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+<script>
+try {
+  var savedScheme = localStorage.getItem("color-scheme");
+  if (savedScheme === "light" || savedScheme === "dark") {
+    document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+  }
+} catch (e) {}
+</script>
+  <title>xAI API Pricing (2026-11-30) — AI Cost Radar</title>
+  <meta name="description" content="Compare live xAI LLM API token pricing across 9 models. Input/output $/1M tokens, context limits, and free tiers updated 2026-11-30.">
+  <link rel="canonical" href="https://ai-cost-radar.pages.dev/providers/x-ai.html">
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f8fafc, #0b1120);
+  --surface: light-dark(#ffffff, #111827);
+  --surface-2: light-dark(#f1f5f9, #1e293b);
+  --border: light-dark(#e2e8f0, #273449);
+  --text: light-dark(#0f172a, #f1f5f9);
+  --muted: light-dark(#475569, #94a3b8);
+  --brand: light-dark(#0f766e, #2dd4bf);
+  --brand-strong: light-dark(#115e59, #5eead4);
+  --brand-soft: light-dark(#ccfbf1, #134e4a);
+  --brand-ink: light-dark(#ffffff, #042f2e);
+  --accent-amber: light-dark(#b45309, #fbbf24);
+  --accent-emerald: light-dark(#047857, #34d399);
+  --accent-rose: light-dark(#be123c, #fb7185);
+  --shadow: light-dark(0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(0, 0, 0, 0.35));
+  --radius: 12px;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  accent-color: var(--brand);
+}
+
+a {
+  color: var(--brand);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.sr-only {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.container {
+  width: min(1240px, 100% - 2rem);
+  margin-inline: auto;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 64px;
+  padding-block: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 1.08rem;
+  letter-spacing: -0.02em;
+}
+.brand:hover { text-decoration: none; }
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--brand);
+  color: var(--brand-ink);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.35rem 0.55rem;
+  border-radius: 8px;
+}
+.nav-link:hover {
+  color: var(--text);
+  background: var(--surface-2);
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 38px;
+  padding: 0.45rem 0.9rem;
+  border-radius: 9px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.btn:hover {
+  background: var(--surface-2);
+  text-decoration: none;
+}
+.btn:focus-visible, input:focus-visible, select:focus-visible, th button:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-ink);
+}
+.btn-primary:hover {
+  background: var(--brand-strong);
+  border-color: var(--brand-strong);
+}
+
+/* Two-state theme toggle icons keyed off color-scheme */
+.theme-toggle .icon-to-light { display: none; }
+.theme-toggle .icon-to-dark { display: inline-flex; align-items: center; gap: 0.35rem; }
+@media (prefers-color-scheme: dark) {
+  .theme-toggle .icon-to-dark { display: none; }
+  .theme-toggle .icon-to-light { display: inline-flex; align-items: center; gap: 0.35rem; }
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle .icon-to-dark { display: none; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle .icon-to-light { display: inline-flex; align-items: center; gap: 0.35rem; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-toggle .icon-to-light { display: none; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-toggle .icon-to-dark { display: inline-flex; align-items: center; gap: 0.35rem; }
+
+/* Hero */
+.hero {
+  padding-block: 2.2rem 1.4rem;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-strong);
+  margin-bottom: 0.85rem;
+}
+
+.dot-live {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+}
+
+h1 {
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.7rem, 3.2vw, 2.55rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.hero-sub {
+  margin: 0 0 1.35rem;
+  color: var(--muted);
+  max-width: 72ch;
+  font-size: 1.02rem;
+}
+
+/* KPI Grid */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1.8rem;
+}
+
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  box-shadow: var(--shadow);
+}
+
+.kpi-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.kpi-value {
+  font-size: 1.55rem;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  margin-top: 0.2rem;
+  letter-spacing: -0.02em;
+}
+
+.kpi-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Panels */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 1.8rem;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+.panel-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.1rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+}
+
+.panel-sub {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Calculator */
+.preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.pill {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.pill[aria-pressed="true"], .pill.active {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-ink);
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.35fr);
+  gap: 1.4rem;
+  align-items: start;
+}
+
+@media (max-width: 880px) {
+  .calc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.control-group {
+  margin-bottom: 1rem;
+}
+
+.control-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.control-val {
+  font-family: var(--font-mono);
+  color: var(--brand);
+  font-weight: 700;
+}
+
+input[type="range"] {
+  width: 100%;
+  min-height: 28px;
+  cursor: pointer;
+}
+
+/* Progressive enhancement fallback for browsers without accent-color */
+@supports not (accent-color: auto) {
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+  }
+  input[type="range"]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(to right, var(--brand) var(--progress, 50%), var(--border) var(--progress, 50%));
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    background: var(--brand);
+    margin-top: -5px;
+  }
+}
+
+.select-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 560px) {
+  .select-grid { grid-template-columns: 1fr; }
+}
+
+select, input[type="search"] {
+  width: 100%;
+  min-height: 38px;
+  padding: 0.45rem 0.65rem;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.88rem;
+  font-family: inherit;
+}
+
+.results-summary {
+  background: var(--brand-soft);
+  border: 1px solid var(--brand);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+}
+.results-summary strong {
+  color: var(--brand-strong);
+}
+
+.bar-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.bar-item {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.8rem 0.95rem;
+}
+
+.bar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.bar-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.bar-cost {
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.bar-meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+
+.bar-track {
+  height: 9px;
+  background: var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 0.55rem;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--brand);
+  transition: width 0.2s ease;
+}
+.bar-item.best .bar-fill {
+  background: var(--accent-emerald);
+}
+
+/* Directory Controls */
+.filter-bar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.4fr) minmax(170px, 0.8fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 0.9rem;
+}
+@media (max-width: 820px) {
+  .filter-bar { grid-template-columns: 1fr; }
+}
+
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.directory-meta {
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-bottom: 0.7rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Responsive & Sortable Table (following modern-web-guidance) */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(640px, 72vh);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  container-type: inline-size;
+}
+
+table.models-table {
+  width: 100%;
+  min-inline-size: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.88rem;
+}
+
+table.models-table caption {
+  text-align: left;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+table.models-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background: var(--surface-2);
+}
+
+table.models-table th,
+table.models-table td {
+  padding: 0.65rem 0.8rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: middle;
+}
+
+table.models-table th[data-type="number"],
+table.models-table td.num {
+  text-align: right;
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+
+table.models-table thead th:has(> button) {
+  padding: 0;
+}
+
+table.models-table thead th > button {
+  width: 100%;
+  min-height: 40px;
+  padding: 0.65rem 0.8rem;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+
+table.models-table thead th[data-type="number"] > button {
+  justify-content: flex-end;
+}
+
+table.models-table thead th > button:hover {
+  background: var(--border);
+}
+
+.sort-indicator {
+  font-size: 0.72rem;
+  opacity: 0.4;
+}
+th[aria-sort] .sort-indicator {
+  opacity: 1;
+  color: var(--brand);
+}
+th[aria-sort="ascending"] .sort-indicator::after { content: "▲"; }
+th[aria-sort="descending"] .sort-indicator::after { content: "▼"; }
+th:not([aria-sort]) .sort-indicator::after { content: "↕"; }
+
+table.models-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--surface);
+  font-weight: 600;
+  max-width: 290px;
+}
+
+table.models-table tbody tr:hover td,
+table.models-table tbody tr:hover th {
+  background: var(--surface-2);
+}
+
+.model-id {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-weight: 400;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.14rem 0.45rem;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  background: var(--surface-2);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+.badge.free {
+  background: var(--brand-soft);
+  color: var(--brand-strong);
+  border-color: var(--brand);
+}
+
+.btn-mini {
+  padding: 0.25rem 0.55rem;
+  min-height: 28px;
+  font-size: 0.76rem;
+  border-radius: 7px;
+}
+
+/* Container-query stacked cards on narrow containers */
+@container (width < 680px) {
+  .table-wrapper {
+    max-block-size: none;
+  }
+  table.models-table {
+    min-inline-size: 0;
+    --label-2: "Provider";
+    --label-3: "Input / 1M";
+    --label-4: "Output / 1M";
+    --label-5: "Blended / 1M";
+    --label-6: "Context";
+    --label-7: "Capabilities";
+    --label-8: "Compare";
+  }
+  table.models-table,
+  table.models-table thead,
+  table.models-table tbody,
+  table.models-table tr,
+  table.models-table th,
+  table.models-table td {
+    display: block;
+  }
+  table.models-table thead {
+    display: none;
+  }
+  table.models-table tbody tr {
+    margin: 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--surface);
+  }
+  table.models-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    max-width: none;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+  }
+  table.models-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: right;
+  }
+  table.models-table td::before {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    color: var(--muted);
+    text-align: left;
+  }
+  table.models-table td:nth-child(2)::before { content: var(--label-2); }
+  table.models-table td:nth-child(3)::before { content: var(--label-3); }
+  table.models-table td:nth-child(4)::before { content: var(--label-4); }
+  table.models-table td:nth-child(5)::before { content: var(--label-5); }
+  table.models-table td:nth-child(6)::before { content: var(--label-6); }
+  table.models-table td:nth-child(7)::before { content: var(--label-7); }
+  table.models-table td:nth-child(8)::before { content: var(--label-8); }
+}
+
+/* Provider Directory Grid & Changelog */
+.provider-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 0.85rem;
+}
+
+.provider-card {
+  display: block;
+  padding: 0.95rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+}
+.provider-card:hover {
+  border-color: var(--brand);
+  text-decoration: none;
+}
+.provider-card-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+.provider-card-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+.changelog-list {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.changelog-item {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 0.88rem;
+}
+
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+}
+.faq-list details {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  background: var(--surface-2);
+}
+.faq-list summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+.faq-list p {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.site-footer {
+  padding-block: 2rem 3rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+</style>
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">$</span>
+      <span>AI Cost Radar</span>
+    </a>
+    <nav class="header-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="../index.html#calculator">Calculator</a>
+      <a class="nav-link" href="../index.html#directory">All Models</a>
+      <a class="nav-link" href="../index.html#providers">Providers</a>
+      <a class="nav-link" href="../llms.txt">llms.txt</a>
+      <a class="btn btn-primary" href="https://openrouter.ai/" target="_blank" rel="noopener noreferrer sponsored">Test All Models via One API</a>
+      <button type="button" class="btn theme-toggle" id="theme-toggle" aria-label="Toggle color scheme">
+        <span class="icon-to-dark"><span aria-hidden="true">🌙</span><span>Dark</span></span>
+        <span class="icon-to-light"><span aria-hidden="true">☀️</span><span>Light</span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-badge"><a href="../index.html">← All Models</a> · Provider Pricing Breakdown</div>
+      <h1>xAI API Pricing (2026-11-30)</h1>
+      <p class="hero-sub">Live pricing table covering all <strong>9</strong> xAI endpoints tracked via OpenRouter (0 free, lowest paid blended $1.25/1M, max context 2M).</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>xAI Models (9)</h2>
+          <p class="panel-sub">USD per 1,000,000 tokens · <a href="../index.html#calculator">Open Interactive Monthly Cost Calculator →</a></p>
+        </div>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="prov-caption" class="table-wrapper">
+        <table class="models-table">
+          <caption id="prov-caption">xAI live API pricing (9 models)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col">Provider</th>
+              <th scope="col" data-type="number">Input / 1M</th>
+              <th scope="col" data-type="number">Output / 1M</th>
+              <th scope="col" data-type="number">Blended / 1M</th>
+              <th scope="col" data-type="number">Context</th>
+              <th scope="col">Capabilities</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-id="x-ai/grok-4.3:batch" data-provider="x-ai" data-free="0" data-ctx="1000000" data-vision="1" data-search="spacexsi: grok 4.3 (batch) x-ai/grok-4.3:batch xai">
+  <th scope="row">SpaceXSI: Grok 4.3 (batch)<span class="model-id">x-ai/grok-4.3:batch</span></th>
+  <td>xAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="1000000">1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="x-ai/grok-4.20" data-provider="x-ai" data-free="0" data-ctx="2000000" data-vision="1" data-search="spacexsi: grok 4.20 x-ai/grok-4.20 xai">
+  <th scope="row">SpaceXSI: Grok 4.20<span class="model-id">x-ai/grok-4.20</span></th>
+  <td>xAI</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="1.5625">$1.56</td>
+  <td class="num" data-value="2000000">2M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="x-ai/grok-4.20-multi-agent" data-provider="x-ai" data-free="0" data-ctx="2000000" data-vision="1" data-search="spacexsi: grok 4.20 multi-agent x-ai/grok-4.20-multi-agent xai">
+  <th scope="row">SpaceXSI: Grok 4.20 Multi-Agent<span class="model-id">x-ai/grok-4.20-multi-agent</span></th>
+  <td>xAI</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="1.5625">$1.56</td>
+  <td class="num" data-value="2000000">2M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="x-ai/grok-4.3" data-provider="x-ai" data-free="0" data-ctx="1000000" data-vision="1" data-search="spacexsi: grok 4.3 x-ai/grok-4.3 xai">
+  <th scope="row">SpaceXSI: Grok 4.3<span class="model-id">x-ai/grok-4.3</span></th>
+  <td>xAI</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="1.5625">$1.56</td>
+  <td class="num" data-value="1000000">1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="x-ai/grok-4.6:batch" data-provider="x-ai" data-free="0" data-ctx="500000" data-vision="1" data-search="spacexsi: grok 4.6 (batch) x-ai/grok-4.6:batch xai">
+  <th scope="row">SpaceXSI: Grok 4.6 (batch)<span class="model-id">x-ai/grok-4.6:batch</span></th>
+  <td>xAI</td>
+  <td class="num" data-value="1.6">$1.60</td>
+  <td class="num" data-value="4.8">$4.80</td>
+  <td class="num" data-value="2.4">$2.40</td>
+  <td class="num" data-value="500000">500K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="x-ai/grok-4.7:batch" data-provider="x-ai" data-free="0" data-ctx="500000" data-vision="1" data-search="spacexsi: grok 4.7 (batch) x-ai/grok-4.7:batch xai">
+  <th scope="row">SpaceXSI: Grok 4.7 (batch)<span class="model-id">x-ai/grok-4.7:batch</span></th>
+  <td>xAI</td>
+  <td class="num" data-value="1.6">$1.60</td>
+  <td class="num" data-value="4.8">$4.80</td>
+  <td class="num" data-value="2.4">$2.40</td>
+  <td class="num" data-value="500000">500K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="x-ai/grok-4.5" data-provider="x-ai" data-free="0" data-ctx="500000" data-vision="1" data-search="spacexsi: grok 4.5 x-ai/grok-4.5 xai">
+  <th scope="row">SpaceXSI: Grok 4.5<span class="model-id">x-ai/grok-4.5</span></th>
+  <td>xAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="6">$6.00</td>
+  <td class="num" data-value="3">$3.00</td>
+  <td class="num" data-value="500000">500K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="x-ai/grok-4.6" data-provider="x-ai" data-free="0" data-ctx="500000" data-vision="1" data-search="spacexsi: grok 4.6 x-ai/grok-4.6 xai">
+  <th scope="row">SpaceXSI: Grok 4.6<span class="model-id">x-ai/grok-4.6</span></th>
+  <td>xAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="6">$6.00</td>
+  <td class="num" data-value="3">$3.00</td>
+  <td class="num" data-value="500000">500K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="x-ai/grok-4.7" data-provider="x-ai" data-free="0" data-ctx="500000" data-vision="1" data-search="spacexsi: grok 4.7 x-ai/grok-4.7 xai">
+  <th scope="row">SpaceXSI: Grok 4.7<span class="model-id">x-ai/grok-4.7</span></th>
+  <td>xAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="6">$6.00</td>
+  <td class="num" data-value="3">$3.00</td>
+  <td class="num" data-value="500000">500K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>AI Cost Radar · Updated 2026-11-30</div>
+      <div><a href="../index.html">Back to Calculator</a> · <a href="../llms.txt">llms.txt</a></div>
+    </div>
+  </footer>
+  <script>
+(function initThemeToggle() {
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  const btn = document.getElementById('theme-toggle');
+  if (!meta || !btn) return;
+  const media = window.matchMedia('(prefers-color-scheme: dark)');
+
+  function getStored() {
+    try { return localStorage.getItem('color-scheme'); } catch { return null; }
+  }
+  function getSystem() {
+    return media.matches ? 'dark' : 'light';
+  }
+  function applyScheme(value) {
+    meta.content = value === 'light' || value === 'dark' ? value : 'light dark';
+  }
+
+  btn.addEventListener('click', () => {
+    const stored = getStored();
+    const rendered = stored === 'light' || stored === 'dark' ? stored : getSystem();
+    const target = rendered === 'dark' ? 'light' : 'dark';
+    const sys = getSystem();
+    try {
+      if (target === sys) {
+        localStorage.removeItem('color-scheme');
+        applyScheme('light dark');
+      } else {
+        localStorage.setItem('color-scheme', target);
+        applyScheme(target);
+      }
+    } catch {
+      applyScheme(target);
+    }
+  });
+
+  window.addEventListener('storage', (e) => {
+    if (e.key === 'color-scheme') applyScheme(e.newValue);
+  });
+})();</script>
+</body>
+</html>

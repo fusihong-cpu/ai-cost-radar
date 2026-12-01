@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ai-cost-radar.pages.dev/sitemap.xml

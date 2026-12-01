@@ -1,0 +1,1958 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+<script>
+try {
+  var savedScheme = localStorage.getItem("color-scheme");
+  if (savedScheme === "light" || savedScheme === "dark") {
+    document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+  }
+} catch (e) {}
+</script>
+  <title>OpenAI API Pricing (2026-11-30) — AI Cost Radar</title>
+  <meta name="description" content="Compare live OpenAI LLM API token pricing across 106 models. Input/output $/1M tokens, context limits, and free tiers updated 2026-11-30.">
+  <link rel="canonical" href="https://ai-cost-radar.pages.dev/providers/openai.html">
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f8fafc, #0b1120);
+  --surface: light-dark(#ffffff, #111827);
+  --surface-2: light-dark(#f1f5f9, #1e293b);
+  --border: light-dark(#e2e8f0, #273449);
+  --text: light-dark(#0f172a, #f1f5f9);
+  --muted: light-dark(#475569, #94a3b8);
+  --brand: light-dark(#0f766e, #2dd4bf);
+  --brand-strong: light-dark(#115e59, #5eead4);
+  --brand-soft: light-dark(#ccfbf1, #134e4a);
+  --brand-ink: light-dark(#ffffff, #042f2e);
+  --accent-amber: light-dark(#b45309, #fbbf24);
+  --accent-emerald: light-dark(#047857, #34d399);
+  --accent-rose: light-dark(#be123c, #fb7185);
+  --shadow: light-dark(0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(0, 0, 0, 0.35));
+  --radius: 12px;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  accent-color: var(--brand);
+}
+
+a {
+  color: var(--brand);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.sr-only {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.container {
+  width: min(1240px, 100% - 2rem);
+  margin-inline: auto;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 64px;
+  padding-block: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 1.08rem;
+  letter-spacing: -0.02em;
+}
+.brand:hover { text-decoration: none; }
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--brand);
+  color: var(--brand-ink);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.35rem 0.55rem;
+  border-radius: 8px;
+}
+.nav-link:hover {
+  color: var(--text);
+  background: var(--surface-2);
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 38px;
+  padding: 0.45rem 0.9rem;
+  border-radius: 9px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.btn:hover {
+  background: var(--surface-2);
+  text-decoration: none;
+}
+.btn:focus-visible, input:focus-visible, select:focus-visible, th button:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-ink);
+}
+.btn-primary:hover {
+  background: var(--brand-strong);
+  border-color: var(--brand-strong);
+}
+
+/* Two-state theme toggle icons keyed off color-scheme */
+.theme-toggle .icon-to-light { display: none; }
+.theme-toggle .icon-to-dark { display: inline-flex; align-items: center; gap: 0.35rem; }
+@media (prefers-color-scheme: dark) {
+  .theme-toggle .icon-to-dark { display: none; }
+  .theme-toggle .icon-to-light { display: inline-flex; align-items: center; gap: 0.35rem; }
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle .icon-to-dark { display: none; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle .icon-to-light { display: inline-flex; align-items: center; gap: 0.35rem; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-toggle .icon-to-light { display: none; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-toggle .icon-to-dark { display: inline-flex; align-items: center; gap: 0.35rem; }
+
+/* Hero */
+.hero {
+  padding-block: 2.2rem 1.4rem;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-strong);
+  margin-bottom: 0.85rem;
+}
+
+.dot-live {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+}
+
+h1 {
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.7rem, 3.2vw, 2.55rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.hero-sub {
+  margin: 0 0 1.35rem;
+  color: var(--muted);
+  max-width: 72ch;
+  font-size: 1.02rem;
+}
+
+/* KPI Grid */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1.8rem;
+}
+
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  box-shadow: var(--shadow);
+}
+
+.kpi-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.kpi-value {
+  font-size: 1.55rem;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  margin-top: 0.2rem;
+  letter-spacing: -0.02em;
+}
+
+.kpi-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Panels */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 1.8rem;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+.panel-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.1rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+}
+
+.panel-sub {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Calculator */
+.preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.pill {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.pill[aria-pressed="true"], .pill.active {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-ink);
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.35fr);
+  gap: 1.4rem;
+  align-items: start;
+}
+
+@media (max-width: 880px) {
+  .calc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.control-group {
+  margin-bottom: 1rem;
+}
+
+.control-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.control-val {
+  font-family: var(--font-mono);
+  color: var(--brand);
+  font-weight: 700;
+}
+
+input[type="range"] {
+  width: 100%;
+  min-height: 28px;
+  cursor: pointer;
+}
+
+/* Progressive enhancement fallback for browsers without accent-color */
+@supports not (accent-color: auto) {
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+  }
+  input[type="range"]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(to right, var(--brand) var(--progress, 50%), var(--border) var(--progress, 50%));
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    background: var(--brand);
+    margin-top: -5px;
+  }
+}
+
+.select-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 560px) {
+  .select-grid { grid-template-columns: 1fr; }
+}
+
+select, input[type="search"] {
+  width: 100%;
+  min-height: 38px;
+  padding: 0.45rem 0.65rem;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.88rem;
+  font-family: inherit;
+}
+
+.results-summary {
+  background: var(--brand-soft);
+  border: 1px solid var(--brand);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+}
+.results-summary strong {
+  color: var(--brand-strong);
+}
+
+.bar-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.bar-item {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.8rem 0.95rem;
+}
+
+.bar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.bar-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.bar-cost {
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.bar-meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+
+.bar-track {
+  height: 9px;
+  background: var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 0.55rem;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--brand);
+  transition: width 0.2s ease;
+}
+.bar-item.best .bar-fill {
+  background: var(--accent-emerald);
+}
+
+/* Directory Controls */
+.filter-bar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.4fr) minmax(170px, 0.8fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 0.9rem;
+}
+@media (max-width: 820px) {
+  .filter-bar { grid-template-columns: 1fr; }
+}
+
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.directory-meta {
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-bottom: 0.7rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Responsive & Sortable Table (following modern-web-guidance) */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(640px, 72vh);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  container-type: inline-size;
+}
+
+table.models-table {
+  width: 100%;
+  min-inline-size: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.88rem;
+}
+
+table.models-table caption {
+  text-align: left;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+table.models-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background: var(--surface-2);
+}
+
+table.models-table th,
+table.models-table td {
+  padding: 0.65rem 0.8rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: middle;
+}
+
+table.models-table th[data-type="number"],
+table.models-table td.num {
+  text-align: right;
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+
+table.models-table thead th:has(> button) {
+  padding: 0;
+}
+
+table.models-table thead th > button {
+  width: 100%;
+  min-height: 40px;
+  padding: 0.65rem 0.8rem;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+
+table.models-table thead th[data-type="number"] > button {
+  justify-content: flex-end;
+}
+
+table.models-table thead th > button:hover {
+  background: var(--border);
+}
+
+.sort-indicator {
+  font-size: 0.72rem;
+  opacity: 0.4;
+}
+th[aria-sort] .sort-indicator {
+  opacity: 1;
+  color: var(--brand);
+}
+th[aria-sort="ascending"] .sort-indicator::after { content: "▲"; }
+th[aria-sort="descending"] .sort-indicator::after { content: "▼"; }
+th:not([aria-sort]) .sort-indicator::after { content: "↕"; }
+
+table.models-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--surface);
+  font-weight: 600;
+  max-width: 290px;
+}
+
+table.models-table tbody tr:hover td,
+table.models-table tbody tr:hover th {
+  background: var(--surface-2);
+}
+
+.model-id {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-weight: 400;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.14rem 0.45rem;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  background: var(--surface-2);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+.badge.free {
+  background: var(--brand-soft);
+  color: var(--brand-strong);
+  border-color: var(--brand);
+}
+
+.btn-mini {
+  padding: 0.25rem 0.55rem;
+  min-height: 28px;
+  font-size: 0.76rem;
+  border-radius: 7px;
+}
+
+/* Container-query stacked cards on narrow containers */
+@container (width < 680px) {
+  .table-wrapper {
+    max-block-size: none;
+  }
+  table.models-table {
+    min-inline-size: 0;
+    --label-2: "Provider";
+    --label-3: "Input / 1M";
+    --label-4: "Output / 1M";
+    --label-5: "Blended / 1M";
+    --label-6: "Context";
+    --label-7: "Capabilities";
+    --label-8: "Compare";
+  }
+  table.models-table,
+  table.models-table thead,
+  table.models-table tbody,
+  table.models-table tr,
+  table.models-table th,
+  table.models-table td {
+    display: block;
+  }
+  table.models-table thead {
+    display: none;
+  }
+  table.models-table tbody tr {
+    margin: 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--surface);
+  }
+  table.models-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    max-width: none;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+  }
+  table.models-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: right;
+  }
+  table.models-table td::before {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    color: var(--muted);
+    text-align: left;
+  }
+  table.models-table td:nth-child(2)::before { content: var(--label-2); }
+  table.models-table td:nth-child(3)::before { content: var(--label-3); }
+  table.models-table td:nth-child(4)::before { content: var(--label-4); }
+  table.models-table td:nth-child(5)::before { content: var(--label-5); }
+  table.models-table td:nth-child(6)::before { content: var(--label-6); }
+  table.models-table td:nth-child(7)::before { content: var(--label-7); }
+  table.models-table td:nth-child(8)::before { content: var(--label-8); }
+}
+
+/* Provider Directory Grid & Changelog */
+.provider-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 0.85rem;
+}
+
+.provider-card {
+  display: block;
+  padding: 0.95rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+}
+.provider-card:hover {
+  border-color: var(--brand);
+  text-decoration: none;
+}
+.provider-card-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+.provider-card-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+.changelog-list {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.changelog-item {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 0.88rem;
+}
+
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+}
+.faq-list details {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  background: var(--surface-2);
+}
+.faq-list summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+.faq-list p {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.site-footer {
+  padding-block: 2rem 3rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+</style>
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">$</span>
+      <span>AI Cost Radar</span>
+    </a>
+    <nav class="header-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="../index.html#calculator">Calculator</a>
+      <a class="nav-link" href="../index.html#directory">All Models</a>
+      <a class="nav-link" href="../index.html#providers">Providers</a>
+      <a class="nav-link" href="../llms.txt">llms.txt</a>
+      <a class="btn btn-primary" href="https://openrouter.ai/" target="_blank" rel="noopener noreferrer sponsored">Test All Models via One API</a>
+      <button type="button" class="btn theme-toggle" id="theme-toggle" aria-label="Toggle color scheme">
+        <span class="icon-to-dark"><span aria-hidden="true">🌙</span><span>Dark</span></span>
+        <span class="icon-to-light"><span aria-hidden="true">☀️</span><span>Light</span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-badge"><a href="../index.html">← All Models</a> · Provider Pricing Breakdown</div>
+      <h1>OpenAI API Pricing (2026-11-30)</h1>
+      <p class="hero-sub">Live pricing table covering all <strong>106</strong> OpenAI endpoints tracked via OpenRouter (0 free, lowest paid blended $0.046/1M, max context 1.1M).</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>OpenAI Models (106)</h2>
+          <p class="panel-sub">USD per 1,000,000 tokens · <a href="../index.html#calculator">Open Interactive Monthly Cost Calculator →</a></p>
+        </div>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="prov-caption" class="table-wrapper">
+        <table class="models-table">
+          <caption id="prov-caption">OpenAI live API pricing (106 models)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col">Provider</th>
+              <th scope="col" data-type="number">Input / 1M</th>
+              <th scope="col" data-type="number">Output / 1M</th>
+              <th scope="col" data-type="number">Blended / 1M</th>
+              <th scope="col" data-type="number">Context</th>
+              <th scope="col">Capabilities</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-id="openai/gpt-oss-20b:batch" data-provider="openai" data-free="0" data-ctx="131072" data-vision="0" data-search="openai: gpt-oss-20b (batch) openai/gpt-oss-20b:batch openai">
+  <th scope="row">OpenAI: gpt-oss-20b (batch)<span class="model-id">openai/gpt-oss-20b:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.024">$0.024</td>
+  <td class="num" data-value="0.112">$0.112</td>
+  <td class="num" data-value="0.046">$0.046</td>
+  <td class="num" data-value="131072">131K</td>
+  <td><span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-oss-120b:batch" data-provider="openai" data-free="0" data-ctx="131072" data-vision="0" data-search="openai: gpt-oss-120b (batch) openai/gpt-oss-120b:batch openai">
+  <th scope="row">OpenAI: gpt-oss-120b (batch)<span class="model-id">openai/gpt-oss-120b:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.0296">$0.030</td>
+  <td class="num" data-value="0.136">$0.136</td>
+  <td class="num" data-value="0.0562">$0.056</td>
+  <td class="num" data-value="131072">131K</td>
+  <td><span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5-nano:batch" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 nano (batch) openai/gpt-5-nano:batch openai">
+  <th scope="row">OpenAI: GPT-5 Nano (batch)<span class="model-id">openai/gpt-5-nano:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.025">$0.025</td>
+  <td class="num" data-value="0.2">$0.200</td>
+  <td class="num" data-value="0.0688">$0.069</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4.1-nano:batch" data-provider="openai" data-free="0" data-ctx="1047576" data-vision="1" data-search="openai: gpt-4.1 nano (batch) openai/gpt-4.1-nano:batch openai">
+  <th scope="row">OpenAI: GPT-4.1 Nano (batch)<span class="model-id">openai/gpt-4.1-nano:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.05">$0.050</td>
+  <td class="num" data-value="0.2">$0.200</td>
+  <td class="num" data-value="0.0875">$0.087</td>
+  <td class="num" data-value="1047576">1.0M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-luna-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 luna pro (batch) openai/gpt-6-luna-pro:batch openai">
+  <th scope="row">OpenAI: GPT-6 Luna Pro (batch)<span class="model-id">openai/gpt-6-luna-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.05">$0.050</td>
+  <td class="num" data-value="0.25">$0.250</td>
+  <td class="num" data-value="0.1">$0.100</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-luna:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 luna (batch) openai/gpt-6-luna:batch openai">
+  <th scope="row">OpenAI: GPT-6 Luna (batch)<span class="model-id">openai/gpt-6-luna:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.05">$0.050</td>
+  <td class="num" data-value="0.25">$0.250</td>
+  <td class="num" data-value="0.1">$0.100</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-oss-120b" data-provider="openai" data-free="0" data-ctx="131072" data-vision="0" data-search="openai: gpt-oss-120b openai/gpt-oss-120b openai">
+  <th scope="row">OpenAI: gpt-oss-120b<span class="model-id">openai/gpt-oss-120b</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.05">$0.050</td>
+  <td class="num" data-value="0.25">$0.250</td>
+  <td class="num" data-value="0.1">$0.100</td>
+  <td class="num" data-value="131072">131K</td>
+  <td><span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4o-mini:batch" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-4o-mini (batch) openai/gpt-4o-mini:batch openai">
+  <th scope="row">OpenAI: GPT-4o-mini (batch)<span class="model-id">openai/gpt-4o-mini:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.075">$0.075</td>
+  <td class="num" data-value="0.3">$0.300</td>
+  <td class="num" data-value="0.1312">$0.131</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-oss-20b" data-provider="openai" data-free="0" data-ctx="131072" data-vision="0" data-search="openai: gpt-oss-20b openai/gpt-oss-20b openai">
+  <th scope="row">OpenAI: gpt-oss-20b<span class="model-id">openai/gpt-oss-20b</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.075">$0.075</td>
+  <td class="num" data-value="0.3">$0.300</td>
+  <td class="num" data-value="0.1312">$0.131</td>
+  <td class="num" data-value="131072">131K</td>
+  <td><span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-oss-safeguard-20b" data-provider="openai" data-free="0" data-ctx="131072" data-vision="0" data-search="openai: gpt-oss-safeguard-20b openai/gpt-oss-safeguard-20b openai">
+  <th scope="row">OpenAI: gpt-oss-safeguard-20b<span class="model-id">openai/gpt-oss-safeguard-20b</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.075">$0.075</td>
+  <td class="num" data-value="0.3">$0.300</td>
+  <td class="num" data-value="0.1312">$0.131</td>
+  <td class="num" data-value="131072">131K</td>
+  <td><span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5-nano" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 nano openai/gpt-5-nano openai">
+  <th scope="row">OpenAI: GPT-5 Nano<span class="model-id">openai/gpt-5-nano</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.05">$0.050</td>
+  <td class="num" data-value="0.4">$0.400</td>
+  <td class="num" data-value="0.1375">$0.138</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4.1-nano" data-provider="openai" data-free="0" data-ctx="1047576" data-vision="1" data-search="openai: gpt-4.1 nano openai/gpt-4.1-nano openai">
+  <th scope="row">OpenAI: GPT-4.1 Nano<span class="model-id">openai/gpt-4.1-nano</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.1">$0.100</td>
+  <td class="num" data-value="0.4">$0.400</td>
+  <td class="num" data-value="0.175">$0.175</td>
+  <td class="num" data-value="1047576">1.0M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-luna" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 luna openai/gpt-6-luna openai">
+  <th scope="row">OpenAI: GPT-6 Luna<span class="model-id">openai/gpt-6-luna</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.1">$0.100</td>
+  <td class="num" data-value="0.5">$0.500</td>
+  <td class="num" data-value="0.2">$0.200</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-luna-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 luna pro openai/gpt-6-luna-pro openai">
+  <th scope="row">OpenAI: GPT-6 Luna Pro<span class="model-id">openai/gpt-6-luna-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.1">$0.100</td>
+  <td class="num" data-value="0.5">$0.500</td>
+  <td class="num" data-value="0.2">$0.200</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-luna-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 luna pro (batch) openai/gpt-5.6-luna-pro:batch openai">
+  <th scope="row">OpenAI: GPT-5.6 Luna Pro (batch)<span class="model-id">openai/gpt-5.6-luna-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.1">$0.100</td>
+  <td class="num" data-value="0.6">$0.600</td>
+  <td class="num" data-value="0.225">$0.225</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-luna:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 luna (batch) openai/gpt-5.6-luna:batch openai">
+  <th scope="row">OpenAI: GPT-5.6 Luna (batch)<span class="model-id">openai/gpt-5.6-luna:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.1">$0.100</td>
+  <td class="num" data-value="0.6">$0.600</td>
+  <td class="num" data-value="0.225">$0.225</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.4-nano:batch" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.4 nano (batch) openai/gpt-5.4-nano:batch openai">
+  <th scope="row">OpenAI: GPT-5.4 Nano (batch)<span class="model-id">openai/gpt-5.4-nano:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.1">$0.100</td>
+  <td class="num" data-value="0.625">$0.625</td>
+  <td class="num" data-value="0.2313">$0.231</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4o-mini" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-4o-mini openai/gpt-4o-mini openai">
+  <th scope="row">OpenAI: GPT-4o-mini<span class="model-id">openai/gpt-4o-mini</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.15">$0.150</td>
+  <td class="num" data-value="0.6">$0.600</td>
+  <td class="num" data-value="0.2625">$0.263</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4o-mini-2024-07-18" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-4o-mini (2024-07-18) openai/gpt-4o-mini-2024-07-18 openai">
+  <th scope="row">OpenAI: GPT-4o-mini (2024-07-18)<span class="model-id">openai/gpt-4o-mini-2024-07-18</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.15">$0.150</td>
+  <td class="num" data-value="0.6">$0.600</td>
+  <td class="num" data-value="0.2625">$0.263</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5-mini:batch" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 mini (batch) openai/gpt-5-mini:batch openai">
+  <th scope="row">OpenAI: GPT-5 Mini (batch)<span class="model-id">openai/gpt-5-mini:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.125">$0.125</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="0.3438">$0.344</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4.1-mini:batch" data-provider="openai" data-free="0" data-ctx="1047576" data-vision="1" data-search="openai: gpt-4.1 mini (batch) openai/gpt-4.1-mini:batch openai">
+  <th scope="row">OpenAI: GPT-4.1 Mini (batch)<span class="model-id">openai/gpt-4.1-mini:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.2">$0.200</td>
+  <td class="num" data-value="0.8">$0.800</td>
+  <td class="num" data-value="0.35">$0.350</td>
+  <td class="num" data-value="1047576">1.0M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-luna" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 luna openai/gpt-5.6-luna openai">
+  <th scope="row">OpenAI: GPT-5.6 Luna<span class="model-id">openai/gpt-5.6-luna</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.2">$0.200</td>
+  <td class="num" data-value="1.2">$1.20</td>
+  <td class="num" data-value="0.45">$0.450</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-luna-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 luna pro openai/gpt-5.6-luna-pro openai">
+  <th scope="row">OpenAI: GPT-5.6 Luna Pro<span class="model-id">openai/gpt-5.6-luna-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.2">$0.200</td>
+  <td class="num" data-value="1.2">$1.20</td>
+  <td class="num" data-value="0.45">$0.450</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.4-nano" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.4 nano openai/gpt-5.4-nano openai">
+  <th scope="row">OpenAI: GPT-5.4 Nano<span class="model-id">openai/gpt-5.4-nano</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.2">$0.200</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="0.4625">$0.463</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5-mini" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 mini openai/gpt-5-mini openai">
+  <th scope="row">OpenAI: GPT-5 Mini<span class="model-id">openai/gpt-5-mini</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.25">$0.250</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="0.6875">$0.688</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.1-codex-mini" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.1-codex-mini openai/gpt-5.1-codex-mini openai">
+  <th scope="row">OpenAI: GPT-5.1-Codex-Mini<span class="model-id">openai/gpt-5.1-codex-mini</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.25">$0.250</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="0.6875">$0.688</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4.1-mini" data-provider="openai" data-free="0" data-ctx="1047576" data-vision="1" data-search="openai: gpt-4.1 mini openai/gpt-4.1-mini openai">
+  <th scope="row">OpenAI: GPT-4.1 Mini<span class="model-id">openai/gpt-4.1-mini</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.4">$0.400</td>
+  <td class="num" data-value="1.6">$1.60</td>
+  <td class="num" data-value="0.7">$0.700</td>
+  <td class="num" data-value="1047576">1.0M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.4-mini:batch" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.4 mini (batch) openai/gpt-5.4-mini:batch openai">
+  <th scope="row">OpenAI: GPT-5.4 Mini (batch)<span class="model-id">openai/gpt-5.4-mini:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.375">$0.375</td>
+  <td class="num" data-value="2.25">$2.25</td>
+  <td class="num" data-value="0.8438">$0.844</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/o3-mini:batch" data-provider="openai" data-free="0" data-ctx="200000" data-vision="0" data-search="openai: o3 mini (batch) openai/o3-mini:batch openai">
+  <th scope="row">OpenAI: o3 Mini (batch)<span class="model-id">openai/o3-mini:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.55">$0.550</td>
+  <td class="num" data-value="2.2">$2.20</td>
+  <td class="num" data-value="0.9625">$0.963</td>
+  <td class="num" data-value="200000">200K</td>
+  <td><span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/o4-mini:batch" data-provider="openai" data-free="0" data-ctx="200000" data-vision="1" data-search="openai: o4 mini (batch) openai/o4-mini:batch openai">
+  <th scope="row">OpenAI: o4 Mini (batch)<span class="model-id">openai/o4-mini:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.55">$0.550</td>
+  <td class="num" data-value="2.2">$2.20</td>
+  <td class="num" data-value="0.9625">$0.963</td>
+  <td class="num" data-value="200000">200K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.1-terra-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.1 terra pro (batch) openai/gpt-6.1-terra-pro:batch openai">
+  <th scope="row">OpenAI: GPT-6.1 Terra Pro (batch)<span class="model-id">openai/gpt-6.1-terra-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.5">$0.500</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.1-terra:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.1 terra (batch) openai/gpt-6.1-terra:batch openai">
+  <th scope="row">OpenAI: GPT-6.1 Terra (batch)<span class="model-id">openai/gpt-6.1-terra:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.5">$0.500</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-audio-mini" data-provider="openai" data-free="0" data-ctx="128000" data-vision="0" data-search="openai: gpt audio mini openai/gpt-audio-mini openai">
+  <th scope="row">OpenAI: GPT Audio Mini<span class="model-id">openai/gpt-audio-mini</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.6">$0.600</td>
+  <td class="num" data-value="2.4">$2.40</td>
+  <td class="num" data-value="1.05">$1.05</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-3.5-turbo-0613" data-provider="openai" data-free="0" data-ctx="4095" data-vision="0" data-search="openai: gpt-3.5 turbo (older v0613) openai/gpt-3.5-turbo-0613 openai">
+  <th scope="row">OpenAI: GPT-3.5 Turbo (older v0613)<span class="model-id">openai/gpt-3.5-turbo-0613</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="4095">4K</td>
+  <td><span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.4-mini" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.4 mini openai/gpt-5.4-mini openai">
+  <th scope="row">OpenAI: GPT-5.4 Mini<span class="model-id">openai/gpt-5.4-mini</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.75">$0.750</td>
+  <td class="num" data-value="4.5">$4.50</td>
+  <td class="num" data-value="1.6875">$1.69</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5:batch" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 (batch) openai/gpt-5:batch openai">
+  <th scope="row">OpenAI: GPT-5 (batch)<span class="model-id">openai/gpt-5:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.625">$0.625</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="1.7188">$1.72</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.1:batch" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.1 (batch) openai/gpt-5.1:batch openai">
+  <th scope="row">OpenAI: GPT-5.1 (batch)<span class="model-id">openai/gpt-5.1:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.625">$0.625</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="1.7188">$1.72</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4.1:batch" data-provider="openai" data-free="0" data-ctx="1047576" data-vision="1" data-search="openai: gpt-4.1 (batch) openai/gpt-4.1:batch openai">
+  <th scope="row">OpenAI: GPT-4.1 (batch)<span class="model-id">openai/gpt-4.1:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1.75">$1.75</td>
+  <td class="num" data-value="1047576">1.0M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/o3:batch" data-provider="openai" data-free="0" data-ctx="200000" data-vision="1" data-search="openai: o3 (batch) openai/o3:batch openai">
+  <th scope="row">OpenAI: o3 (batch)<span class="model-id">openai/o3:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1.75">$1.75</td>
+  <td class="num" data-value="200000">200K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-sol-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 sol pro (batch) openai/gpt-6-sol-pro:batch openai">
+  <th scope="row">OpenAI: GPT-6 Sol Pro (batch)<span class="model-id">openai/gpt-6-sol-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-sol:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 sol (batch) openai/gpt-6-sol:batch openai">
+  <th scope="row">OpenAI: GPT-6 Sol (batch)<span class="model-id">openai/gpt-6-sol:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.1-sol-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.1 sol pro (batch) openai/gpt-6.1-sol-pro:batch openai">
+  <th scope="row">OpenAI: GPT-6.1 Sol Pro (batch)<span class="model-id">openai/gpt-6.1-sol-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.1-sol:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.1 sol (batch) openai/gpt-6.1-sol:batch openai">
+  <th scope="row">OpenAI: GPT-6.1 Sol (batch)<span class="model-id">openai/gpt-6.1-sol:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.1-terra" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.1 terra openai/gpt-6.1-terra openai">
+  <th scope="row">OpenAI: GPT-6.1 Terra<span class="model-id">openai/gpt-6.1-terra</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.1-terra-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.1 terra pro openai/gpt-6.1-terra-pro openai">
+  <th scope="row">OpenAI: GPT-6.1 Terra Pro<span class="model-id">openai/gpt-6.1-terra-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.2-sol-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.2 sol pro (batch) openai/gpt-6.2-sol-pro:batch openai">
+  <th scope="row">OpenAI: GPT-6.2 Sol Pro (batch)<span class="model-id">openai/gpt-6.2-sol-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.2-sol:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.2 sol (batch) openai/gpt-6.2-sol:batch openai">
+  <th scope="row">OpenAI: GPT-6.2 Sol (batch)<span class="model-id">openai/gpt-6.2-sol:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4o:batch" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-4o (batch) openai/gpt-4o:batch openai">
+  <th scope="row">OpenAI: GPT-4o (batch)<span class="model-id">openai/gpt-4o:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="2.1875">$2.19</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-terra-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 terra pro (batch) openai/gpt-5.6-terra-pro:batch openai">
+  <th scope="row">OpenAI: GPT-5.6 Terra Pro (batch)<span class="model-id">openai/gpt-5.6-terra-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="6">$6.00</td>
+  <td class="num" data-value="2.25">$2.25</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-terra:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 terra (batch) openai/gpt-5.6-terra:batch openai">
+  <th scope="row">OpenAI: GPT-5.6 Terra (batch)<span class="model-id">openai/gpt-5.6-terra:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1">$1.00</td>
+  <td class="num" data-value="6">$6.00</td>
+  <td class="num" data-value="2.25">$2.25</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5-image-mini" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 image mini openai/gpt-5-image-mini openai">
+  <th scope="row">OpenAI: GPT-5 Image Mini<span class="model-id">openai/gpt-5-image-mini</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="2.375">$2.38</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.2:batch" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.2 (batch) openai/gpt-5.2:batch openai">
+  <th scope="row">OpenAI: GPT-5.2 (batch)<span class="model-id">openai/gpt-5.2:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="0.875">$0.875</td>
+  <td class="num" data-value="7">$7.00</td>
+  <td class="num" data-value="2.4063">$2.41</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.4:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.4 (batch) openai/gpt-5.4:batch openai">
+  <th scope="row">OpenAI: GPT-5.4 (batch)<span class="model-id">openai/gpt-5.4:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="7.5">$7.50</td>
+  <td class="num" data-value="2.8125">$2.81</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-3.5-turbo-16k" data-provider="openai" data-free="0" data-ctx="16385" data-vision="0" data-search="openai: gpt-3.5 turbo 16k openai/gpt-3.5-turbo-16k openai">
+  <th scope="row">OpenAI: GPT-3.5 Turbo 16k<span class="model-id">openai/gpt-3.5-turbo-16k</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="3">$3.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="3.25">$3.25</td>
+  <td class="num" data-value="16385">16K</td>
+  <td><span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 openai/gpt-5 openai">
+  <th scope="row">OpenAI: GPT-5<span class="model-id">openai/gpt-5</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="3.4375">$3.44</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.1" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.1 openai/gpt-5.1 openai">
+  <th scope="row">OpenAI: GPT-5.1<span class="model-id">openai/gpt-5.1</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="3.4375">$3.44</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.1-codex" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.1-codex openai/gpt-5.1-codex openai">
+  <th scope="row">OpenAI: GPT-5.1-Codex<span class="model-id">openai/gpt-5.1-codex</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="3.4375">$3.44</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.1-codex-max" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.1-codex-max openai/gpt-5.1-codex-max openai">
+  <th scope="row">OpenAI: GPT-5.1-Codex-Max<span class="model-id">openai/gpt-5.1-codex-max</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.25">$1.25</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="3.4375">$3.44</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4.1" data-provider="openai" data-free="0" data-ctx="1047576" data-vision="1" data-search="openai: gpt-4.1 openai/gpt-4.1 openai">
+  <th scope="row">OpenAI: GPT-4.1<span class="model-id">openai/gpt-4.1</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="8">$8.00</td>
+  <td class="num" data-value="3.5">$3.50</td>
+  <td class="num" data-value="1047576">1.0M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/o3" data-provider="openai" data-free="0" data-ctx="200000" data-vision="1" data-search="openai: o3 openai/o3 openai">
+  <th scope="row">OpenAI: o3<span class="model-id">openai/o3</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="8">$8.00</td>
+  <td class="num" data-value="3.5">$3.50</td>
+  <td class="num" data-value="200000">200K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-sol-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 sol pro (batch) openai/gpt-5.6-sol-pro:batch openai">
+  <th scope="row">OpenAI: GPT-5.6 Sol Pro (batch)<span class="model-id">openai/gpt-5.6-sol-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-sol:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 sol (batch) openai/gpt-5.6-sol:batch openai">
+  <th scope="row">OpenAI: GPT-5.6 Sol (batch)<span class="model-id">openai/gpt-5.6-sol:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-sol" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 sol openai/gpt-6-sol openai">
+  <th scope="row">OpenAI: GPT-6 Sol<span class="model-id">openai/gpt-6-sol</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-sol-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 sol pro openai/gpt-6-sol-pro openai">
+  <th scope="row">OpenAI: GPT-6 Sol Pro<span class="model-id">openai/gpt-6-sol-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.1-sol" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.1 sol openai/gpt-6.1-sol openai">
+  <th scope="row">OpenAI: GPT-6.1 Sol<span class="model-id">openai/gpt-6.1-sol</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.1-sol-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.1 sol pro openai/gpt-6.1-sol-pro openai">
+  <th scope="row">OpenAI: GPT-6.1 Sol Pro<span class="model-id">openai/gpt-6.1-sol-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.2-sol" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.2 sol openai/gpt-6.2-sol openai">
+  <th scope="row">OpenAI: GPT-6.2 Sol<span class="model-id">openai/gpt-6.2-sol</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.2-sol-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.2 sol pro openai/gpt-6.2-sol-pro openai">
+  <th scope="row">OpenAI: GPT-6.2 Sol Pro<span class="model-id">openai/gpt-6.2-sol-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4o" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-4o openai/gpt-4o openai">
+  <th scope="row">OpenAI: GPT-4o<span class="model-id">openai/gpt-4o</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4.375">$4.38</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4o-2024-08-06" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-4o (2024-08-06) openai/gpt-4o-2024-08-06 openai">
+  <th scope="row">OpenAI: GPT-4o (2024-08-06)<span class="model-id">openai/gpt-4o-2024-08-06</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4.375">$4.38</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4o-2024-11-20" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-4o (2024-11-20) openai/gpt-4o-2024-11-20 openai">
+  <th scope="row">OpenAI: GPT-4o (2024-11-20)<span class="model-id">openai/gpt-4o-2024-11-20</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4.375">$4.38</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-audio" data-provider="openai" data-free="0" data-ctx="128000" data-vision="0" data-search="openai: gpt audio openai/gpt-audio openai">
+  <th scope="row">OpenAI: GPT Audio<span class="model-id">openai/gpt-audio</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="4.375">$4.38</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-terra" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 terra openai/gpt-5.6-terra openai">
+  <th scope="row">OpenAI: GPT-5.6 Terra<span class="model-id">openai/gpt-5.6-terra</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="12">$12.00</td>
+  <td class="num" data-value="4.5">$4.50</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-terra-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 terra pro openai/gpt-5.6-terra-pro openai">
+  <th scope="row">OpenAI: GPT-5.6 Terra Pro<span class="model-id">openai/gpt-5.6-terra-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2">$2.00</td>
+  <td class="num" data-value="12">$12.00</td>
+  <td class="num" data-value="4.5">$4.50</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.2" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.2 openai/gpt-5.2 openai">
+  <th scope="row">OpenAI: GPT-5.2<span class="model-id">openai/gpt-5.2</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.75">$1.75</td>
+  <td class="num" data-value="14">$14.00</td>
+  <td class="num" data-value="4.8125">$4.81</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.2-chat" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-5.2 chat openai/gpt-5.2-chat openai">
+  <th scope="row">OpenAI: GPT-5.2 Chat<span class="model-id">openai/gpt-5.2-chat</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.75">$1.75</td>
+  <td class="num" data-value="14">$14.00</td>
+  <td class="num" data-value="4.8125">$4.81</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.2-codex" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.2-codex openai/gpt-5.2-codex openai">
+  <th scope="row">OpenAI: GPT-5.2-Codex<span class="model-id">openai/gpt-5.2-codex</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.75">$1.75</td>
+  <td class="num" data-value="14">$14.00</td>
+  <td class="num" data-value="4.8125">$4.81</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.3-codex" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.3-codex openai/gpt-5.3-codex openai">
+  <th scope="row">OpenAI: GPT-5.3-Codex<span class="model-id">openai/gpt-5.3-codex</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="1.75">$1.75</td>
+  <td class="num" data-value="14">$14.00</td>
+  <td class="num" data-value="4.8125">$4.81</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.4" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.4 openai/gpt-5.4 openai">
+  <th scope="row">OpenAI: GPT-5.4<span class="model-id">openai/gpt-5.4</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="15">$15.00</td>
+  <td class="num" data-value="5.625">$5.63</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.5:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.5 (batch) openai/gpt-5.5:batch openai">
+  <th scope="row">OpenAI: GPT-5.5 (batch)<span class="model-id">openai/gpt-5.5:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="2.5">$2.50</td>
+  <td class="num" data-value="15">$15.00</td>
+  <td class="num" data-value="5.625">$5.63</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4-turbo:batch" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-4 turbo (batch) openai/gpt-4-turbo:batch openai">
+  <th scope="row">OpenAI: GPT-4 Turbo (batch)<span class="model-id">openai/gpt-4-turbo:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="15">$15.00</td>
+  <td class="num" data-value="7.5">$7.50</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4o-2024-05-13" data-provider="openai" data-free="0" data-ctx="128000" data-vision="1" data-search="openai: gpt-4o (2024-05-13) openai/gpt-4o-2024-05-13 openai">
+  <th scope="row">OpenAI: GPT-4o (2024-05-13)<span class="model-id">openai/gpt-4o-2024-05-13</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="15">$15.00</td>
+  <td class="num" data-value="7.5">$7.50</td>
+  <td class="num" data-value="128000">128K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-sol" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 sol openai/gpt-5.6-sol openai">
+  <th scope="row">OpenAI: GPT-5.6 Sol<span class="model-id">openai/gpt-5.6-sol</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="20">$20.00</td>
+  <td class="num" data-value="8">$8.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.6-sol-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.6 sol pro openai/gpt-5.6-sol-pro openai">
+  <th scope="row">OpenAI: GPT-5.6 Sol Pro<span class="model-id">openai/gpt-5.6-sol-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="20">$20.00</td>
+  <td class="num" data-value="8">$8.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.2-astra-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.2 astra pro (batch) openai/gpt-6.2-astra-pro:batch openai">
+  <th scope="row">OpenAI: GPT-6.2 Astra Pro (batch)<span class="model-id">openai/gpt-6.2-astra-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="20">$20.00</td>
+  <td class="num" data-value="8">$8.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.2-astra:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.2 astra (batch) openai/gpt-6.2-astra:batch openai">
+  <th scope="row">OpenAI: GPT-6.2 Astra (batch)<span class="model-id">openai/gpt-6.2-astra:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="4">$4.00</td>
+  <td class="num" data-value="20">$20.00</td>
+  <td class="num" data-value="8">$8.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.4-image-2" data-provider="openai" data-free="0" data-ctx="272000" data-vision="1" data-search="openai: gpt-5.4 image 2 openai/gpt-5.4-image-2 openai">
+  <th scope="row">OpenAI: GPT-5.4 Image 2<span class="model-id">openai/gpt-5.4-image-2</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="8">$8.00</td>
+  <td class="num" data-value="15">$15.00</td>
+  <td class="num" data-value="9.75">$9.75</td>
+  <td class="num" data-value="272000">272K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5-image" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 image openai/gpt-5-image openai">
+  <th scope="row">OpenAI: GPT-5 Image<span class="model-id">openai/gpt-5-image</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-astra-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 astra pro (batch) openai/gpt-6-astra-pro:batch openai">
+  <th scope="row">OpenAI: GPT-6 Astra Pro (batch)<span class="model-id">openai/gpt-6-astra-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="25">$25.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-astra:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 astra (batch) openai/gpt-6-astra:batch openai">
+  <th scope="row">OpenAI: GPT-6 Astra (batch)<span class="model-id">openai/gpt-6-astra:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="25">$25.00</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.5" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.5 openai/gpt-5.5 openai">
+  <th scope="row">OpenAI: GPT-5.5<span class="model-id">openai/gpt-5.5</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="30">$30.00</td>
+  <td class="num" data-value="11.25">$11.25</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-chat-latest" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt chat latest openai/gpt-chat-latest openai">
+  <th scope="row">OpenAI: GPT Chat Latest<span class="model-id">openai/gpt-chat-latest</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="5">$5.00</td>
+  <td class="num" data-value="30">$30.00</td>
+  <td class="num" data-value="11.25">$11.25</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.2-astra" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.2 astra openai/gpt-6.2-astra openai">
+  <th scope="row">OpenAI: GPT-6.2 Astra<span class="model-id">openai/gpt-6.2-astra</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="8">$8.00</td>
+  <td class="num" data-value="40">$40.00</td>
+  <td class="num" data-value="16">$16.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6.2-astra-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6.2 astra pro openai/gpt-6.2-astra-pro openai">
+  <th scope="row">OpenAI: GPT-6.2 Astra Pro<span class="model-id">openai/gpt-6.2-astra-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="8">$8.00</td>
+  <td class="num" data-value="40">$40.00</td>
+  <td class="num" data-value="16">$16.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-astra" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 astra openai/gpt-6-astra openai">
+  <th scope="row">OpenAI: GPT-6 Astra<span class="model-id">openai/gpt-6-astra</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="50">$50.00</td>
+  <td class="num" data-value="20">$20.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-6-astra-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-6 astra pro openai/gpt-6-astra-pro openai">
+  <th scope="row">OpenAI: GPT-6 Astra Pro<span class="model-id">openai/gpt-6-astra-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="10">$10.00</td>
+  <td class="num" data-value="50">$50.00</td>
+  <td class="num" data-value="20">$20.00</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5-pro:batch" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 pro (batch) openai/gpt-5-pro:batch openai">
+  <th scope="row">OpenAI: GPT-5 Pro (batch)<span class="model-id">openai/gpt-5-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="7.5">$7.50</td>
+  <td class="num" data-value="60">$60.00</td>
+  <td class="num" data-value="20.625">$20.63</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.2-pro:batch" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.2 pro (batch) openai/gpt-5.2-pro:batch openai">
+  <th scope="row">OpenAI: GPT-5.2 Pro (batch)<span class="model-id">openai/gpt-5.2-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="10.5">$10.50</td>
+  <td class="num" data-value="84">$84.00</td>
+  <td class="num" data-value="28.875">$28.88</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.4-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.4 pro (batch) openai/gpt-5.4-pro:batch openai">
+  <th scope="row">OpenAI: GPT-5.4 Pro (batch)<span class="model-id">openai/gpt-5.4-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="15">$15.00</td>
+  <td class="num" data-value="90">$90.00</td>
+  <td class="num" data-value="33.75">$33.75</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.5-pro:batch" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.5 pro (batch) openai/gpt-5.5-pro:batch openai">
+  <th scope="row">OpenAI: GPT-5.5 Pro (batch)<span class="model-id">openai/gpt-5.5-pro:batch</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="15">$15.00</td>
+  <td class="num" data-value="90">$90.00</td>
+  <td class="num" data-value="33.75">$33.75</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/o3-pro" data-provider="openai" data-free="0" data-ctx="200000" data-vision="1" data-search="openai: o3 pro openai/o3-pro openai">
+  <th scope="row">OpenAI: o3 Pro<span class="model-id">openai/o3-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="20">$20.00</td>
+  <td class="num" data-value="80">$80.00</td>
+  <td class="num" data-value="35">$35.00</td>
+  <td class="num" data-value="200000">200K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-4" data-provider="openai" data-free="0" data-ctx="8191" data-vision="0" data-search="openai: gpt-4 openai/gpt-4 openai">
+  <th scope="row">OpenAI: GPT-4<span class="model-id">openai/gpt-4</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="30">$30.00</td>
+  <td class="num" data-value="60">$60.00</td>
+  <td class="num" data-value="37.5">$37.50</td>
+  <td class="num" data-value="8191">8K</td>
+  <td><span class="badge">Tools</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5-pro" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5 pro openai/gpt-5-pro openai">
+  <th scope="row">OpenAI: GPT-5 Pro<span class="model-id">openai/gpt-5-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="15">$15.00</td>
+  <td class="num" data-value="120">$120.00</td>
+  <td class="num" data-value="41.25">$41.25</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.2-pro" data-provider="openai" data-free="0" data-ctx="400000" data-vision="1" data-search="openai: gpt-5.2 pro openai/gpt-5.2-pro openai">
+  <th scope="row">OpenAI: GPT-5.2 Pro<span class="model-id">openai/gpt-5.2-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="21">$21.00</td>
+  <td class="num" data-value="168">$168.00</td>
+  <td class="num" data-value="57.75">$57.75</td>
+  <td class="num" data-value="400000">400K</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.4-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.4 pro openai/gpt-5.4-pro openai">
+  <th scope="row">OpenAI: GPT-5.4 Pro<span class="model-id">openai/gpt-5.4-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="30">$30.00</td>
+  <td class="num" data-value="180">$180.00</td>
+  <td class="num" data-value="67.5">$67.50</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+<tr data-id="openai/gpt-5.5-pro" data-provider="openai" data-free="0" data-ctx="1050000" data-vision="1" data-search="openai: gpt-5.5 pro openai/gpt-5.5-pro openai">
+  <th scope="row">OpenAI: GPT-5.5 Pro<span class="model-id">openai/gpt-5.5-pro</span></th>
+  <td>OpenAI</td>
+  <td class="num" data-value="30">$30.00</td>
+  <td class="num" data-value="180">$180.00</td>
+  <td class="num" data-value="67.5">$67.50</td>
+  <td class="num" data-value="1050000">1.1M</td>
+  <td><span class="badge">Vision</span> <span class="badge">Tools</span> <span class="badge">Reason</span></td>
+  
+</tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>AI Cost Radar · Updated 2026-11-30</div>
+      <div><a href="../index.html">Back to Calculator</a> · <a href="../llms.txt">llms.txt</a></div>
+    </div>
+  </footer>
+  <script>
+(function initThemeToggle() {
+  const meta = document.querySelector('meta[name="color-scheme"]');
+  const btn = document.getElementById('theme-toggle');
+  if (!meta || !btn) return;
+  const media = window.matchMedia('(prefers-color-scheme: dark)');
+
+  function getStored() {
+    try { return localStorage.getItem('color-scheme'); } catch { return null; }
+  }
+  function getSystem() {
+    return media.matches ? 'dark' : 'light';
+  }
+  function applyScheme(value) {
+    meta.content = value === 'light' || value === 'dark' ? value : 'light dark';
+  }
+
+  btn.addEventListener('click', () => {
+    const stored = getStored();
+    const rendered = stored === 'light' || stored === 'dark' ? stored : getSystem();
+    const target = rendered === 'dark' ? 'light' : 'dark';
+    const sys = getSystem();
+    try {
+      if (target === sys) {
+        localStorage.removeItem('color-scheme');
+        applyScheme('light dark');
+      } else {
+        localStorage.setItem('color-scheme', target);
+        applyScheme(target);
+      }
+    } catch {
+      applyScheme(target);
+    }
+  });
+
+  window.addEventListener('storage', (e) => {
+    if (e.key === 'color-scheme') applyScheme(e.newValue);
+  });
+})();</script>
+</body>
+</html>

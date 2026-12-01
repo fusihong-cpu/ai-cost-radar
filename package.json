@@ -1,0 +1,18 @@
+{
+  "name": "ai-cost-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated LLM API pricing tracker, interactive cost calculator, and programmatic SEO/GEO static site generator with QA circuit breaker.",
+  "scripts": {
+    "fetch": "node scripts/fetch-models.mjs",
+    "qa": "node scripts/qa-gate.mjs",
+    "build": "node scripts/build-site.mjs",
+    "pipeline": "node scripts/pipeline.mjs",
+    "test": "node tests/pipeline.test.mjs",
+    "serve": "node scripts/serve-dist.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

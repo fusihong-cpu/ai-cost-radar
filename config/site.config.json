@@ -1,0 +1,44 @@
+{
+  "site": {
+    "name": "AI Cost Radar",
+    "tagline": "Live LLM API Pricing Directory & Monthly Cost Calculator",
+    "baseUrl": "https://ai-cost-radar.pages.dev",
+    "author": "AI Cost Radar",
+    "contactEmail": "",
+    "openRouterUrl": "https://openrouter.ai/models",
+    "affiliateCta": {
+      "enabled": true,
+      "label": "Test All Models via One API",
+      "url": "https://openrouter.ai/",
+      "note": "Replace with your referral/affiliate URL when ready."
+    },
+    "adsense": {
+      "enabled": false,
+      "clientId": "",
+      "slotId": ""
+    }
+  },
+  "dataSource": {
+    "provider": "OpenRouter Public Models API",
+    "endpoint": "https://openrouter.ai/api/v1/models",
+    "timeoutMs": 20000
+  },
+  "qaCircuitBreaker": {
+    "minModels": 150,
+    "maxDropRatio": 0.30,
+    "maxPricePer1MUsd": 500,
+    "maxFreeRatio": 0.65,
+    "maxHistorySnapshots": 30,
+    "maxChangelogEntries": 50
+  },
+  "featuredProviders": [
+    { "id": "openai", "label": "OpenAI" },
+    { "id": "anthropic", "label": "Anthropic" },
+    { "id": "google", "label": "Google" },
+    { "id": "deepseek", "label": "DeepSeek" },
+    { "id": "qwen", "label": "Qwen" },
+    { "id": "meta-llama", "label": "Meta Llama" },
+    { "id": "x-ai", "label": "xAI" },
+    { "id": "mistralai", "label": "Mistral AI" }
+  ]
+}

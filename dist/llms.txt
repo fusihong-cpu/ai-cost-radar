@@ -1,6 +1,6 @@
 # AI Cost Radar
 
-> Live automated LLM API pricing directory and monthly cost calculator tracking 463 models. Last QA-verified sync: 2026-11-30T11:10:12.732Z.
+> Live automated LLM API pricing directory and monthly cost calculator tracking 460 models. Last QA-verified sync: 2026-12-03T04:31:16.653Z.
 
 ## Machine-Readable Endpoints
 - Full JSON Pricing Feed: https://ai-cost-radar.pages.dev/data/models.json
@@ -8,15 +8,15 @@
 - Interactive Cost Calculator: https://ai-cost-radar.pages.dev/
 
 ## Provider Comparison Pages
-- [OpenAI API Pricing](https://ai-cost-radar.pages.dev/providers/openai.html): 106 models, from $0.046/1M blended
-- [Anthropic API Pricing](https://ai-cost-radar.pages.dev/providers/anthropic.html): 32 models, from $0.100/1M blended
-- [Google API Pricing](https://ai-cost-radar.pages.dev/providers/google.html): 49 models, from $0.043/1M blended
-- [DeepSeek API Pricing](https://ai-cost-radar.pages.dev/providers/deepseek.html): 17 models, from $0.064/1M blended
+- [OpenAI API Pricing](https://ai-cost-radar.pages.dev/providers/openai.html): 101 models, from $0.046/1M blended
+- [Anthropic API Pricing](https://ai-cost-radar.pages.dev/providers/anthropic.html): 31 models, from $0.100/1M blended
+- [Google API Pricing](https://ai-cost-radar.pages.dev/providers/google.html): 47 models, from $0.063/1M blended
+- [DeepSeek API Pricing](https://ai-cost-radar.pages.dev/providers/deepseek.html): 18 models, from $0.064/1M blended
 - [Qwen API Pricing](https://ai-cost-radar.pages.dev/providers/qwen.html): 42 models, from $0.055/1M blended
 - [Meta Llama API Pricing](https://ai-cost-radar.pages.dev/providers/meta-llama.html): 7 models, from $0.058/1M blended
 - [xAI API Pricing](https://ai-cost-radar.pages.dev/providers/x-ai.html): 9 models, from $1.25/1M blended
 - [Mistral AI API Pricing](https://ai-cost-radar.pages.dev/providers/mistralai.html): 24 models, from $0.029/1M blended
-- [Z.ai API Pricing](https://ai-cost-radar.pages.dev/providers/z-ai.html): 19 models, from $0.034/1M blended
+- [Z.ai API Pricing](https://ai-cost-radar.pages.dev/providers/z-ai.html): 21 models, from $0.034/1M blended
 - [Meta API Pricing](https://ai-cost-radar.pages.dev/providers/meta.html): 10 models, from $0.125/1M blended
 
 ## Lowest-Cost Paid Models (USD per 1M tokens, 3:1 Blended)
@@ -28,27 +28,28 @@
 | scaledown/summarize | Scaledown | $0.040 | Free | $0.030 | 1M |
 | inclusionai/ling-3.0-flash | Inclusionai | $0.021 | $0.063 | $0.032 | 262K |
 | z-ai/glm-5.3-flash:batch | Z.ai | $0.023 | $0.068 | $0.034 | 1.0M |
-| google/gemma-3-4b-it | Google | $0.040 | $0.050 | $0.043 | 131K |
 | sao10k/l3-lunaris-8b | Sao10k | $0.040 | $0.050 | $0.043 | 8K |
-| nex-agi/nex-n2.5-mini | Nex Agi | $0.025 | $0.100 | $0.044 | 262K |
 | openai/gpt-oss-20b:batch | OpenAI | $0.024 | $0.112 | $0.046 | 131K |
 | ~z-ai/glm-flash-latest | ~z Ai | $0.036 | $0.082 | $0.047 | 1.0M |
-| z-ai/glm-5.3-flash | Z.ai | $0.036 | $0.082 | $0.047 | 1.0M |
 | qwen/qwen3.7-flash | Qwen | $0.030 | $0.130 | $0.055 | 1M |
 | openai/gpt-oss-120b:batch | OpenAI | $0.030 | $0.136 | $0.056 | 131K |
 | meta-llama/llama-3.1-8b-instruct | Meta Llama | $0.050 | $0.080 | $0.058 | 131K |
 | mistralai/mistral-small-24b-instruct-2501 | Mistral AI | $0.050 | $0.080 | $0.058 | 33K |
 | inference-net/schematron-v2-turbo | Inference Net | $0.030 | $0.150 | $0.060 | 128K |
 | amazon/nova-micro-v1 | Amazon | $0.035 | $0.140 | $0.061 | 128K |
-| tencent/hy4-flash | Tencent | $0.035 | $0.141 | $0.061 | 1.0M |
+| google/gemma-3-4b-it | Google | $0.050 | $0.100 | $0.063 | 131K |
 | deepseek/deepseek-v4.1-flash-1017:batch | DeepSeek | $0.035 | $0.149 | $0.064 | 1.0M |
+| ~deepseek/deepseek-flash-latest | ~deepseek | $0.020 | $0.200 | $0.065 | 1.0M |
+| deepseek/deepseek-v4.1-flash-1017 | DeepSeek | $0.020 | $0.200 | $0.065 | 1.0M |
 | cohere/command-r7b-12-2024 | Cohere | $0.037 | $0.150 | $0.066 | 128K |
 | openai/gpt-5-nano:batch | OpenAI | $0.025 | $0.200 | $0.069 | 400K |
+| openai/gpt-oss-120b | OpenAI | $0.030 | $0.187 | $0.069 | 131K |
 | deepseek/deepseek-v4-flash-0731:batch | DeepSeek | $0.048 | $0.144 | $0.072 | 1.0M |
 | deepseek/deepseek-v4.1-flash:batch | DeepSeek | $0.050 | $0.150 | $0.075 | 1.0M |
 | google/gemma-3-12b-it | Google | $0.050 | $0.150 | $0.075 | 131K |
 
 ## Notable Free-Tier Models ($0 / 1M tokens)
+- `~recursive/flint-latest:free` (~recursive, 262K context)
 - `baidu/ernie-5.5-flash-preview:free` (Baidu, 1.0M context)
 - `google/gemma-4-26b-a4b-it:free` (Google, 262K context)
 - `google/gemma-4-31b-it:free` (Google, 262K context)
@@ -61,4 +62,5 @@
 - `nvidia/nemotron-3.5-super-vl:free` (NVIDIA, 1M context)
 - `openrouter/free` (Openrouter, 200K context)
 - `particle-ai/particle-1:free` (Particle Ai, 1.0M context)
-- `recursive/flint-v1.0:free` (Recursive, 262K context)
+- `recursive/flint-v1.1:free` (Recursive, 262K context)
+- `scaledown/toolcall:free` (Scaledown, 1M context)

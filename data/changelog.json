@@ -1,6 +1,163 @@
 {
-  "updatedAt": "2026-12-03T04:31:16.653Z",
+  "updatedAt": "2026-12-04T05:41:05.217Z",
   "entries": [
+    {
+      "timestamp": "2026-12-04T05:41:05.217Z",
+      "isInitialBaseline": false,
+      "totalModels": 459,
+      "addedCount": 1,
+      "removedCount": 2,
+      "priceDropCount": 2,
+      "priceIncreaseCount": 9,
+      "added": [
+        {
+          "id": "minimax/minimax-m4",
+          "name": "MiniMax: MiniMax M4",
+          "provider": "minimax",
+          "providerLabel": "MiniMax",
+          "inputPer1M": 0.8,
+          "outputPer1M": 3.1,
+          "isFree": false
+        }
+      ],
+      "removed": [
+        {
+          "id": "upstage/solar-mini4",
+          "name": "Upstage: Solar Mini 4",
+          "provider": "upstage"
+        },
+        {
+          "id": "tngtech/deepseek-r1t2-chimera",
+          "name": "TNG: DeepSeek R1T2 Chimera",
+          "provider": "tngtech"
+        }
+      ],
+      "priceDrops": [
+        {
+          "id": "deepseek/deepseek-v4-flash-0731",
+          "name": "DeepSeek: DeepSeek V4 Flash 0731",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.13,
+          "inputPer1M": 0.0458,
+          "prevOutputPer1M": 0.23,
+          "outputPer1M": 0.27,
+          "pctChange": -34.3
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "name": "DeepSeek: DeepSeek V4.1 Flash",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.051,
+          "inputPer1M": 0.0505,
+          "prevOutputPer1M": 0.48,
+          "outputPer1M": 0.48,
+          "pctChange": -0.3
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "nvidia/nemotron-3.5-lightning",
+          "name": "NVIDIA: Nemotron 3.5 Lightning",
+          "provider": "nvidia",
+          "providerLabel": "NVIDIA",
+          "prevInputPer1M": 0.05,
+          "inputPer1M": 0.06,
+          "prevOutputPer1M": 0.16,
+          "outputPer1M": 0.16,
+          "pctChange": 9.7
+        },
+        {
+          "id": "ricursiveai/ripple-65b-preview",
+          "name": "Ricursive: Ripple 65B Preview",
+          "provider": "ricursiveai",
+          "providerLabel": "Ricursiveai",
+          "prevInputPer1M": 0.1,
+          "inputPer1M": 0.2,
+          "prevOutputPer1M": 0.3,
+          "outputPer1M": 0.6,
+          "pctChange": 100
+        },
+        {
+          "id": "inclusionai/ling-3.1-flash",
+          "name": "inclusionAI: Ling 3.1 Flash",
+          "provider": "inclusionai",
+          "providerLabel": "Inclusionai",
+          "prevInputPer1M": 0.075,
+          "inputPer1M": 0.3,
+          "prevOutputPer1M": 0.225,
+          "outputPer1M": 0.9,
+          "pctChange": 300
+        },
+        {
+          "id": "reflection/beam-1.0-501b-a23b",
+          "name": "Reflection: Beam 1.0 501B A23B",
+          "provider": "reflection",
+          "providerLabel": "Reflection",
+          "prevInputPer1M": 0.25,
+          "inputPer1M": 0.3,
+          "prevOutputPer1M": 1,
+          "outputPer1M": 1,
+          "pctChange": 8.6
+        },
+        {
+          "id": "meta/muse-glimmer-30b",
+          "name": "Meta: Muse Glimmer 30B",
+          "provider": "meta",
+          "providerLabel": "Meta",
+          "prevInputPer1M": 0.25,
+          "inputPer1M": 0.3,
+          "prevOutputPer1M": 1.1,
+          "outputPer1M": 1.2,
+          "pctChange": 13.5
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.8882,
+          "inputPer1M": 0.89,
+          "prevOutputPer1M": 1.5082,
+          "outputPer1M": 1.5069,
+          "pctChange": 0.1
+        },
+        {
+          "id": "~deepseek/deepseek-pro-latest",
+          "name": "DeepSeek: DeepSeek Pro Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.2475,
+          "inputPer1M": 0.2877,
+          "prevOutputPer1M": 4.4,
+          "outputPer1M": 4.4,
+          "pctChange": 2.3
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro-0813",
+          "name": "DeepSeek: DeepSeek V4 Pro 0813",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.2475,
+          "inputPer1M": 0.2877,
+          "prevOutputPer1M": 4.4,
+          "outputPer1M": 4.4,
+          "pctChange": 2.3
+        },
+        {
+          "id": "sakana/sakana-namazu",
+          "name": "Sakana: Sakana Namazu",
+          "provider": "sakana",
+          "providerLabel": "Sakana",
+          "prevInputPer1M": 0.95,
+          "inputPer1M": 1.9,
+          "prevOutputPer1M": 4,
+          "outputPer1M": 6,
+          "pctChange": 70.8
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-03T04:31:16.653Z",
       "isInitialBaseline": false,

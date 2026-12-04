@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-03T04:31:16.653Z",
+  "fetchedAt": "2026-12-04T05:41:05.217Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "rawCount": 469,
+  "rawCount": 468,
   "skippedCount": 9,
-  "modelCount": 460,
+  "modelCount": 459,
   "models": [
     {
       "id": "upstage/solar-mini-4-5",
       "slug": "upstage-solar-mini-4-5",
       "provider": "upstage",
       "providerLabel": "Upstage",
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
-      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
+      "name": "Upstage: Solar Mini 4.5",
+      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
       "contextLength": 524288,
       "maxCompletionTokens": 131072,
       "inputPer1M": 0.01,
@@ -728,32 +728,6 @@
       "createdAt": "2026-08-20"
     },
     {
-      "id": "nvidia/nemotron-3.5-lightning",
-      "slug": "nvidia-nemotron-3-5-lightning",
-      "provider": "nvidia",
-      "providerLabel": "NVIDIA",
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.05,
-      "outputPer1M": 0.16,
-      "blendedPer1M": 0.0775,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-11"
-    },
-    {
       "id": "ibm-granite/granite-4.2-8b",
       "slug": "ibm-granite-granite-4-2-8b",
       "provider": "ibm-granite",
@@ -780,6 +754,32 @@
       "createdAt": "2026-08-31"
     },
     {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "slug": "nvidia-nemotron-3-5-lightning",
+      "provider": "nvidia",
+      "providerLabel": "NVIDIA",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 32768,
+      "inputPer1M": 0.06,
+      "outputPer1M": 0.16,
+      "blendedPer1M": 0.085,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-11"
+    },
+    {
       "id": "microsoft/phi-4",
       "slug": "microsoft-phi-4",
       "provider": "microsoft",
@@ -804,32 +804,6 @@
         "text"
       ],
       "createdAt": "2025-01-10"
-    },
-    {
-      "id": "upstage/solar-mini4",
-      "slug": "upstage-solar-mini4",
-      "provider": "upstage",
-      "providerLabel": "Upstage",
-      "name": "Upstage: Solar Mini 4",
-      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
-      "contextLength": 524288,
-      "maxCompletionTokens": 131072,
-      "inputPer1M": 0.05,
-      "outputPer1M": 0.2,
-      "blendedPer1M": 0.0875,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-23"
     },
     {
       "id": "inclusionai/ling-3.0-flash-vl",
@@ -1133,6 +1107,32 @@
       "createdAt": "2026-08-01"
     },
     {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "slug": "deepseek-deepseek-v4-flash-0731",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.0458,
+      "outputPer1M": 0.27,
+      "blendedPer1M": 0.1019,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-07-31"
+    },
+    {
       "id": "amazon/nova-lite-v1",
       "slug": "amazon-nova-lite-v1",
       "provider": "amazon",
@@ -1290,32 +1290,6 @@
         "text"
       ],
       "createdAt": "2026-04-24"
-    },
-    {
-      "id": "inclusionai/ling-3.1-flash",
-      "slug": "inclusionai-ling-3-1-flash",
-      "provider": "inclusionai",
-      "providerLabel": "Inclusionai",
-      "name": "inclusionAI: Ling 3.1 Flash",
-      "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 262144,
-      "inputPer1M": 0.075,
-      "outputPer1M": 0.225,
-      "blendedPer1M": 0.1125,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-10-02"
     },
     {
       "id": "qwen/qwen3.5-flash-02-23",
@@ -1885,58 +1859,6 @@
       "createdAt": "2025-07-29"
     },
     {
-      "id": "ricursiveai/ripple-65b-preview",
-      "slug": "ricursiveai-ripple-65b-preview",
-      "provider": "ricursiveai",
-      "providerLabel": "Ricursiveai",
-      "name": "Ricursive: Ripple 65B Preview",
-      "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 131072,
-      "inputPer1M": 0.1,
-      "outputPer1M": 0.3,
-      "blendedPer1M": 0.15,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-11-04"
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "slug": "deepseek-deepseek-v4-flash-0731",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.13,
-      "outputPer1M": 0.23,
-      "blendedPer1M": 0.155,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-07-31"
-    },
-    {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "slug": "nvidia-nemotron-3-super-120b-a12b",
       "provider": "nvidia",
@@ -1997,9 +1919,9 @@
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "contextLength": 1048576,
       "maxCompletionTokens": 943718,
-      "inputPer1M": 0.051,
+      "inputPer1M": 0.0505,
       "outputPer1M": 0.48,
-      "blendedPer1M": 0.1583,
+      "blendedPer1M": 0.1579,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,
@@ -3200,6 +3122,32 @@
       "createdAt": "2025-02-17"
     },
     {
+      "id": "ricursiveai/ripple-65b-preview",
+      "slug": "ricursiveai-ripple-65b-preview",
+      "provider": "ricursiveai",
+      "providerLabel": "Ricursiveai",
+      "name": "Ricursive: Ripple 65B Preview",
+      "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
+      "contextLength": 131072,
+      "maxCompletionTokens": 117964,
+      "inputPer1M": 0.2,
+      "outputPer1M": 0.6,
+      "blendedPer1M": 0.3,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": false,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-04"
+    },
+    {
       "id": "deepseek/deepseek-v3.2-exp",
       "slug": "deepseek-deepseek-v3-2-exp",
       "provider": "deepseek",
@@ -4032,32 +3980,6 @@
       "createdAt": "2025-03-24"
     },
     {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "slug": "reflection-beam-1-0-501b-a23b",
-      "provider": "reflection",
-      "providerLabel": "Reflection",
-      "name": "Reflection: Beam 1.0 501B A23B",
-      "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 131072,
-      "inputPer1M": 0.25,
-      "outputPer1M": 1,
-      "blendedPer1M": 0.4375,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-10-16"
-    },
-    {
       "id": "stepfun/step-3.7-flash",
       "slug": "stepfun-step-3-7-flash",
       "provider": "stepfun",
@@ -4084,6 +4006,32 @@
         "text"
       ],
       "createdAt": "2026-05-28"
+    },
+    {
+      "id": "inclusionai/ling-3.1-flash",
+      "slug": "inclusionai-ling-3-1-flash",
+      "provider": "inclusionai",
+      "providerLabel": "Inclusionai",
+      "name": "inclusionAI: Ling 3.1 Flash",
+      "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 262144,
+      "inputPer1M": 0.3,
+      "outputPer1M": 0.9,
+      "blendedPer1M": 0.45,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-02"
     },
     {
       "id": "mistralai/codestral-2508",
@@ -4275,33 +4223,6 @@
       "createdAt": "2025-09-22"
     },
     {
-      "id": "meta/muse-glimmer-30b",
-      "slug": "meta-muse-glimmer-30b",
-      "provider": "meta",
-      "providerLabel": "Meta",
-      "name": "Meta: Muse Glimmer 30B",
-      "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 117964,
-      "inputPer1M": 0.25,
-      "outputPer1M": 1.1,
-      "blendedPer1M": 0.4625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-09"
-    },
-    {
       "id": "openai/gpt-5.4-nano",
       "slug": "openai-gpt-5-4-nano",
       "provider": "openai",
@@ -4354,6 +4275,32 @@
         "text"
       ],
       "createdAt": "2025-07-23"
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "slug": "reflection-beam-1-0-501b-a23b",
+      "provider": "reflection",
+      "providerLabel": "Reflection",
+      "name": "Reflection: Beam 1.0 501B A23B",
+      "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.3,
+      "outputPer1M": 1,
+      "blendedPer1M": 0.475,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-16"
     },
     {
       "id": "perceptron/perceptron-mk1",
@@ -4546,6 +4493,33 @@
         "text"
       ],
       "createdAt": "2026-10-17"
+    },
+    {
+      "id": "meta/muse-glimmer-30b",
+      "slug": "meta-muse-glimmer-30b",
+      "provider": "meta",
+      "providerLabel": "Meta",
+      "name": "Meta: Muse Glimmer 30B",
+      "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2,
+      "blendedPer1M": 0.525,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-09"
     },
     {
       "id": "minimax/minimax-m2.5",
@@ -6312,9 +6286,9 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "contextLength": 1048576,
       "maxCompletionTokens": 393216,
-      "inputPer1M": 0.8882,
-      "outputPer1M": 1.5082,
-      "blendedPer1M": 1.0432,
+      "inputPer1M": 0.89,
+      "outputPer1M": 1.5069,
+      "blendedPer1M": 1.0442,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": false,
@@ -6641,9 +6615,9 @@
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "contextLength": 1048576,
       "maxCompletionTokens": 393216,
-      "inputPer1M": 0.2475,
+      "inputPer1M": 0.2877,
       "outputPer1M": 4.4,
-      "blendedPer1M": 1.2856,
+      "blendedPer1M": 1.3158,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": false,
@@ -6667,9 +6641,9 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "contextLength": 1048576,
       "maxCompletionTokens": 393216,
-      "inputPer1M": 0.2475,
+      "inputPer1M": 0.2877,
       "outputPer1M": 4.4,
-      "blendedPer1M": 1.2856,
+      "blendedPer1M": 1.3158,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": false,
@@ -6739,6 +6713,34 @@
       "createdAt": "2026-06-12"
     },
     {
+      "id": "minimax/minimax-m4",
+      "slug": "minimax-minimax-m4",
+      "provider": "minimax",
+      "providerLabel": "MiniMax",
+      "name": "MiniMax: MiniMax M4",
+      "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+      "contextLength": 1000000,
+      "maxCompletionTokens": 524288,
+      "inputPer1M": 0.8,
+      "outputPer1M": 3.1,
+      "blendedPer1M": 1.375,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-03"
+    },
+    {
       "id": "amazon/nova-pro-v1",
       "slug": "amazon-nova-pro-v1",
       "provider": "amazon",
@@ -6766,39 +6768,13 @@
       "createdAt": "2024-12-05"
     },
     {
-      "id": "tngtech/deepseek-r1t2-chimera",
-      "slug": "tngtech-deepseek-r1t2-chimera",
-      "provider": "tngtech",
-      "providerLabel": "Tngtech",
-      "name": "TNG: DeepSeek R1T2 Chimera",
-      "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 32768,
-      "inputPer1M": 1,
-      "outputPer1M": 2.625,
-      "blendedPer1M": 1.4063,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": false,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-07-08"
-    },
-    {
       "id": "stepfun/step-5",
       "slug": "stepfun-step-5",
       "provider": "stepfun",
       "providerLabel": "StepFun",
       "name": "StepFun: Step 5",
       "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
-      "contextLength": 1000000,
+      "contextLength": 1048576,
       "maxCompletionTokens": 64000,
       "inputPer1M": 1,
       "outputPer1M": 2.7,
@@ -7294,34 +7270,6 @@
         "text"
       ],
       "createdAt": "2026-03-17"
-    },
-    {
-      "id": "sakana/sakana-namazu",
-      "slug": "sakana-sakana-namazu",
-      "provider": "sakana",
-      "providerLabel": "Sakana",
-      "name": "Sakana: Sakana Namazu",
-      "description": "Sakana Namazu is a Japanese-specialized reasoning model from Sakana AI, based on Kimi K2.6 with additional training for Japanese language and business contexts. It is suited for Japanese instruction following,...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.95,
-      "outputPer1M": 4,
-      "blendedPer1M": 1.7125,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-11"
     },
     {
       "id": "openai/gpt-5:batch",
@@ -8493,6 +8441,34 @@
         "text"
       ],
       "createdAt": "2026-03-05"
+    },
+    {
+      "id": "sakana/sakana-namazu",
+      "slug": "sakana-sakana-namazu",
+      "provider": "sakana",
+      "providerLabel": "Sakana",
+      "name": "Sakana: Sakana Namazu",
+      "description": "Sakana Namazu is a Japanese-specialized reasoning model from Sakana AI, based on Kimi K2.6 with additional training for Japanese language and business contexts. It is suited for Japanese instruction following,...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 1.9,
+      "outputPer1M": 6,
+      "blendedPer1M": 2.925,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-11"
     },
     {
       "id": "~google/gemini-flash-latest",

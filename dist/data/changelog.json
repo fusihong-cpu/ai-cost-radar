@@ -1,6 +1,255 @@
 {
-  "updatedAt": "2026-12-04T05:41:05.217Z",
+  "updatedAt": "2026-12-05T13:57:37.464Z",
   "entries": [
+    {
+      "timestamp": "2026-12-05T13:57:37.464Z",
+      "isInitialBaseline": false,
+      "totalModels": 463,
+      "addedCount": 7,
+      "removedCount": 3,
+      "priceDropCount": 8,
+      "priceIncreaseCount": 6,
+      "added": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen: Qwen4 35B A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "inputPer1M": 0.06,
+          "outputPer1M": 0.36,
+          "isFree": false
+        },
+        {
+          "id": "tngtech/deepseek-r1t2-chimera",
+          "name": "TNG: DeepSeek R1T2 Chimera",
+          "provider": "tngtech",
+          "providerLabel": "Tngtech",
+          "inputPer1M": 1,
+          "outputPer1M": 2.625,
+          "isFree": false
+        },
+        {
+          "id": "anthropic/claude-mythos-5.2",
+          "name": "Anthropic: Claude Mythos 5.2",
+          "provider": "anthropic",
+          "providerLabel": "Anthropic",
+          "inputPer1M": 8,
+          "outputPer1M": 40,
+          "isFree": false
+        },
+        {
+          "id": "anthropic/claude-mythos-5",
+          "name": "Anthropic: Claude Mythos 5",
+          "provider": "anthropic",
+          "providerLabel": "Anthropic",
+          "inputPer1M": 10,
+          "outputPer1M": 50,
+          "isFree": false
+        },
+        {
+          "id": "anthropic/claude-mythos-5.1",
+          "name": "Anthropic: Claude Mythos 5.1",
+          "provider": "anthropic",
+          "providerLabel": "Anthropic",
+          "inputPer1M": 10,
+          "outputPer1M": 50,
+          "isFree": false
+        },
+        {
+          "id": "openai/gpt-5.6-cyber",
+          "name": "OpenAI: GPT-5.6 Cyber",
+          "provider": "openai",
+          "providerLabel": "OpenAI",
+          "inputPer1M": 12.5,
+          "outputPer1M": 75,
+          "isFree": false
+        },
+        {
+          "id": "stealth/tinsel-alpha",
+          "name": "Tinsel Alpha",
+          "provider": "stealth",
+          "providerLabel": "Stealth",
+          "inputPer1M": 0,
+          "outputPer1M": 0,
+          "isFree": true
+        }
+      ],
+      "removed": [
+        {
+          "id": "mancer/weaver",
+          "name": "Mancer: Weaver (alpha)",
+          "provider": "mancer"
+        },
+        {
+          "id": "undi95/remm-slerp-l2-13b",
+          "name": "ReMM SLERP 13B",
+          "provider": "undi95"
+        },
+        {
+          "id": "anthracite-org/magnum-v4-72b",
+          "name": "Magnum v4 72B",
+          "provider": "anthracite-org"
+        }
+      ],
+      "priceDrops": [
+        {
+          "id": "gryphe/mythomax-l2-13b",
+          "name": "MythoMax 13B",
+          "provider": "gryphe",
+          "providerLabel": "Gryphe",
+          "prevInputPer1M": 0.3,
+          "inputPer1M": 0.08,
+          "prevOutputPer1M": 0.5,
+          "outputPer1M": 0.11,
+          "pctChange": -75
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "name": "Google: Gemma 4 26B A4B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.0765,
+          "inputPer1M": 0.0675,
+          "prevOutputPer1M": 0.255,
+          "outputPer1M": 0.225,
+          "pctChange": -11.7
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "name": "DeepSeek: DeepSeek V4.1 Flash",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.0505,
+          "inputPer1M": 0.0503,
+          "prevOutputPer1M": 0.48,
+          "outputPer1M": 0.48,
+          "pctChange": -0.1
+        },
+        {
+          "id": "qwen/qwen3.6-35b-a3b",
+          "name": "Qwen: Qwen3.6 35B A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.12,
+          "inputPer1M": 0.102,
+          "prevOutputPer1M": 0.9,
+          "outputPer1M": 0.765,
+          "pctChange": -15
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.89,
+          "inputPer1M": 0.2503,
+          "prevOutputPer1M": 1.5069,
+          "outputPer1M": 1.585,
+          "pctChange": -44.1
+        },
+        {
+          "id": "~deepseek/deepseek-pro-latest",
+          "name": "DeepSeek: DeepSeek Pro Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.2877,
+          "inputPer1M": 0.1307,
+          "prevOutputPer1M": 4.4,
+          "outputPer1M": 4.4,
+          "pctChange": -9
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro-0813",
+          "name": "DeepSeek: DeepSeek V4 Pro 0813",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.2877,
+          "inputPer1M": 0.1307,
+          "prevOutputPer1M": 4.4,
+          "outputPer1M": 4.4,
+          "pctChange": -9
+        },
+        {
+          "id": "moonshotai/kimi-k3",
+          "name": "MoonshotAI: Kimi K3",
+          "provider": "moonshotai",
+          "providerLabel": "Moonshot AI",
+          "prevInputPer1M": 0.192,
+          "inputPer1M": 0.192,
+          "prevOutputPer1M": 16,
+          "outputPer1M": 15.9,
+          "pctChange": -0.6
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "~deepseek/deepseek-v4-flash-latest",
+          "name": "DeepSeek: DeepSeek V4 Flash Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.0456,
+          "inputPer1M": 0.0458,
+          "prevOutputPer1M": 0.27,
+          "outputPer1M": 0.27,
+          "pctChange": 0.2
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "name": "OpenAI: gpt-oss-120b",
+          "provider": "openai",
+          "providerLabel": "OpenAI",
+          "prevInputPer1M": 0.03,
+          "inputPer1M": 0.09,
+          "prevOutputPer1M": 0.187,
+          "outputPer1M": 0.36,
+          "pctChange": 127.3
+        },
+        {
+          "id": "deepseek/deepseek-v3.2",
+          "name": "DeepSeek: DeepSeek V3.2",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.26,
+          "inputPer1M": 0.259,
+          "prevOutputPer1M": 0.38,
+          "outputPer1M": 0.8,
+          "pctChange": 36
+        },
+        {
+          "id": "amazon/nova-2-lite-v1",
+          "name": "Amazon: Nova 2 Lite",
+          "provider": "amazon",
+          "providerLabel": "Amazon",
+          "prevInputPer1M": 0.3,
+          "inputPer1M": 0.33,
+          "prevOutputPer1M": 2.5,
+          "outputPer1M": 2.75,
+          "pctChange": 10
+        },
+        {
+          "id": "tencent/hy4",
+          "name": "Tencent: Hy4",
+          "provider": "tencent",
+          "providerLabel": "Tencent",
+          "prevInputPer1M": 0.417,
+          "inputPer1M": 0.834,
+          "prevOutputPer1M": 1.2505,
+          "outputPer1M": 2.501,
+          "pctChange": 100
+        },
+        {
+          "id": "moonshotai/kimi-k2.6",
+          "name": "MoonshotAI: Kimi K2.6",
+          "provider": "moonshotai",
+          "providerLabel": "Moonshot AI",
+          "prevInputPer1M": 0.65,
+          "inputPer1M": 0.95,
+          "prevOutputPer1M": 3.41,
+          "outputPer1M": 4,
+          "pctChange": 27.8
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-04T05:41:05.217Z",
       "isInitialBaseline": false,

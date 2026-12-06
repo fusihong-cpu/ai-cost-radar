@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-05T13:57:37.464Z",
+  "fetchedAt": "2026-12-06T14:07:21.617Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "rawCount": 472,
+  "rawCount": 464,
   "skippedCount": 9,
-  "modelCount": 463,
+  "modelCount": 455,
   "models": [
     {
       "id": "upstage/solar-mini-4-5",
@@ -247,6 +247,32 @@
         "text"
       ],
       "createdAt": "2026-08-27"
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "slug": "openai-gpt-oss-20b",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "name": "OpenAI: gpt-oss-20b",
+      "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 117964,
+      "inputPer1M": 0.03,
+      "outputPer1M": 0.13,
+      "blendedPer1M": 0.055,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-08-05"
     },
     {
       "id": "qwen/qwen3.7-flash",
@@ -806,6 +832,32 @@
       "createdAt": "2025-01-10"
     },
     {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "slug": "deepseek-deepseek-v4-flash-0731",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 384000,
+      "inputPer1M": 0.06,
+      "outputPer1M": 0.18,
+      "blendedPer1M": 0.09,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-07-31"
+    },
+    {
       "id": "inclusionai/ling-3.0-flash-vl",
       "slug": "inclusionai-ling-3-0-flash-vl",
       "provider": "inclusionai",
@@ -1105,32 +1157,6 @@
         "text"
       ],
       "createdAt": "2026-08-01"
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "slug": "deepseek-deepseek-v4-flash-0731",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.0458,
-      "outputPer1M": 0.27,
-      "blendedPer1M": 0.1019,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-07-31"
     },
     {
       "id": "amazon/nova-lite-v1",
@@ -2520,32 +2546,6 @@
       "createdAt": "2025-04-28"
     },
     {
-      "id": "openai/gpt-oss-20b",
-      "slug": "openai-gpt-oss-20b",
-      "provider": "openai",
-      "providerLabel": "OpenAI",
-      "name": "OpenAI: gpt-oss-20b",
-      "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.17,
-      "outputPer1M": 0.36,
-      "blendedPer1M": 0.2175,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-08-05"
-    },
-    {
       "id": "openai/gpt-oss-safeguard-20b",
       "slug": "openai-gpt-oss-safeguard-20b",
       "provider": "openai",
@@ -3075,9 +3075,9 @@
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "contextLength": 262144,
       "maxCompletionTokens": 65536,
-      "inputPer1M": 0.102,
-      "outputPer1M": 0.765,
-      "blendedPer1M": 0.2678,
+      "inputPer1M": 0.107,
+      "outputPer1M": 0.799,
+      "blendedPer1M": 0.28,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,
@@ -3149,33 +3149,6 @@
         "text"
       ],
       "createdAt": "2026-02-04"
-    },
-    {
-      "id": "mistralai/mistral-saba",
-      "slug": "mistralai-mistral-saba",
-      "provider": "mistralai",
-      "providerLabel": "Mistral AI",
-      "name": "Mistral: Saba",
-      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",
-      "contextLength": 32768,
-      "maxCompletionTokens": 26214,
-      "inputPer1M": 0.2,
-      "outputPer1M": 0.6,
-      "blendedPer1M": 0.3,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-02-17"
     },
     {
       "id": "ricursiveai/ripple-65b-preview",
@@ -3283,6 +3256,32 @@
         "text"
       ],
       "createdAt": "2026-11-23"
+    },
+    {
+      "id": "deepseek/deepseek-v3.2",
+      "slug": "deepseek-deepseek-v3-2",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V3.2",
+      "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
+      "contextLength": 163840,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.28,
+      "outputPer1M": 0.42,
+      "blendedPer1M": 0.315,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-12-01"
     },
     {
       "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -3659,32 +3658,6 @@
         "text"
       ],
       "createdAt": "2025-09-17"
-    },
-    {
-      "id": "deepseek/deepseek-v3.2",
-      "slug": "deepseek-deepseek-v3-2",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V3.2",
-      "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
-      "contextLength": 163840,
-      "maxCompletionTokens": 147456,
-      "inputPer1M": 0.259,
-      "outputPer1M": 0.8,
-      "blendedPer1M": 0.3943,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-12-01"
     },
     {
       "id": "thedrummer/unslopnemo-12b",
@@ -4147,32 +4120,6 @@
       "createdAt": "2025-12-08"
     },
     {
-      "id": "deepseek/deepseek-chat",
-      "slug": "deepseek-deepseek-chat",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V3",
-      "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
-      "contextLength": 163840,
-      "maxCompletionTokens": 16000,
-      "inputPer1M": 0.2574,
-      "outputPer1M": 1.0287,
-      "blendedPer1M": 0.4502,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2024-12-26"
-    },
-    {
       "id": "deepseek/deepseek-v3.1-terminus",
       "slug": "deepseek-deepseek-v3-1-terminus",
       "provider": "deepseek",
@@ -4197,6 +4144,32 @@
         "text"
       ],
       "createdAt": "2025-09-22"
+    },
+    {
+      "id": "deepseek/deepseek-chat",
+      "slug": "deepseek-deepseek-chat",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V3",
+      "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
+      "contextLength": 163840,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.32,
+      "outputPer1M": 0.89,
+      "blendedPer1M": 0.4625,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2024-12-26"
     },
     {
       "id": "openai/gpt-5.4-nano",
@@ -4831,32 +4804,6 @@
         "text"
       ],
       "createdAt": "2026-11-21"
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "slug": "deepseek-deepseek-v4-pro",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 393216,
-      "inputPer1M": 0.2503,
-      "outputPer1M": 1.585,
-      "blendedPer1M": 0.584,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-24"
     },
     {
       "id": "qwen/qwen3.5-plus-02-15",
@@ -5577,33 +5524,6 @@
       "createdAt": "2025-12-01"
     },
     {
-      "id": "mistralai/devstral-2512",
-      "slug": "mistralai-devstral-2512",
-      "provider": "mistralai",
-      "providerLabel": "Mistral AI",
-      "name": "Mistral: Devstral 2 2512",
-      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 209715,
-      "inputPer1M": 0.4,
-      "outputPer1M": 2,
-      "blendedPer1M": 0.8,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-12-09"
-    },
-    {
       "id": "openai/gpt-5.4-mini:batch",
       "slug": "openai-gpt-5-4-mini-batch",
       "provider": "openai",
@@ -6253,6 +6173,32 @@
       "createdAt": "2025-07-25"
     },
     {
+      "id": "deepseek/deepseek-v4-pro",
+      "slug": "deepseek-deepseek-v4-pro",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 393216,
+      "inputPer1M": 0.89,
+      "outputPer1M": 1.5069,
+      "blendedPer1M": 1.0442,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-24"
+    },
+    {
       "id": "mistralai/mistral-large-4-0",
       "slug": "mistralai-mistral-large-4-0",
       "provider": "mistralai",
@@ -6498,32 +6444,6 @@
         "text"
       ],
       "createdAt": "2026-10-17"
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "slug": "openai-gpt-3-5-turbo-0613",
-      "provider": "openai",
-      "providerLabel": "OpenAI",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks. Training data up to Sep 2021.",
-      "contextLength": 4095,
-      "maxCompletionTokens": 3685,
-      "inputPer1M": 1,
-      "outputPer1M": 2,
-      "blendedPer1M": 1.25,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2024-01-25"
     },
     {
       "id": "x-ai/grok-4.3:batch",
@@ -8165,6 +8085,34 @@
       "createdAt": "2026-05-21"
     },
     {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "slug": "moonshotai-kimi-k3-1-pro",
+      "provider": "moonshotai",
+      "providerLabel": "Moonshot AI",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.253,
+      "outputPer1M": 8.1,
+      "blendedPer1M": 2.2148,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-23"
+    },
+    {
       "id": "~moonshotai/kimi-pro-latest",
       "slug": "moonshotai-kimi-pro-latest",
       "provider": "~moonshotai",
@@ -8277,34 +8225,6 @@
         "text"
       ],
       "createdAt": "2026-07-09"
-    },
-    {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "slug": "moonshotai-kimi-k3-1-pro",
-      "provider": "moonshotai",
-      "providerLabel": "Moonshot AI",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.253,
-      "outputPer1M": 8.8,
-      "blendedPer1M": 2.3898,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-10-23"
     },
     {
       "id": "x-ai/grok-4.6:batch",
@@ -8677,60 +8597,6 @@
       "createdAt": "2026-10-06"
     },
     {
-      "id": "mistralai/mistral-large",
-      "slug": "mistralai-mistral-large",
-      "provider": "mistralai",
-      "providerLabel": "Mistral AI",
-      "name": "Mistral Large",
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "contextLength": 128000,
-      "maxCompletionTokens": 102400,
-      "inputPer1M": 2,
-      "outputPer1M": 6,
-      "blendedPer1M": 3,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2024-02-26"
-    },
-    {
-      "id": "mistralai/mistral-large-2407",
-      "slug": "mistralai-mistral-large-2407",
-      "provider": "mistralai",
-      "providerLabel": "Mistral AI",
-      "name": "Mistral Large 2407",
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "contextLength": 131072,
-      "maxCompletionTokens": 104857,
-      "inputPer1M": 2,
-      "outputPer1M": 6,
-      "blendedPer1M": 3,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2024-11-19"
-    },
-    {
       "id": "mistralai/mistral-medium-3-5",
       "slug": "mistralai-mistral-medium-3-5",
       "provider": "mistralai",
@@ -8757,33 +8623,6 @@
         "text"
       ],
       "createdAt": "2026-04-30"
-    },
-    {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "slug": "mistralai-mixtral-8x22b-instruct",
-      "provider": "mistralai",
-      "providerLabel": "Mistral AI",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
-      "contextLength": 65536,
-      "maxCompletionTokens": 52428,
-      "inputPer1M": 2,
-      "outputPer1M": 6,
-      "blendedPer1M": 3,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2024-04-17"
     },
     {
       "id": "mistralai/pixtral-large-2502",
@@ -9005,32 +8844,6 @@
         "text"
       ],
       "createdAt": "2026-04-27"
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "slug": "openai-gpt-3-5-turbo-16k",
-      "provider": "openai",
-      "providerLabel": "OpenAI",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",
-      "contextLength": 16385,
-      "maxCompletionTokens": 4096,
-      "inputPer1M": 3,
-      "outputPer1M": 4,
-      "blendedPer1M": 3.25,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2023-08-28"
     },
     {
       "id": "google/gemini-3.5-flash",
@@ -12177,32 +11990,6 @@
         "text"
       ],
       "createdAt": "2025-06-10"
-    },
-    {
-      "id": "openai/gpt-4",
-      "slug": "openai-gpt-4",
-      "provider": "openai",
-      "providerLabel": "OpenAI",
-      "name": "OpenAI: GPT-4",
-      "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning...",
-      "contextLength": 8191,
-      "maxCompletionTokens": 4096,
-      "inputPer1M": 30,
-      "outputPer1M": 60,
-      "blendedPer1M": 37.5,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2023-05-28"
     },
     {
       "id": "openai/gpt-5-pro",

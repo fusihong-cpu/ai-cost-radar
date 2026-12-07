@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-06T14:07:21.617Z",
+  "fetchedAt": "2026-12-07T16:34:15.757Z",
   "source": "https://openrouter.ai/api/v1/models",
   "rawCount": 464,
   "skippedCount": 9,
@@ -247,6 +247,34 @@
         "text"
       ],
       "createdAt": "2026-08-27"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "slug": "z-ai-glm-5-3-flash",
+      "provider": "z-ai",
+      "providerLabel": "Z.ai",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 131072,
+      "inputPer1M": 0.0356,
+      "outputPer1M": 0.0815,
+      "blendedPer1M": 0.0471,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-26"
     },
     {
       "id": "openai/gpt-oss-20b",
@@ -886,33 +914,6 @@
       "createdAt": "2026-09-10"
     },
     {
-      "id": "inclusionai/lingsante-3.1-air-vl",
-      "slug": "inclusionai-lingsante-3-1-air-vl",
-      "provider": "inclusionai",
-      "providerLabel": "Inclusionai",
-      "name": "inclusionAI: LingSante 3.1 Air VL",
-      "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 32768,
-      "inputPer1M": 0.06,
-      "outputPer1M": 0.18,
-      "blendedPer1M": 0.09,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-11-26"
-    },
-    {
       "id": "prism-ml/ternary-bonsai-2-9b",
       "slug": "prism-ml-ternary-bonsai-2-9b",
       "provider": "prism-ml",
@@ -1020,6 +1021,33 @@
         "text"
       ],
       "createdAt": "2026-10-07"
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "slug": "google-gemma-3-27b-it",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemma 3 27B",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.08,
+      "outputPer1M": 0.16,
+      "blendedPer1M": 0.1,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-03-12"
     },
     {
       "id": "mistralai/ministral-3b-2512",
@@ -1264,34 +1292,6 @@
         "text"
       ],
       "createdAt": "2025-06-20"
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemma 4 26B A4B",
-      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 235929,
-      "inputPer1M": 0.0675,
-      "outputPer1M": 0.225,
-      "blendedPer1M": 0.1069,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-03"
     },
     {
       "id": "liquid/lfm-3-1.7b",
@@ -1642,6 +1642,34 @@
       "createdAt": "2025-04-28"
     },
     {
+      "id": "minimax/minimax-m3.1-flash",
+      "slug": "minimax-minimax-m3-1-flash",
+      "provider": "minimax",
+      "providerLabel": "MiniMax",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 524288,
+      "inputPer1M": 0.075,
+      "outputPer1M": 0.3,
+      "blendedPer1M": 0.1312,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-19"
+    },
+    {
       "id": "mistralai/mistral-small-2603:batch",
       "slug": "mistralai-mistral-small-2603-batch",
       "provider": "mistralai",
@@ -1695,6 +1723,34 @@
         "text"
       ],
       "createdAt": "2024-07-18"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemma 4 26B A4B",
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 235929,
+      "inputPer1M": 0.09,
+      "outputPer1M": 0.27,
+      "blendedPer1M": 0.135,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-03"
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -1751,6 +1807,32 @@
         "text"
       ],
       "createdAt": "2025-08-07"
+    },
+    {
+      "id": "tencent/hy3",
+      "slug": "tencent-hy3",
+      "provider": "tencent",
+      "providerLabel": "Tencent",
+      "name": "Tencent: Hy3",
+      "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 128000,
+      "inputPer1M": 0.0825,
+      "outputPer1M": 0.33,
+      "blendedPer1M": 0.1444,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-07-06"
     },
     {
       "id": "z-ai/glm-4.7-flash",
@@ -2018,33 +2100,6 @@
       "createdAt": "2026-09-10"
     },
     {
-      "id": "google/gemma-3-27b-it",
-      "slug": "google-gemma-3-27b-it",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemma 3 27B",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 117964,
-      "inputPer1M": 0.08,
-      "outputPer1M": 0.45,
-      "blendedPer1M": 0.1725,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-03-12"
-    },
-    {
       "id": "bytedance-seed/seed-2.0-mini",
       "slug": "bytedance-seed-seed-2-0-mini",
       "provider": "bytedance-seed",
@@ -2185,6 +2240,33 @@
         "text"
       ],
       "createdAt": "2026-10-28"
+    },
+    {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "slug": "inclusionai-lingsante-3-1-air-vl",
+      "provider": "inclusionai",
+      "providerLabel": "Inclusionai",
+      "name": "inclusionAI: LingSante 3.1 Air VL",
+      "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 32768,
+      "inputPer1M": 0.12,
+      "outputPer1M": 0.36,
+      "blendedPer1M": 0.18,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-26"
     },
     {
       "id": "meta-llama/llama-guard-4-12b",
@@ -2740,32 +2822,6 @@
       "createdAt": "2026-09-21"
     },
     {
-      "id": "tencent/hy3",
-      "slug": "tencent-hy3",
-      "provider": "tencent",
-      "providerLabel": "Tencent",
-      "name": "Tencent: Hy3",
-      "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 128000,
-      "inputPer1M": 0.132,
-      "outputPer1M": 0.528,
-      "blendedPer1M": 0.231,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-07-06"
-    },
-    {
       "id": "openai/gpt-5.4-nano:batch",
       "slug": "openai-gpt-5-4-nano-batch",
       "provider": "openai",
@@ -2821,34 +2877,6 @@
       "createdAt": "2026-11-09"
     },
     {
-      "id": "z-ai/glm-5.3-flash",
-      "slug": "z-ai-glm-5-3-flash",
-      "provider": "z-ai",
-      "providerLabel": "Z.ai",
-      "name": "Z.ai: GLM 5.3 Flash",
-      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.5,
-      "blendedPer1M": 0.2375,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-26"
-    },
-    {
       "id": "google/gemma-4-31b-it",
       "slug": "google-gemma-4-31b-it",
       "provider": "google",
@@ -2901,34 +2929,6 @@
         "text"
       ],
       "createdAt": "2024-08-30"
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "slug": "minimax-minimax-m3-1-flash",
-      "provider": "minimax",
-      "providerLabel": "MiniMax",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 524288,
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.6,
-      "blendedPer1M": 0.2625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-10-19"
     },
     {
       "id": "mistralai/mistral-small-2603",
@@ -3067,34 +3067,6 @@
       "createdAt": "2026-08-10"
     },
     {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "slug": "qwen-qwen3-6-35b-a3b",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3.6 35B A3B",
-      "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.107,
-      "outputPer1M": 0.799,
-      "blendedPer1M": 0.28,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-27"
-    },
-    {
       "id": "google/gemini-3.1-flash-lite:batch",
       "slug": "google-gemini-3-1-flash-lite-batch",
       "provider": "google",
@@ -3229,33 +3201,32 @@
       "createdAt": "2025-07-21"
     },
     {
-      "id": "xiaomi/mimo-v2.6-flash-mopd",
-      "slug": "xiaomi-mimo-v2-6-flash-mopd",
-      "provider": "xiaomi",
-      "providerLabel": "Xiaomi",
-      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-      "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 32768,
-      "inputPer1M": 0.25,
-      "outputPer1M": 0.5,
-      "blendedPer1M": 0.3125,
+      "id": "qwen/qwen3.6-35b-a3b",
+      "slug": "qwen-qwen3-6-35b-a3b",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.117,
+      "outputPer1M": 0.878,
+      "blendedPer1M": 0.3073,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,
-      "supportsAudio": true,
+      "supportsAudio": false,
       "supportsTools": true,
       "supportsReasoning": true,
       "inputModalities": [
         "text",
         "image",
-        "video",
-        "audio"
+        "video"
       ],
       "outputModalities": [
         "text"
       ],
-      "createdAt": "2026-11-23"
+      "createdAt": "2026-04-27"
     },
     {
       "id": "deepseek/deepseek-v3.2",
@@ -4309,6 +4280,32 @@
       "createdAt": "2026-09-25"
     },
     {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "slug": "baidu-ernie-5-5-flash-preview",
+      "provider": "baidu",
+      "providerLabel": "Baidu",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
+      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+      "contextLength": 1024000,
+      "maxCompletionTokens": 921600,
+      "inputPer1M": 0.28,
+      "outputPer1M": 1.13,
+      "blendedPer1M": 0.4925,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-10"
+    },
+    {
       "id": "thinkingmachines/inkling-small:batch",
       "slug": "thinkingmachines-inkling-small-batch",
       "provider": "thinkingmachines",
@@ -4998,6 +4995,35 @@
       "createdAt": "2026-11-25"
     },
     {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "slug": "xiaomi-mimo-v2-6-flash-mopd",
+      "provider": "xiaomi",
+      "providerLabel": "Xiaomi",
+      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 32768,
+      "inputPer1M": 0.5,
+      "outputPer1M": 1,
+      "blendedPer1M": 0.625,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": true,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-23"
+    },
+    {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
       "slug": "qwen-qwen3-vl-235b-a22b-instruct",
       "provider": "qwen",
@@ -5214,34 +5240,6 @@
         "text"
       ],
       "createdAt": "2025-11-13"
-    },
-    {
-      "id": "qwen/qwen3.6-27b",
-      "slug": "qwen-qwen3-6-27b",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3.6 27B",
-      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.25,
-      "outputPer1M": 2,
-      "blendedPer1M": 0.6875,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-27"
     },
     {
       "id": "openai/gpt-4.1-mini",
@@ -5522,6 +5520,34 @@
         "text"
       ],
       "createdAt": "2025-12-01"
+    },
+    {
+      "id": "qwen/qwen3.6-27b",
+      "slug": "qwen-qwen3-6-27b",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3.6 27B",
+      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.25,
+      "outputPer1M": 2.43,
+      "blendedPer1M": 0.795,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-27"
     },
     {
       "id": "openai/gpt-5.4-mini:batch",
@@ -5929,6 +5955,32 @@
       "createdAt": "2025-09-26"
     },
     {
+      "id": "deepseek/deepseek-v4-pro",
+      "slug": "deepseek-deepseek-v4-pro",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 393216,
+      "inputPer1M": 0.7978,
+      "outputPer1M": 1.564,
+      "blendedPer1M": 0.9894,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-24"
+    },
+    {
       "id": "aion-labs/aion-2.0",
       "slug": "aion-labs-aion-2-0",
       "provider": "aion-labs",
@@ -6173,32 +6225,6 @@
       "createdAt": "2025-07-25"
     },
     {
-      "id": "deepseek/deepseek-v4-pro",
-      "slug": "deepseek-deepseek-v4-pro",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 393216,
-      "inputPer1M": 0.89,
-      "outputPer1M": 1.5069,
-      "blendedPer1M": 1.0442,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-24"
-    },
-    {
       "id": "mistralai/mistral-large-4-0",
       "slug": "mistralai-mistral-large-4-0",
       "provider": "mistralai",
@@ -6366,58 +6392,6 @@
       "createdAt": "2025-07-07"
     },
     {
-      "id": "~deepseek/deepseek-pro-latest",
-      "slug": "deepseek-deepseek-pro-latest",
-      "provider": "~deepseek",
-      "providerLabel": "~deepseek",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 393216,
-      "inputPer1M": 0.1307,
-      "outputPer1M": 4.4,
-      "blendedPer1M": 1.198,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-14"
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "slug": "deepseek-deepseek-v4-pro-0813",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 393216,
-      "inputPer1M": 0.1307,
-      "outputPer1M": 4.4,
-      "blendedPer1M": 1.198,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-12"
-    },
-    {
       "id": "elorian/glimpse",
       "slug": "elorian-glimpse",
       "provider": "elorian",
@@ -6444,6 +6418,58 @@
         "text"
       ],
       "createdAt": "2026-10-17"
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "slug": "deepseek-deepseek-pro-latest",
+      "provider": "~deepseek",
+      "providerLabel": "~deepseek",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 393216,
+      "inputPer1M": 0.1568,
+      "outputPer1M": 4.4,
+      "blendedPer1M": 1.2176,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 393216,
+      "inputPer1M": 0.1568,
+      "outputPer1M": 4.4,
+      "blendedPer1M": 1.2176,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-12"
     },
     {
       "id": "x-ai/grok-4.3:batch",
@@ -6508,7 +6534,7 @@
       "name": "Tencent: Hy4 preview",
       "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
       "contextLength": 1048576,
-      "maxCompletionTokens": 64000,
+      "maxCompletionTokens": 262144,
       "inputPer1M": 0.834,
       "outputPer1M": 2.501,
       "blendedPer1M": 1.2508,
@@ -12128,32 +12154,6 @@
         "text"
       ],
       "createdAt": "2026-12-02"
-    },
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "slug": "baidu-ernie-5-5-flash-preview-free",
-      "provider": "baidu",
-      "providerLabel": "Baidu",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
-      "contextLength": 1024000,
-      "maxCompletionTokens": 921600,
-      "inputPer1M": 0,
-      "outputPer1M": 0,
-      "blendedPer1M": 0,
-      "requestUsd": 0,
-      "isFree": true,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-11-10"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",

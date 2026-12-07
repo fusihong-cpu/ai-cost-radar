@@ -1,6 +1,169 @@
 {
-  "updatedAt": "2026-12-06T14:07:21.617Z",
+  "updatedAt": "2026-12-07T16:34:15.757Z",
   "entries": [
+    {
+      "timestamp": "2026-12-07T16:34:15.757Z",
+      "isInitialBaseline": false,
+      "totalModels": 455,
+      "addedCount": 1,
+      "removedCount": 1,
+      "priceDropCount": 5,
+      "priceIncreaseCount": 7,
+      "added": [
+        {
+          "id": "baidu/ernie-5.5-flash-preview",
+          "name": "Baidu: ERNIE-5.5-Flash-Preview",
+          "provider": "baidu",
+          "providerLabel": "Baidu",
+          "inputPer1M": 0.28,
+          "outputPer1M": 1.13,
+          "isFree": false
+        }
+      ],
+      "removed": [
+        {
+          "id": "baidu/ernie-5.5-flash-preview:free",
+          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+          "provider": "baidu"
+        }
+      ],
+      "priceDrops": [
+        {
+          "id": "z-ai/glm-5.3-flash",
+          "name": "Z.ai: GLM 5.3 Flash",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 0.15,
+          "inputPer1M": 0.0356,
+          "prevOutputPer1M": 0.5,
+          "outputPer1M": 0.0815,
+          "pctChange": -80.2
+        },
+        {
+          "id": "google/gemma-3-27b-it",
+          "name": "Google: Gemma 3 27B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.08,
+          "inputPer1M": 0.08,
+          "prevOutputPer1M": 0.45,
+          "outputPer1M": 0.16,
+          "pctChange": -42
+        },
+        {
+          "id": "minimax/minimax-m3.1-flash",
+          "name": "MiniMax: MiniMax M3.1 Flash",
+          "provider": "minimax",
+          "providerLabel": "MiniMax",
+          "prevInputPer1M": 0.15,
+          "inputPer1M": 0.075,
+          "prevOutputPer1M": 0.6,
+          "outputPer1M": 0.3,
+          "pctChange": -50
+        },
+        {
+          "id": "tencent/hy3",
+          "name": "Tencent: Hy3",
+          "provider": "tencent",
+          "providerLabel": "Tencent",
+          "prevInputPer1M": 0.132,
+          "inputPer1M": 0.0825,
+          "prevOutputPer1M": 0.528,
+          "outputPer1M": 0.33,
+          "pctChange": -37.5
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.89,
+          "inputPer1M": 0.7978,
+          "prevOutputPer1M": 1.5069,
+          "outputPer1M": 1.564,
+          "pctChange": -5.2
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "name": "Google: Gemma 4 26B A4B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.0675,
+          "inputPer1M": 0.09,
+          "prevOutputPer1M": 0.225,
+          "outputPer1M": 0.27,
+          "pctChange": 26.3
+        },
+        {
+          "id": "inclusionai/lingsante-3.1-air-vl",
+          "name": "inclusionAI: LingSante 3.1 Air VL",
+          "provider": "inclusionai",
+          "providerLabel": "Inclusionai",
+          "prevInputPer1M": 0.06,
+          "inputPer1M": 0.12,
+          "prevOutputPer1M": 0.18,
+          "outputPer1M": 0.36,
+          "pctChange": 100
+        },
+        {
+          "id": "qwen/qwen3.6-35b-a3b",
+          "name": "Qwen: Qwen3.6 35B A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.107,
+          "inputPer1M": 0.117,
+          "prevOutputPer1M": 0.799,
+          "outputPer1M": 0.878,
+          "pctChange": 9.7
+        },
+        {
+          "id": "xiaomi/mimo-v2.6-flash-mopd",
+          "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+          "provider": "xiaomi",
+          "providerLabel": "Xiaomi",
+          "prevInputPer1M": 0.25,
+          "inputPer1M": 0.5,
+          "prevOutputPer1M": 0.5,
+          "outputPer1M": 1,
+          "pctChange": 100
+        },
+        {
+          "id": "qwen/qwen3.6-27b",
+          "name": "Qwen: Qwen3.6 27B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.25,
+          "inputPer1M": 0.25,
+          "prevOutputPer1M": 2,
+          "outputPer1M": 2.43,
+          "pctChange": 15.6
+        },
+        {
+          "id": "~deepseek/deepseek-pro-latest",
+          "name": "DeepSeek: DeepSeek Pro Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.1307,
+          "inputPer1M": 0.1568,
+          "prevOutputPer1M": 4.4,
+          "outputPer1M": 4.4,
+          "pctChange": 1.6
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro-0813",
+          "name": "DeepSeek: DeepSeek V4 Pro 0813",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.1307,
+          "inputPer1M": 0.1568,
+          "prevOutputPer1M": 4.4,
+          "outputPer1M": 4.4,
+          "pctChange": 1.6
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-06T14:07:21.617Z",
       "isInitialBaseline": false,

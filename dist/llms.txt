@@ -1,6 +1,6 @@
 # AI Cost Radar
 
-> Live automated LLM API pricing directory and monthly cost calculator tracking 466 models. Last QA-verified sync: 2026-12-09T18:37:40.936Z.
+> Live automated LLM API pricing directory and monthly cost calculator tracking 465 models. Last QA-verified sync: 2026-12-10T20:29:45.343Z.
 
 ## Machine-Readable Endpoints
 - Full JSON Pricing Feed: https://ai-cost-radar.pages.dev/data/models.json
@@ -30,8 +30,9 @@
 | z-ai/glm-5.3-flash:batch | Z.ai | $0.023 | $0.068 | $0.034 | 1.0M |
 | thinkingmachines/inkling-2-mini:tee | Thinkingmachines | $0.024 | $0.097 | $0.042 | 262K |
 | sao10k/l3-lunaris-8b | Sao10k | $0.040 | $0.050 | $0.043 | 8K |
+| nvidia/nemotron-3.5-lightning | NVIDIA | $0.025 | $0.100 | $0.044 | 1.0M |
 | openai/gpt-oss-20b:batch | OpenAI | $0.024 | $0.112 | $0.046 | 131K |
-| ~z-ai/glm-flash-latest | ~z Ai | $0.040 | $0.078 | $0.050 | 1.0M |
+| ~z-ai/glm-flash-latest | ~z Ai | $0.036 | $0.078 | $0.046 | 1.0M |
 | qwen/qwen4-35b-a3b | Qwen | $0.024 | $0.144 | $0.054 | 1.0M |
 | openai/gpt-oss-20b | OpenAI | $0.030 | $0.130 | $0.055 | 131K |
 | qwen/qwen3.7-flash | Qwen | $0.030 | $0.130 | $0.055 | 1M |
@@ -43,7 +44,6 @@
 | google/gemma-3-4b-it | Google | $0.050 | $0.100 | $0.063 | 131K |
 | deepseek/deepseek-v4.1-flash-1017:batch | DeepSeek | $0.035 | $0.149 | $0.064 | 1.0M |
 | ~deepseek/deepseek-flash-latest | ~deepseek | $0.020 | $0.200 | $0.065 | 1.0M |
-| deepseek/deepseek-v4.1-flash-1017 | DeepSeek | $0.020 | $0.200 | $0.065 | 1.0M |
 | cohere/command-r7b-12-2024 | Cohere | $0.037 | $0.150 | $0.066 | 128K |
 | openai/gpt-5-nano:batch | OpenAI | $0.025 | $0.200 | $0.069 | 400K |
 | deepseek/deepseek-v4-flash-0731:batch | DeepSeek | $0.048 | $0.144 | $0.072 | 1.0M |
@@ -61,6 +61,5 @@
 - `nvidia/nemotron-3.5-lightning:free` (NVIDIA, 1M context)
 - `nvidia/nemotron-3.5-super-vl:free` (NVIDIA, 1M context)
 - `openrouter/free` (Openrouter, 200K context)
-- `particle-ai/particle-1:free` (Particle Ai, 1.0M context)
 - `recursive/flint-v1.1:free` (Recursive, 262K context)
 - `scaledown/toolcall:free` (Scaledown, 1M context)

@@ -1,6 +1,6 @@
 # AI Cost Radar
 
-> Live automated LLM API pricing directory and monthly cost calculator tracking 457 models. Last QA-verified sync: 2026-12-12T20:20:03.075Z.
+> Live automated LLM API pricing directory and monthly cost calculator tracking 457 models. Last QA-verified sync: 2026-12-13T19:40:52.796Z.
 
 ## Machine-Readable Endpoints
 - Full JSON Pricing Feed: https://ai-cost-radar.pages.dev/data/models.json
@@ -31,7 +31,7 @@
 | thinkingmachines/inkling-2-mini:tee | Thinkingmachines | $0.024 | $0.097 | $0.042 | 262K |
 | sao10k/l3-lunaris-8b | Sao10k | $0.040 | $0.050 | $0.043 | 8K |
 | openai/gpt-oss-20b:batch | OpenAI | $0.024 | $0.112 | $0.046 | 131K |
-| ~z-ai/glm-flash-latest | ~z Ai | $0.036 | $0.078 | $0.046 | 1.0M |
+| ~z-ai/glm-flash-latest | ~z Ai | $0.036 | $0.082 | $0.047 | 1.0M |
 | google/gemma-4-26b-a4b-it:tee | Google | $0.032 | $0.117 | $0.053 | 262K |
 | qwen/qwen4-35b-a3b | Qwen | $0.024 | $0.144 | $0.054 | 1.0M |
 | openai/gpt-oss-20b | OpenAI | $0.030 | $0.130 | $0.055 | 131K |

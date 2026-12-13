@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-12T20:20:03.075Z",
+  "fetchedAt": "2026-12-13T19:40:52.796Z",
   "source": "https://openrouter.ai/api/v1/models",
   "rawCount": 466,
   "skippedCount": 9,
@@ -257,8 +257,8 @@
       "contextLength": 1048576,
       "maxCompletionTokens": 131072,
       "inputPer1M": 0.0356,
-      "outputPer1M": 0.0784,
-      "blendedPer1M": 0.0463,
+      "outputPer1M": 0.0815,
+      "blendedPer1M": 0.0471,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,
@@ -969,34 +969,6 @@
       "createdAt": "2026-10-16"
     },
     {
-      "id": "qwen/qwen3.5-9b",
-      "slug": "qwen-qwen3-5-9b",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3.5-9B",
-      "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 40960,
-      "inputPer1M": 0.083,
-      "outputPer1M": 0.122,
-      "blendedPer1M": 0.0928,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-03-10"
-    },
-    {
       "id": "inference-net/schematron-v2-small",
       "slug": "inference-net-schematron-v2-small",
       "provider": "inference-net",
@@ -1021,6 +993,34 @@
         "text"
       ],
       "createdAt": "2026-09-12"
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "slug": "qwen-qwen3-5-9b",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3.5-9B",
+      "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 40960,
+      "inputPer1M": 0.085,
+      "outputPer1M": 0.125,
+      "blendedPer1M": 0.095,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-03-10"
     },
     {
       "id": "anthropic/claude-haiku-5.5:batch",
@@ -2077,33 +2077,6 @@
       "createdAt": "2026-11-24"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "slug": "deepseek-deepseek-v4-1-flash",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.2,
-      "blendedPer1M": 0.1625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-10"
-    },
-    {
       "id": "bytedance-seed/seed-2.0-mini",
       "slug": "bytedance-seed-seed-2-0-mini",
       "provider": "bytedance-seed",
@@ -2604,6 +2577,33 @@
         "text"
       ],
       "createdAt": "2025-07-21"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "slug": "deepseek-deepseek-v4-1-flash",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 393216,
+      "inputPer1M": 0.14,
+      "outputPer1M": 0.42,
+      "blendedPer1M": 0.21,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-09-10"
     },
     {
       "id": "liquid/lfm-2.5-24b-a2b",
@@ -3526,6 +3526,33 @@
         "text"
       ],
       "createdAt": "2024-09-19"
+    },
+    {
+      "id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "slug": "qwen-qwen3-vl-235b-a22b-instruct",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3 VL 235B A22B Instruct",
+      "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets general vision-language use (VQA, document parsing, chart/table...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.2,
+      "outputPer1M": 0.88,
+      "blendedPer1M": 0.37,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-09-23"
     },
     {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
@@ -5217,33 +5244,6 @@
       "createdAt": "2026-11-04"
     },
     {
-      "id": "qwen/qwen3-vl-235b-a22b-instruct",
-      "slug": "qwen-qwen3-vl-235b-a22b-instruct",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3 VL 235B A22B Instruct",
-      "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets general vision-language use (VQA, document parsing, chart/table...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 32768,
-      "inputPer1M": 0.21,
-      "outputPer1M": 1.9,
-      "blendedPer1M": 0.6325,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-09-23"
-    },
-    {
       "id": "thinkingmachines/inkling-small",
       "slug": "thinkingmachines-inkling-small",
       "provider": "thinkingmachines",
@@ -5543,32 +5543,6 @@
         "text"
       ],
       "createdAt": "2026-04-02"
-    },
-    {
-      "id": "z-ai/glm-4.7",
-      "slug": "z-ai-glm-4-7",
-      "provider": "z-ai",
-      "providerLabel": "Z.ai",
-      "name": "Z.ai: GLM 4.7",
-      "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
-      "contextLength": 202752,
-      "maxCompletionTokens": 131072,
-      "inputPer1M": 0.4,
-      "outputPer1M": 1.75,
-      "blendedPer1M": 0.7375,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-12-22"
     },
     {
       "id": "qwen/qwen-2.5-coder-32b-instruct",
@@ -6472,6 +6446,32 @@
       "createdAt": "2025-07-25"
     },
     {
+      "id": "z-ai/glm-4.7",
+      "slug": "z-ai-glm-4-7",
+      "provider": "z-ai",
+      "providerLabel": "Z.ai",
+      "name": "Z.ai: GLM 4.7",
+      "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
+      "contextLength": 202752,
+      "maxCompletionTokens": 131072,
+      "inputPer1M": 0.6,
+      "outputPer1M": 2.2,
+      "blendedPer1M": 1,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-12-22"
+    },
+    {
       "id": "deepseek/deepseek-v4-pro",
       "slug": "deepseek-deepseek-v4-pro",
       "provider": "deepseek",
@@ -6553,32 +6553,30 @@
       "createdAt": "2026-01-19"
     },
     {
-      "id": "qwen/qwen3.5-397b-a17b",
-      "slug": "qwen-qwen3-5-397b-a17b",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3.5 397B A17B",
-      "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 81920,
-      "inputPer1M": 0.45,
-      "outputPer1M": 3,
-      "blendedPer1M": 1.0875,
+      "id": "z-ai/glm-5.2",
+      "slug": "z-ai-glm-5-2",
+      "provider": "z-ai",
+      "providerLabel": "Z.ai",
+      "name": "Z.ai: GLM 5.2",
+      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.62,
+      "outputPer1M": 2.42,
+      "blendedPer1M": 1.07,
       "requestUsd": 0,
       "isFree": false,
-      "supportsVision": true,
+      "supportsVision": false,
       "supportsAudio": false,
       "supportsTools": true,
       "supportsReasoning": true,
       "inputModalities": [
-        "text",
-        "image",
-        "video"
+        "text"
       ],
       "outputModalities": [
         "text"
       ],
-      "createdAt": "2026-02-16"
+      "createdAt": "2026-06-16"
     },
     {
       "id": "google/gemini-3-flash-preview",
@@ -6803,6 +6801,34 @@
       "createdAt": "2026-06-12"
     },
     {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "slug": "qwen-qwen3-5-397b-a17b",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3.5 397B A17B",
+      "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 64000,
+      "inputPer1M": 0.6,
+      "outputPer1M": 3.6,
+      "blendedPer1M": 1.35,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-02-16"
+    },
+    {
       "id": "minimax/minimax-m4",
       "slug": "minimax-minimax-m4",
       "provider": "minimax",
@@ -6962,32 +6988,6 @@
         "text"
       ],
       "createdAt": "2026-04-07"
-    },
-    {
-      "id": "z-ai/glm-5.2",
-      "slug": "z-ai-glm-5-2",
-      "provider": "z-ai",
-      "providerLabel": "Z.ai",
-      "name": "Z.ai: GLM 5.2",
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.007,
-      "outputPer1M": 5.8,
-      "blendedPer1M": 1.4553,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-06-16"
     },
     {
       "id": "amazon/ergo-1.0",
@@ -8277,6 +8277,34 @@
       "createdAt": "2026-05-21"
     },
     {
+      "id": "~moonshotai/kimi-pro-latest",
+      "slug": "moonshotai-kimi-pro-latest",
+      "provider": "~moonshotai",
+      "providerLabel": "~moonshotai",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 693000,
+      "inputPer1M": 0.253,
+      "outputPer1M": 8.1,
+      "blendedPer1M": 2.2148,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-30"
+    },
+    {
       "id": "moonshotai/kimi-k3.1-pro",
       "slug": "moonshotai-kimi-k3-1-pro",
       "provider": "moonshotai",
@@ -8303,34 +8331,6 @@
         "text"
       ],
       "createdAt": "2026-10-23"
-    },
-    {
-      "id": "~moonshotai/kimi-pro-latest",
-      "slug": "moonshotai-kimi-pro-latest",
-      "provider": "~moonshotai",
-      "providerLabel": "~moonshotai",
-      "name": "MoonshotAI: Kimi Pro Latest",
-      "description": "This model always redirects to the latest model in the Kimi Pro family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.2403,
-      "outputPer1M": 8.1523,
-      "blendedPer1M": 2.2183,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-11-30"
     },
     {
       "id": "google/gemini-3.1-pro-preview:batch",
@@ -11459,34 +11459,6 @@
       "createdAt": "2026-04-24"
     },
     {
-      "id": "openai/gpt-5.6-sol",
-      "slug": "openai-gpt-5-6-sol",
-      "provider": "openai",
-      "providerLabel": "OpenAI",
-      "name": "OpenAI: GPT-5.6 Sol",
-      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
-      "contextLength": 1050000,
-      "maxCompletionTokens": 128000,
-      "inputPer1M": 5,
-      "outputPer1M": 30,
-      "blendedPer1M": 11.25,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-07-09"
-    },
-    {
       "id": "openai/gpt-5.6-sol-pro",
       "slug": "openai-gpt-5-6-sol-pro",
       "provider": "openai",
@@ -11596,6 +11568,34 @@
         "text"
       ],
       "createdAt": "2026-09-11"
+    },
+    {
+      "id": "openai/gpt-5.6-sol",
+      "slug": "openai-gpt-5-6-sol",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "name": "OpenAI: GPT-5.6 Sol",
+      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
+      "contextLength": 1050000,
+      "maxCompletionTokens": 128000,
+      "inputPer1M": 5.5,
+      "outputPer1M": 33,
+      "blendedPer1M": 12.375,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-07-09"
     },
     {
       "id": "anthropic/claude-opus-4.1:batch",

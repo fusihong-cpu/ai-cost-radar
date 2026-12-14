@@ -1,6 +1,6 @@
 # AI Cost Radar
 
-> Live automated LLM API pricing directory and monthly cost calculator tracking 457 models. Last QA-verified sync: 2026-12-13T19:40:52.796Z.
+> Live automated LLM API pricing directory and monthly cost calculator tracking 460 models. Last QA-verified sync: 2026-12-14T21:53:49.742Z.
 
 ## Machine-Readable Endpoints
 - Full JSON Pricing Feed: https://ai-cost-radar.pages.dev/data/models.json
@@ -11,12 +11,12 @@
 - [OpenAI API Pricing](https://ai-cost-radar.pages.dev/providers/openai.html): 92 models, from $0.046/1M blended
 - [Anthropic API Pricing](https://ai-cost-radar.pages.dev/providers/anthropic.html): 34 models, from $0.100/1M blended
 - [Google API Pricing](https://ai-cost-radar.pages.dev/providers/google.html): 52 models, from $0.053/1M blended
-- [DeepSeek API Pricing](https://ai-cost-radar.pages.dev/providers/deepseek.html): 18 models, from $0.064/1M blended
+- [DeepSeek API Pricing](https://ai-cost-radar.pages.dev/providers/deepseek.html): 19 models, from $0.064/1M blended
 - [Qwen API Pricing](https://ai-cost-radar.pages.dev/providers/qwen.html): 47 models, from $0.054/1M blended
 - [Meta Llama API Pricing](https://ai-cost-radar.pages.dev/providers/meta-llama.html): 7 models, from $0.058/1M blended
 - [xAI API Pricing](https://ai-cost-radar.pages.dev/providers/x-ai.html): 9 models, from $1.25/1M blended
 - [Mistral AI API Pricing](https://ai-cost-radar.pages.dev/providers/mistralai.html): 19 models, from $0.029/1M blended
-- [Z.ai API Pricing](https://ai-cost-radar.pages.dev/providers/z-ai.html): 22 models, from $0.034/1M blended
+- [Z.ai API Pricing](https://ai-cost-radar.pages.dev/providers/z-ai.html): 23 models, from $0.034/1M blended
 - [Meta API Pricing](https://ai-cost-radar.pages.dev/providers/meta.html): 11 models, from $0.125/1M blended
 
 ## Lowest-Cost Paid Models (USD per 1M tokens, 3:1 Blended)
@@ -31,7 +31,6 @@
 | thinkingmachines/inkling-2-mini:tee | Thinkingmachines | $0.024 | $0.097 | $0.042 | 262K |
 | sao10k/l3-lunaris-8b | Sao10k | $0.040 | $0.050 | $0.043 | 8K |
 | openai/gpt-oss-20b:batch | OpenAI | $0.024 | $0.112 | $0.046 | 131K |
-| ~z-ai/glm-flash-latest | ~z Ai | $0.036 | $0.082 | $0.047 | 1.0M |
 | google/gemma-4-26b-a4b-it:tee | Google | $0.032 | $0.117 | $0.053 | 262K |
 | qwen/qwen4-35b-a3b | Qwen | $0.024 | $0.144 | $0.054 | 1.0M |
 | openai/gpt-oss-20b | OpenAI | $0.030 | $0.130 | $0.055 | 131K |
@@ -40,6 +39,7 @@
 | meta-llama/llama-3.1-8b-instruct | Meta Llama | $0.050 | $0.080 | $0.058 | 131K |
 | mistralai/mistral-small-24b-instruct-2501 | Mistral AI | $0.050 | $0.080 | $0.058 | 33K |
 | inference-net/schematron-v2-turbo | Inference Net | $0.030 | $0.150 | $0.060 | 128K |
+| nvidia/nemotron-3.5-lightning | NVIDIA | $0.030 | $0.150 | $0.060 | 1.0M |
 | amazon/nova-micro-v1 | Amazon | $0.035 | $0.140 | $0.061 | 128K |
 | google/gemma-3-4b-it | Google | $0.050 | $0.100 | $0.063 | 131K |
 | deepseek/deepseek-v4.1-flash-1017:batch | DeepSeek | $0.035 | $0.149 | $0.064 | 1.0M |
@@ -50,6 +50,7 @@
 
 ## Notable Free-Tier Models ($0 / 1M tokens)
 - `~recursive/flint-latest:free` (~recursive, 262K context)
+- `~z-ai/glm-latest:free` (~z Ai, 1.0M context)
 - `google/gemma-4-26b-a4b-it:free` (Google, 262K context)
 - `google/gemma-4-31b-it:free` (Google, 262K context)
 - `google/lyria-3-clip-preview` (Google, 1.0M context)

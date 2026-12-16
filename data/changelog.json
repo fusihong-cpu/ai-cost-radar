@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-16T00:52:27.234Z",
+  "updatedAt": "2026-12-16T15:44:02.825Z",
   "entries": [
+    {
+      "timestamp": "2026-12-16T15:44:02.825Z",
+      "isInitialBaseline": false,
+      "totalModels": 464,
+      "addedCount": 1,
+      "removedCount": 1,
+      "priceDropCount": 2,
+      "priceIncreaseCount": 5,
+      "added": [
+        {
+          "id": "meta/muse-ember-1.1",
+          "name": "Meta: Muse Ember 1.1",
+          "provider": "meta",
+          "providerLabel": "Meta",
+          "inputPer1M": 0.07,
+          "outputPer1M": 0.35,
+          "isFree": false
+        }
+      ],
+      "removed": [
+        {
+          "id": "meta/muse-ember-1.1:free",
+          "name": "Meta: Muse Ember 1.1 (free)",
+          "provider": "meta"
+        }
+      ],
+      "priceDrops": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.036,
+          "inputPer1M": 0.045,
+          "prevOutputPer1M": 0.5,
+          "outputPer1M": 0.25,
+          "pctChange": -36.6
+        },
+        {
+          "id": "qwen/qwen3.5-35b-a3b",
+          "name": "Qwen: Qwen3.5-35B-A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.15,
+          "inputPer1M": 0.065,
+          "prevOutputPer1M": 1,
+          "outputPer1M": 0.75,
+          "pctChange": -34.8
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "qwen/qwen3.5-9b",
+          "name": "Qwen: Qwen3.5-9B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.074,
+          "inputPer1M": 0.085,
+          "prevOutputPer1M": 0.109,
+          "outputPer1M": 0.125,
+          "pctChange": 14.9
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "name": "Google: Gemma 4 26B A4B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.0765,
+          "inputPer1M": 0.09,
+          "prevOutputPer1M": 0.2295,
+          "outputPer1M": 0.27,
+          "pctChange": 17.6
+        },
+        {
+          "id": "qwen/qwen3.6-35b-a3b",
+          "name": "Qwen: Qwen3.6 35B A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.117,
+          "inputPer1M": 0.12,
+          "prevOutputPer1M": 0.878,
+          "outputPer1M": 0.9,
+          "pctChange": 2.5
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.6018,
+          "inputPer1M": 0.857,
+          "prevOutputPer1M": 1.5239,
+          "outputPer1M": 1.5228,
+          "pctChange": 23
+        },
+        {
+          "id": "z-ai/glm-5.1",
+          "name": "Z.ai: GLM 5.1",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 0.9394,
+          "inputPer1M": 1.4,
+          "prevOutputPer1M": 2.9524,
+          "outputPer1M": 4.4,
+          "pctChange": 49
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-16T00:52:27.234Z",
       "isInitialBaseline": false,

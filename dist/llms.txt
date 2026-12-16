@@ -1,6 +1,6 @@
 # AI Cost Radar
 
-> Live automated LLM API pricing directory and monthly cost calculator tracking 464 models. Last QA-verified sync: 2026-12-16T00:52:27.234Z.
+> Live automated LLM API pricing directory and monthly cost calculator tracking 464 models. Last QA-verified sync: 2026-12-16T15:44:02.825Z.
 
 ## Machine-Readable Endpoints
 - Full JSON Pricing Feed: https://ai-cost-radar.pages.dev/data/models.json
@@ -57,10 +57,10 @@
 - `google/lyria-3-pro-preview` (Google, 1.0M context)
 - `google/lyria-4` (Google, 1.0M context)
 - `liquid/lfm-3-1.7b:free` (Liquid, 262K context)
-- `meta/muse-ember-1.1:free` (Meta, 1.0M context)
 - `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` (NVIDIA, 256K context)
 - `nvidia/nemotron-3-ultra-550b-a55b:free` (NVIDIA, 1M context)
 - `nvidia/nemotron-3.5-lightning:free` (NVIDIA, 1M context)
 - `nvidia/nemotron-3.5-super-vl:free` (NVIDIA, 1M context)
 - `openrouter/free` (Openrouter, 200K context)
 - `recursive/flint-v1.1:free` (Recursive, 262K context)
+- `scaledown/toolcall-fast:free` (Scaledown, 100K context)

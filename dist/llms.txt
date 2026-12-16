@@ -1,6 +1,6 @@
 # AI Cost Radar
 
-> Live automated LLM API pricing directory and monthly cost calculator tracking 460 models. Last QA-verified sync: 2026-12-14T21:53:49.742Z.
+> Live automated LLM API pricing directory and monthly cost calculator tracking 464 models. Last QA-verified sync: 2026-12-16T00:52:27.234Z.
 
 ## Machine-Readable Endpoints
 - Full JSON Pricing Feed: https://ai-cost-radar.pages.dev/data/models.json
@@ -10,9 +10,9 @@
 ## Provider Comparison Pages
 - [OpenAI API Pricing](https://ai-cost-radar.pages.dev/providers/openai.html): 92 models, from $0.046/1M blended
 - [Anthropic API Pricing](https://ai-cost-radar.pages.dev/providers/anthropic.html): 34 models, from $0.100/1M blended
-- [Google API Pricing](https://ai-cost-radar.pages.dev/providers/google.html): 52 models, from $0.053/1M blended
-- [DeepSeek API Pricing](https://ai-cost-radar.pages.dev/providers/deepseek.html): 19 models, from $0.064/1M blended
-- [Qwen API Pricing](https://ai-cost-radar.pages.dev/providers/qwen.html): 47 models, from $0.054/1M blended
+- [Google API Pricing](https://ai-cost-radar.pages.dev/providers/google.html): 53 models, from $0.053/1M blended
+- [DeepSeek API Pricing](https://ai-cost-radar.pages.dev/providers/deepseek.html): 20 models, from $0.064/1M blended
+- [Qwen API Pricing](https://ai-cost-radar.pages.dev/providers/qwen.html): 48 models, from $0.054/1M blended
 - [Meta Llama API Pricing](https://ai-cost-radar.pages.dev/providers/meta-llama.html): 7 models, from $0.058/1M blended
 - [xAI API Pricing](https://ai-cost-radar.pages.dev/providers/x-ai.html): 9 models, from $1.25/1M blended
 - [Mistral AI API Pricing](https://ai-cost-radar.pages.dev/providers/mistralai.html): 19 models, from $0.029/1M blended
@@ -22,7 +22,6 @@
 ## Lowest-Cost Paid Models (USD per 1M tokens, 3:1 Blended)
 | Model ID | Provider | Input / 1M | Output / 1M | Blended / 1M | Context |
 | --- | --- | ---: | ---: | ---: | ---: |
-| upstage/solar-mini-4-5 | Upstage | $0.010 | $0.040 | $0.018 | 524K |
 | mistralai/mistral-nemo | Mistral AI | $0.029 | $0.030 | $0.029 | 131K |
 | scaledown/extract | Scaledown | $0.040 | Free | $0.030 | 1M |
 | scaledown/summarize | Scaledown | $0.040 | Free | $0.030 | 1M |
@@ -31,6 +30,7 @@
 | thinkingmachines/inkling-2-mini:tee | Thinkingmachines | $0.024 | $0.097 | $0.042 | 262K |
 | sao10k/l3-lunaris-8b | Sao10k | $0.040 | $0.050 | $0.043 | 8K |
 | openai/gpt-oss-20b:batch | OpenAI | $0.024 | $0.112 | $0.046 | 131K |
+| upstage/solar-mini-4-5 | Upstage | $0.030 | $0.120 | $0.052 | 524K |
 | google/gemma-4-26b-a4b-it:tee | Google | $0.032 | $0.117 | $0.053 | 262K |
 | qwen/qwen4-35b-a3b | Qwen | $0.024 | $0.144 | $0.054 | 1.0M |
 | openai/gpt-oss-20b | OpenAI | $0.030 | $0.130 | $0.055 | 131K |
@@ -55,6 +55,7 @@
 - `google/gemma-4-31b-it:free` (Google, 262K context)
 - `google/lyria-3-clip-preview` (Google, 1.0M context)
 - `google/lyria-3-pro-preview` (Google, 1.0M context)
+- `google/lyria-4` (Google, 1.0M context)
 - `liquid/lfm-3-1.7b:free` (Liquid, 262K context)
 - `meta/muse-ember-1.1:free` (Meta, 1.0M context)
 - `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` (NVIDIA, 256K context)
@@ -63,4 +64,3 @@
 - `nvidia/nemotron-3.5-super-vl:free` (NVIDIA, 1M context)
 - `openrouter/free` (Openrouter, 200K context)
 - `recursive/flint-v1.1:free` (Recursive, 262K context)
-- `scaledown/toolcall:free` (Scaledown, 1M context)

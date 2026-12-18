@@ -1,6 +1,6 @@
 # AI Cost Radar
 
-> Live automated LLM API pricing directory and monthly cost calculator tracking 463 models. Last QA-verified sync: 2026-12-17T11:23:21.864Z.
+> Live automated LLM API pricing directory and monthly cost calculator tracking 463 models. Last QA-verified sync: 2026-12-18T10:54:55.805Z.
 
 ## Machine-Readable Endpoints
 - Full JSON Pricing Feed: https://ai-cost-radar.pages.dev/data/models.json
@@ -10,14 +10,13 @@
 ## Provider Comparison Pages
 - [OpenAI API Pricing](https://ai-cost-radar.pages.dev/providers/openai.html): 92 models, from $0.046/1M blended
 - [Anthropic API Pricing](https://ai-cost-radar.pages.dev/providers/anthropic.html): 34 models, from $0.100/1M blended
-- [Google API Pricing](https://ai-cost-radar.pages.dev/providers/google.html): 53 models, from $0.053/1M blended
-- [DeepSeek API Pricing](https://ai-cost-radar.pages.dev/providers/deepseek.html): 20 models, from $0.064/1M blended
-- [Qwen API Pricing](https://ai-cost-radar.pages.dev/providers/qwen.html): 47 models, from $0.052/1M blended
+- [Google API Pricing](https://ai-cost-radar.pages.dev/providers/google.html): 53 models, from $0.055/1M blended
+- [DeepSeek API Pricing](https://ai-cost-radar.pages.dev/providers/deepseek.html): 21 models, from $0.064/1M blended
+- [Qwen API Pricing](https://ai-cost-radar.pages.dev/providers/qwen.html): 47 models, from $0.055/1M blended
 - [Meta Llama API Pricing](https://ai-cost-radar.pages.dev/providers/meta-llama.html): 7 models, from $0.058/1M blended
 - [xAI API Pricing](https://ai-cost-radar.pages.dev/providers/x-ai.html): 9 models, from $1.25/1M blended
-- [Mistral AI API Pricing](https://ai-cost-radar.pages.dev/providers/mistralai.html): 19 models, from $0.029/1M blended
+- [Mistral AI API Pricing](https://ai-cost-radar.pages.dev/providers/mistralai.html): 21 models, from $0.029/1M blended
 - [Z.ai API Pricing](https://ai-cost-radar.pages.dev/providers/z-ai.html): 23 models, from $0.034/1M blended
-- [Meta API Pricing](https://ai-cost-radar.pages.dev/providers/meta.html): 11 models, from $0.125/1M blended
 
 ## Lowest-Cost Paid Models (USD per 1M tokens, 3:1 Blended)
 | Model ID | Provider | Input / 1M | Output / 1M | Blended / 1M | Context |
@@ -27,12 +26,11 @@
 | scaledown/summarize | Scaledown | $0.040 | Free | $0.030 | 1M |
 | inclusionai/ling-3.0-flash | Inclusionai | $0.021 | $0.063 | $0.032 | 262K |
 | z-ai/glm-5.3-flash:batch | Z.ai | $0.023 | $0.068 | $0.034 | 1.0M |
-| thinkingmachines/inkling-2-mini:tee | Thinkingmachines | $0.024 | $0.097 | $0.042 | 262K |
 | sao10k/l3-lunaris-8b | Sao10k | $0.040 | $0.050 | $0.043 | 8K |
+| thinkingmachines/inkling-2-mini | Thinkingmachines | $0.025 | $0.099 | $0.043 | 1.0M |
 | openai/gpt-oss-20b:batch | OpenAI | $0.024 | $0.112 | $0.046 | 131K |
-| qwen/qwen4-35b-a3b | Qwen | $0.020 | $0.150 | $0.052 | 1.0M |
 | upstage/solar-mini-4-5 | Upstage | $0.030 | $0.120 | $0.052 | 524K |
-| google/gemma-4-26b-a4b-it:tee | Google | $0.032 | $0.117 | $0.053 | 262K |
+| google/gemma-4-26b-a4b-it | Google | $0.033 | $0.121 | $0.055 | 262K |
 | openai/gpt-oss-20b | OpenAI | $0.030 | $0.130 | $0.055 | 131K |
 | qwen/qwen3.7-flash | Qwen | $0.030 | $0.130 | $0.055 | 1M |
 | openai/gpt-oss-120b:batch | OpenAI | $0.030 | $0.136 | $0.056 | 131K |
@@ -41,10 +39,11 @@
 | inference-net/schematron-v2-turbo | Inference Net | $0.030 | $0.150 | $0.060 | 128K |
 | nvidia/nemotron-3.5-lightning | NVIDIA | $0.030 | $0.150 | $0.060 | 1.0M |
 | amazon/nova-micro-v1 | Amazon | $0.035 | $0.140 | $0.061 | 128K |
+| mistralai/mistral-5-nano | Mistral AI | $0.042 | $0.120 | $0.061 | 1.0M |
 | google/gemma-3-4b-it | Google | $0.050 | $0.100 | $0.063 | 131K |
 | deepseek/deepseek-v4.1-flash-1017:batch | DeepSeek | $0.035 | $0.149 | $0.064 | 1.0M |
-| qwen/qwen4-35b-a3b:tee | Qwen | $0.029 | $0.175 | $0.066 | 1.0M |
 | cohere/command-r7b-12-2024 | Cohere | $0.037 | $0.150 | $0.066 | 128K |
+| google/gemma-4-26b-a4b-it:tee | Google | $0.040 | $0.146 | $0.067 | 262K |
 | deepseek/deepseek-v4-flash-0731:batch | DeepSeek | $0.048 | $0.144 | $0.072 | 1.0M |
 | deepseek/deepseek-v4.1-flash-1214:batch | DeepSeek | $0.050 | $0.150 | $0.075 | 1.0M |
 

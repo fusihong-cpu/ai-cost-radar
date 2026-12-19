@@ -1,6 +1,362 @@
 {
-  "updatedAt": "2026-12-18T10:54:55.805Z",
+  "updatedAt": "2026-12-19T10:25:44.520Z",
   "entries": [
+    {
+      "timestamp": "2026-12-19T10:25:44.520Z",
+      "isInitialBaseline": false,
+      "totalModels": 470,
+      "addedCount": 11,
+      "removedCount": 4,
+      "priceDropCount": 13,
+      "priceIncreaseCount": 7,
+      "added": [
+        {
+          "id": "qwen/qwen4-35b-a3b:batch",
+          "name": "Qwen: Qwen4 35B A3B (batch)",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "inputPer1M": 0.03,
+          "outputPer1M": 0.18,
+          "isFree": false
+        },
+        {
+          "id": "prime-intellect/intellect-4",
+          "name": "Prime Intellect: INTELLECT-4",
+          "provider": "prime-intellect",
+          "providerLabel": "Prime Intellect",
+          "inputPer1M": 0.1,
+          "outputPer1M": 0.4,
+          "isFree": false
+        },
+        {
+          "id": "meta/muse-glimmer-1.5",
+          "name": "Meta: Muse Glimmer 1.5",
+          "provider": "meta",
+          "providerLabel": "Meta",
+          "inputPer1M": 0.3,
+          "outputPer1M": 1.2,
+          "isFree": false
+        },
+        {
+          "id": "amazon/ergo-1.0:batch",
+          "name": "Amazon Ergo (batch)",
+          "provider": "amazon",
+          "providerLabel": "Amazon",
+          "inputPer1M": 0.5,
+          "outputPer1M": 1.5,
+          "isFree": false
+        },
+        {
+          "id": "nex-agi/nex-ic",
+          "name": "Nex AGI: Nex-IC",
+          "provider": "nex-agi",
+          "providerLabel": "Nex Agi",
+          "inputPer1M": 0.6,
+          "outputPer1M": 2.4,
+          "isFree": false
+        },
+        {
+          "id": "google/gemini-helium:batch",
+          "name": "Google: Gemini Helium (batch)",
+          "provider": "google",
+          "providerLabel": "Google",
+          "inputPer1M": 0.75,
+          "outputPer1M": 3.75,
+          "isFree": false
+        },
+        {
+          "id": "~google/gemini-helium-latest",
+          "name": "Google: Gemini Helium Latest",
+          "provider": "~google",
+          "providerLabel": "~google",
+          "inputPer1M": 1.5,
+          "outputPer1M": 7.5,
+          "isFree": false
+        },
+        {
+          "id": "google/gemini-helium",
+          "name": "Google: Gemini Helium",
+          "provider": "google",
+          "providerLabel": "Google",
+          "inputPer1M": 1.5,
+          "outputPer1M": 7.5,
+          "isFree": false
+        },
+        {
+          "id": "~moonshotai/kimi-latest:tee",
+          "name": "MoonshotAI: Kimi Latest (TEE)",
+          "provider": "~moonshotai",
+          "providerLabel": "~moonshotai",
+          "inputPer1M": 1.85,
+          "outputPer1M": 9.5,
+          "isFree": false
+        },
+        {
+          "id": "moonshotai/kimi-k3:tee",
+          "name": "MoonshotAI: Kimi K3 (TEE)",
+          "provider": "moonshotai",
+          "providerLabel": "Moonshot AI",
+          "inputPer1M": 1.85,
+          "outputPer1M": 9.5,
+          "isFree": false
+        },
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "provider": "prime-intellect",
+          "providerLabel": "Prime Intellect",
+          "inputPer1M": 0,
+          "outputPer1M": 0,
+          "isFree": true
+        }
+      ],
+      "removed": [
+        {
+          "id": "z-ai/glm-4.5v",
+          "name": "Z.ai: GLM 4.5V",
+          "provider": "z-ai"
+        },
+        {
+          "id": "z-ai/glm-4.5",
+          "name": "Z.ai: GLM 4.5",
+          "provider": "z-ai"
+        },
+        {
+          "id": "z-ai/glm-5-turbo",
+          "name": "Z.ai: GLM 5 Turbo",
+          "provider": "z-ai"
+        },
+        {
+          "id": "~google/gemini-hydrogen-latest",
+          "name": "Google: Gemini Hydrogen Latest",
+          "provider": "~google"
+        }
+      ],
+      "priceDrops": [
+        {
+          "id": "nvidia/nemotron-3.5-lightning",
+          "name": "NVIDIA: Nemotron 3.5 Lightning",
+          "provider": "nvidia",
+          "providerLabel": "NVIDIA",
+          "prevInputPer1M": 0.03,
+          "inputPer1M": 0.02,
+          "prevOutputPer1M": 0.15,
+          "outputPer1M": 0.096,
+          "pctChange": -35
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen: Qwen4 35B A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.06,
+          "inputPer1M": 0.02,
+          "prevOutputPer1M": 0.36,
+          "outputPer1M": 0.15,
+          "pctChange": -61.1
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it:tee",
+          "name": "Google: Gemma 4 26B A4B  (TEE)",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.04,
+          "inputPer1M": 0.032,
+          "prevOutputPer1M": 0.146,
+          "outputPer1M": 0.117,
+          "pctChange": -19.8
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b:tee",
+          "name": "Qwen: Qwen4 35B A3B (TEE)",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.036,
+          "inputPer1M": 0.029,
+          "prevOutputPer1M": 0.22,
+          "outputPer1M": 0.175,
+          "pctChange": -20.1
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "name": "OpenAI: gpt-oss-120b",
+          "provider": "openai",
+          "providerLabel": "OpenAI",
+          "prevInputPer1M": 0.09,
+          "inputPer1M": 0.037,
+          "prevOutputPer1M": 0.36,
+          "outputPer1M": 0.17,
+          "pctChange": -55.4
+        },
+        {
+          "id": "google/gemma-4-31b-it:tee",
+          "name": "Google: Gemma 4 31B (TEE)",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.12,
+          "inputPer1M": 0.096,
+          "prevOutputPer1M": 0.37,
+          "outputPer1M": 0.296,
+          "pctChange": -20
+        },
+        {
+          "id": "deepseek/deepseek-chat",
+          "name": "DeepSeek: DeepSeek V3",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.32,
+          "inputPer1M": 0.2574,
+          "prevOutputPer1M": 0.89,
+          "outputPer1M": 1.0287,
+          "pctChange": -2.7
+        },
+        {
+          "id": "z-ai/glm-4.7",
+          "name": "Z.ai: GLM 4.7",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 0.6,
+          "inputPer1M": 0.4,
+          "prevOutputPer1M": 2.2,
+          "outputPer1M": 1.75,
+          "pctChange": -26.2
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest:tee",
+          "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.6,
+          "inputPer1M": 0.55,
+          "prevOutputPer1M": 1.45,
+          "outputPer1M": 1.4,
+          "pctChange": -6.2
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.6,
+          "inputPer1M": 0.55,
+          "prevOutputPer1M": 1.45,
+          "outputPer1M": 1.4,
+          "pctChange": -6.2
+        },
+        {
+          "id": "z-ai/glm-5",
+          "name": "Z.ai: GLM 5",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 1,
+          "inputPer1M": 0.6,
+          "prevOutputPer1M": 3.2,
+          "outputPer1M": 1.92,
+          "pctChange": -40
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.8882,
+          "inputPer1M": 0.8812,
+          "prevOutputPer1M": 1.5082,
+          "outputPer1M": 1.5082,
+          "pctChange": -0.5
+        },
+        {
+          "id": "z-ai/glm-5.1",
+          "name": "Z.ai: GLM 5.1",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 1.4,
+          "inputPer1M": 0.94,
+          "prevOutputPer1M": 4.4,
+          "outputPer1M": 2.95,
+          "pctChange": -32.9
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.05,
+          "inputPer1M": 0.048,
+          "prevOutputPer1M": 0.15,
+          "outputPer1M": 0.19,
+          "pctChange": 11.3
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "name": "Google: Gemma 4 26B A4B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.0329,
+          "inputPer1M": 0.0563,
+          "prevOutputPer1M": 0.1206,
+          "outputPer1M": 0.1688,
+          "pctChange": 54
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.034,
+          "inputPer1M": 0.034,
+          "prevOutputPer1M": 0.46,
+          "outputPer1M": 0.75,
+          "pctChange": 51.6
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.034,
+          "inputPer1M": 0.034,
+          "prevOutputPer1M": 0.46,
+          "outputPer1M": 0.75,
+          "pctChange": 51.6
+        },
+        {
+          "id": "qwen/qwen3.6-35b-a3b",
+          "name": "Qwen: Qwen3.6 35B A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.117,
+          "inputPer1M": 0.12,
+          "prevOutputPer1M": 0.878,
+          "outputPer1M": 0.9,
+          "pctChange": 2.5
+        },
+        {
+          "id": "meta/muse-glimmer-30b",
+          "name": "Meta: Muse Glimmer 30B",
+          "provider": "meta",
+          "providerLabel": "Meta",
+          "prevInputPer1M": 0.13,
+          "inputPer1M": 0.3,
+          "prevOutputPer1M": 0.9,
+          "outputPer1M": 1.2,
+          "pctChange": 62.8
+        },
+        {
+          "id": "qwen/qwen3.8-27b",
+          "name": "Qwen: Qwen3.8 27B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.04,
+          "inputPer1M": 0.06,
+          "prevOutputPer1M": 1.35,
+          "outputPer1M": 1.96,
+          "pctChange": 45.6
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-18T10:54:55.805Z",
       "isInitialBaseline": false,

@@ -1,6 +1,6 @@
 # AI Cost Radar
 
-> Live automated LLM API pricing directory and monthly cost calculator tracking 470 models. Last QA-verified sync: 2026-12-19T10:25:44.520Z.
+> Live automated LLM API pricing directory and monthly cost calculator tracking 470 models. Last QA-verified sync: 2026-12-20T10:31:23.577Z.
 
 ## Machine-Readable Endpoints
 - Full JSON Pricing Feed: https://ai-cost-radar.pages.dev/data/models.json

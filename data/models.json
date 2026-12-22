@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-21T12:30:47.788Z",
+  "fetchedAt": "2026-12-22T12:21:26.963Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "rawCount": 482,
+  "rawCount": 489,
   "skippedCount": 9,
-  "modelCount": 473,
+  "modelCount": 480,
   "models": [
     {
       "id": "mistralai/mistral-nemo",
@@ -141,6 +141,33 @@
         "text"
       ],
       "createdAt": "2026-08-26"
+    },
+    {
+      "id": "google/gemma-3-4b-it",
+      "slug": "google-gemma-3-4b-it",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemma 3 4B",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 117964,
+      "inputPer1M": 0.04,
+      "outputPer1M": 0.05,
+      "blendedPer1M": 0.0425,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": false,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-03-13"
     },
     {
       "id": "sao10k/l3-lunaris-8b",
@@ -541,33 +568,6 @@
       "createdAt": "2026-12-17"
     },
     {
-      "id": "google/gemma-3-4b-it",
-      "slug": "google-gemma-3-4b-it",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemma 3 4B",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 16384,
-      "inputPer1M": 0.05,
-      "outputPer1M": 0.1,
-      "blendedPer1M": 0.0625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": false,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-03-13"
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
       "slug": "deepseek-deepseek-v4-1-flash-1017-batch",
       "provider": "deepseek",
@@ -675,32 +675,6 @@
         "text"
       ],
       "createdAt": "2026-12-04"
-    },
-    {
-      "id": "openai/gpt-oss-120b",
-      "slug": "openai-gpt-oss-120b",
-      "provider": "openai",
-      "providerLabel": "OpenAI",
-      "name": "OpenAI: gpt-oss-120b",
-      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 117964,
-      "inputPer1M": 0.037,
-      "outputPer1M": 0.17,
-      "blendedPer1M": 0.0703,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-08-05"
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731:batch",
@@ -836,62 +810,6 @@
       "createdAt": "2026-08-20"
     },
     {
-      "id": "~z-ai/glm-flash-latest",
-      "slug": "z-ai-glm-flash-latest",
-      "provider": "~z-ai",
-      "providerLabel": "~z Ai",
-      "name": "Z.ai: GLM Flash Latest",
-      "description": "This model always redirects to the latest model in the GLM Flash family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.042,
-      "outputPer1M": 0.184,
-      "blendedPer1M": 0.0775,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-27"
-    },
-    {
-      "id": "z-ai/glm-5.3-flash",
-      "slug": "z-ai-glm-5-3-flash",
-      "provider": "z-ai",
-      "providerLabel": "Z.ai",
-      "name": "Z.ai: GLM 5.3 Flash",
-      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.042,
-      "outputPer1M": 0.184,
-      "blendedPer1M": 0.0775,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-26"
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
       "provider": "deepseek",
@@ -901,8 +819,8 @@
       "contextLength": 1048576,
       "maxCompletionTokens": 943718,
       "inputPer1M": 0.045,
-      "outputPer1M": 0.191,
-      "blendedPer1M": 0.0815,
+      "outputPer1M": 0.194,
+      "blendedPer1M": 0.0823,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,
@@ -943,34 +861,6 @@
         "text"
       ],
       "createdAt": "2026-08-31"
-    },
-    {
-      "id": "qwen/qwen3.5-9b",
-      "slug": "qwen-qwen3-5-9b",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3.5-9B",
-      "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 40960,
-      "inputPer1M": 0.075,
-      "outputPer1M": 0.11,
-      "blendedPer1M": 0.0837,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-03-10"
     },
     {
       "id": "gryphe/mythomax-l2-13b",
@@ -1128,6 +1018,34 @@
         "text"
       ],
       "createdAt": "2026-09-12"
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "slug": "qwen-qwen3-5-9b",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3.5-9B",
+      "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 40960,
+      "inputPer1M": 0.085,
+      "outputPer1M": 0.125,
+      "blendedPer1M": 0.095,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-03-10"
     },
     {
       "id": "anthropic/claude-haiku-5.5:batch",
@@ -1294,6 +1212,34 @@
         "text"
       ],
       "createdAt": "2026-03-20"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "slug": "subquadratic-subq-savant-1-5",
+      "provider": "subquadratic",
+      "providerLabel": "Subquadratic",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+      "contextLength": 4194304,
+      "maxCompletionTokens": 32768,
+      "inputPer1M": 0.05,
+      "outputPer1M": 0.25,
+      "blendedPer1M": 0.1,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-21"
     },
     {
       "id": "amazon/nova-lite-v1",
@@ -1861,6 +1807,60 @@
       "createdAt": "2026-12-08"
     },
     {
+      "id": "~deepseek/deepseek-flash-latest",
+      "slug": "deepseek-deepseek-flash-latest",
+      "provider": "~deepseek",
+      "providerLabel": "~deepseek",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.034,
+      "outputPer1M": 0.46,
+      "blendedPer1M": 0.1405,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.034,
+      "outputPer1M": 0.46,
+      "blendedPer1M": 0.1405,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-14"
+    },
+    {
       "id": "z-ai/glm-4.7-flash",
       "slug": "z-ai-glm-4-7-flash",
       "provider": "z-ai",
@@ -2102,6 +2102,32 @@
       "createdAt": "2026-03-11"
     },
     {
+      "id": "openai/gpt-oss-120b",
+      "slug": "openai-gpt-oss-120b",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "name": "OpenAI: gpt-oss-120b",
+      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 117964,
+      "inputPer1M": 0.09,
+      "outputPer1M": 0.36,
+      "blendedPer1M": 0.1575,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-08-05"
+    },
+    {
       "id": "upstage/solar-pro-4-contributor",
       "slug": "upstage-solar-pro-4-contributor",
       "provider": "upstage",
@@ -2269,60 +2295,6 @@
       "createdAt": "2026-09-21"
     },
     {
-      "id": "~deepseek/deepseek-flash-latest",
-      "slug": "deepseek-deepseek-flash-latest",
-      "provider": "~deepseek",
-      "providerLabel": "~deepseek",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.034,
-      "outputPer1M": 0.6,
-      "blendedPer1M": 0.1755,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-14"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "slug": "deepseek-deepseek-v4-1-flash-1214",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.034,
-      "outputPer1M": 0.6,
-      "blendedPer1M": 0.1755,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-14"
-    },
-    {
       "id": "particle-ai/particle-1",
       "slug": "particle-ai-particle-1",
       "provider": "particle-ai",
@@ -2485,6 +2457,32 @@
         "text"
       ],
       "createdAt": "2026-08-26"
+    },
+    {
+      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
+      "provider": "cognitivecomputations",
+      "providerLabel": "Cognitivecomputations",
+      "name": "Venice: Uncensored",
+      "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
+      "contextLength": 128000,
+      "maxCompletionTokens": 8192,
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.45,
+      "blendedPer1M": 0.1875,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": false,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-07-09"
     },
     {
       "id": "reflection/beam-1.0-501b-a23b",
@@ -2982,6 +2980,62 @@
         "text"
       ],
       "createdAt": "2026-03-17"
+    },
+    {
+      "id": "~z-ai/glm-flash-latest",
+      "slug": "z-ai-glm-flash-latest",
+      "provider": "~z-ai",
+      "providerLabel": "~z Ai",
+      "name": "Z.ai: GLM Flash Latest",
+      "description": "This model always redirects to the latest model in the GLM Flash family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.11,
+      "outputPer1M": 0.6,
+      "blendedPer1M": 0.2325,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-27"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "slug": "z-ai-glm-5-3-flash",
+      "provider": "z-ai",
+      "providerLabel": "Z.ai",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.11,
+      "outputPer1M": 0.6,
+      "blendedPer1M": 0.2325,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-26"
     },
     {
       "id": "qwen/qwen3.5-35b-a3b",
@@ -3711,32 +3765,6 @@
         "text"
       ],
       "createdAt": "2024-09-19"
-    },
-    {
-      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-      "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
-      "provider": "cognitivecomputations",
-      "providerLabel": "Cognitivecomputations",
-      "name": "Venice: Uncensored",
-      "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
-      "contextLength": 128000,
-      "maxCompletionTokens": 8192,
-      "inputPer1M": 0.2,
-      "outputPer1M": 0.9,
-      "blendedPer1M": 0.375,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": false,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-07-09"
     },
     {
       "id": "mistralai/mistral-large-2512:batch",
@@ -5405,6 +5433,32 @@
       "createdAt": "2024-07-13"
     },
     {
+      "id": "amazon/ergo-1.0:batch",
+      "slug": "amazon-ergo-1-0-batch",
+      "provider": "amazon",
+      "providerLabel": "Amazon",
+      "name": "Amazon Ergo (batch)",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 131072,
+      "inputPer1M": 0.439,
+      "outputPer1M": 1.334,
+      "blendedPer1M": 0.6627,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-01"
+    },
+    {
       "id": "qwen/qwen3.5-plus-20260420",
       "slug": "qwen-qwen3-5-plus-20260420",
       "provider": "qwen",
@@ -5676,32 +5730,6 @@
         "text"
       ],
       "createdAt": "2024-11-11"
-    },
-    {
-      "id": "amazon/ergo-1.0:batch",
-      "slug": "amazon-ergo-1-0-batch",
-      "provider": "amazon",
-      "providerLabel": "Amazon",
-      "name": "Amazon Ergo (batch)",
-      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 131072,
-      "inputPer1M": 0.5,
-      "outputPer1M": 1.5,
-      "blendedPer1M": 0.75,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-01"
     },
     {
       "id": "google/gemini-3.6-flash:batch",
@@ -7024,7 +7052,7 @@
       "name": "MiniMax: MiniMax M4",
       "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
       "contextLength": 1048576,
-      "maxCompletionTokens": 524288,
+      "maxCompletionTokens": 943718,
       "inputPer1M": 0.8,
       "outputPer1M": 3.1,
       "blendedPer1M": 1.375,
@@ -9842,6 +9870,34 @@
       "createdAt": "2026-09-28"
     },
     {
+      "id": "anthropic/claude-sonnet-5.6",
+      "slug": "anthropic-claude-sonnet-5-6",
+      "provider": "anthropic",
+      "providerLabel": "Anthropic",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+      "contextLength": 1000000,
+      "maxCompletionTokens": 128000,
+      "inputPer1M": 2,
+      "outputPer1M": 10,
+      "blendedPer1M": 4,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-21"
+    },
+    {
       "id": "google/gemini-4-argon:batch",
       "slug": "google-gemini-4-argon-batch",
       "provider": "google",
@@ -11250,6 +11306,34 @@
       "createdAt": "2026-04-27"
     },
     {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "slug": "moonshotai-kimi-pro-latest-tee",
+      "provider": "~moonshotai",
+      "providerLabel": "~moonshotai",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "blendedPer1M": 8,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-30"
+    },
+    {
       "id": "anthropic/claude-fable-5.2:batch",
       "slug": "anthropic-claude-fable-5-2-batch",
       "provider": "anthropic",
@@ -11304,6 +11388,34 @@
         "text"
       ],
       "createdAt": "2026-09-22"
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "slug": "anthropic-claude-opus-5-6",
+      "provider": "anthropic",
+      "providerLabel": "Anthropic",
+      "name": "Anthropic: Claude Opus 5.6",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+      "contextLength": 1000000,
+      "maxCompletionTokens": 128000,
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "blendedPer1M": 8,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-21"
     },
     {
       "id": "google/gemini-4-argon",
@@ -11394,6 +11506,34 @@
         "text"
       ],
       "createdAt": "2026-10-12"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "slug": "moonshotai-kimi-k3-1-pro-tee",
+      "provider": "moonshotai",
+      "providerLabel": "Moonshot AI",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "blendedPer1M": 8,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-23"
     },
     {
       "id": "openai/gpt-6.2-astra-pro:batch",
@@ -12546,6 +12686,32 @@
       "createdAt": "2026-04-24"
     },
     {
+      "id": "openai/gpt-6.2-cyber",
+      "slug": "openai-gpt-6-2-cyber",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+      "contextLength": 1050000,
+      "maxCompletionTokens": 128000,
+      "inputPer1M": 40,
+      "outputPer1M": 200,
+      "blendedPer1M": 80,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": false,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-21"
+    },
+    {
       "id": "~recursive/flint-latest:free",
       "slug": "recursive-flint-latest-free",
       "provider": "~recursive",
@@ -12898,6 +13064,33 @@
         "text"
       ],
       "createdAt": "2026-02-01"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "slug": "particle-ai-particle-1-free",
+      "provider": "particle-ai",
+      "providerLabel": "Particle Ai",
+      "name": "Particle AI: Particle-1 (free)",
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0,
+      "outputPer1M": 0,
+      "blendedPer1M": 0,
+      "requestUsd": 0,
+      "isFree": true,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-28"
     },
     {
       "id": "prime-intellect/intellect-4:free",

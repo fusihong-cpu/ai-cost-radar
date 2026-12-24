@@ -1,11 +1,37 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-23T11:57:08.257Z",
+  "fetchedAt": "2026-12-24T12:02:00.794Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "rawCount": 488,
+  "rawCount": 490,
   "skippedCount": 9,
-  "modelCount": 479,
+  "modelCount": 481,
   "models": [
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "slug": "meta-llama-llama-3-1-8b-instruct",
+      "provider": "meta-llama",
+      "providerLabel": "Meta Llama",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.04,
+      "blendedPer1M": 0.025,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2024-07-23"
+    },
     {
       "id": "mistralai/mistral-nemo",
       "slug": "mistralai-mistral-nemo",
@@ -89,6 +115,32 @@
       "createdAt": "2026-10-13"
     },
     {
+      "id": "scaledown/toolcall-fast",
+      "slug": "scaledown-toolcall-fast",
+      "provider": "scaledown",
+      "providerLabel": "Scaledown",
+      "name": "ScaleDown: Toolcall Fast",
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+      "contextLength": 100000,
+      "maxCompletionTokens": 90000,
+      "inputPer1M": 0.04,
+      "outputPer1M": 0,
+      "blendedPer1M": 0.03,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-15"
+    },
+    {
       "id": "z-ai/glm-5.3-flash:batch",
       "slug": "z-ai-glm-5-3-flash-batch",
       "provider": "z-ai",
@@ -117,23 +169,23 @@
       "createdAt": "2026-08-26"
     },
     {
-      "id": "google/gemma-3-4b-it",
-      "slug": "google-gemma-3-4b-it",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemma 3 4B",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 117964,
-      "inputPer1M": 0.04,
-      "outputPer1M": 0.05,
-      "blendedPer1M": 0.0425,
+      "id": "~deepseek/deepseek-flash-latest",
+      "slug": "deepseek-deepseek-flash-latest",
+      "provider": "~deepseek",
+      "providerLabel": "~deepseek",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.1,
+      "blendedPer1M": 0.04,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,
       "supportsAudio": false,
-      "supportsTools": false,
-      "supportsReasoning": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
       "inputModalities": [
         "text",
         "image"
@@ -141,7 +193,34 @@
       "outputModalities": [
         "text"
       ],
-      "createdAt": "2025-03-13"
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.1,
+      "blendedPer1M": 0.04,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-14"
     },
     {
       "id": "sao10k/l3-lunaris-8b",
@@ -170,6 +249,33 @@
       "createdAt": "2024-08-13"
     },
     {
+      "id": "thinkingmachines/inkling-2-mini",
+      "slug": "thinkingmachines-inkling-2-mini",
+      "provider": "thinkingmachines",
+      "providerLabel": "Thinkingmachines",
+      "name": "Thinking Machines: Inkling 2 Mini",
+      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.0248,
+      "outputPer1M": 0.099,
+      "blendedPer1M": 0.0434,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-21"
+    },
+    {
       "id": "nvidia/nemotron-3.5-lightning",
       "slug": "nvidia-nemotron-3-5-lightning",
       "provider": "nvidia",
@@ -196,33 +302,6 @@
       "createdAt": "2026-08-11"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.026,
-      "outputPer1M": 0.098,
-      "blendedPer1M": 0.044,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-14"
-    },
-    {
       "id": "openai/gpt-oss-20b:batch",
       "slug": "openai-gpt-oss-20b-batch",
       "provider": "openai",
@@ -247,60 +326,6 @@
         "text"
       ],
       "createdAt": "2025-08-05"
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest",
-      "slug": "deepseek-deepseek-flash-latest",
-      "provider": "~deepseek",
-      "providerLabel": "~deepseek",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 4096,
-      "inputPer1M": 0.019,
-      "outputPer1M": 0.13,
-      "blendedPer1M": 0.0468,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-14"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "slug": "deepseek-deepseek-v4-1-flash-1214",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 4096,
-      "inputPer1M": 0.019,
-      "outputPer1M": 0.13,
-      "blendedPer1M": 0.0468,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-14"
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -465,32 +490,6 @@
       "createdAt": "2025-08-05"
     },
     {
-      "id": "meta-llama/llama-3.1-8b-instruct",
-      "slug": "meta-llama-llama-3-1-8b-instruct",
-      "provider": "meta-llama",
-      "providerLabel": "Meta Llama",
-      "name": "Meta: Llama 3.1 8B Instruct",
-      "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 117964,
-      "inputPer1M": 0.05,
-      "outputPer1M": 0.08,
-      "blendedPer1M": 0.0575,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2024-07-23"
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "slug": "mistralai-mistral-small-24b-instruct-2501",
       "provider": "mistralai",
@@ -515,6 +514,33 @@
         "text"
       ],
       "createdAt": "2025-01-30"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.035,
+      "outputPer1M": 0.133,
+      "blendedPer1M": 0.0595,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-14"
     },
     {
       "id": "inference-net/schematron-v2-turbo",
@@ -569,6 +595,60 @@
       "createdAt": "2024-12-05"
     },
     {
+      "id": "tencent/hy4-flash",
+      "slug": "tencent-hy4-flash",
+      "provider": "tencent",
+      "providerLabel": "Tencent",
+      "name": "Tencent: Hy4 flash",
+      "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 471859,
+      "inputPer1M": 0.035,
+      "outputPer1M": 0.1405,
+      "blendedPer1M": 0.0614,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-16"
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "slug": "tencent-hy4-1-flash",
+      "provider": "tencent",
+      "providerLabel": "Tencent",
+      "name": "Tencent: Hy4.1 flash",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.035,
+      "outputPer1M": 0.1405,
+      "blendedPer1M": 0.0614,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-24"
+    },
+    {
       "id": "mistralai/mistral-5-nano",
       "slug": "mistralai-mistral-5-nano",
       "provider": "mistralai",
@@ -594,6 +674,33 @@
         "text"
       ],
       "createdAt": "2026-12-17"
+    },
+    {
+      "id": "google/gemma-3-4b-it",
+      "slug": "google-gemma-3-4b-it",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemma 3 4B",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.05,
+      "outputPer1M": 0.1,
+      "blendedPer1M": 0.0625,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": false,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-03-13"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -1270,33 +1377,6 @@
       "createdAt": "2024-12-05"
     },
     {
-      "id": "thinkingmachines/inkling-2-mini",
-      "slug": "thinkingmachines-inkling-2-mini",
-      "provider": "thinkingmachines",
-      "providerLabel": "Thinkingmachines",
-      "name": "Thinking Machines: Inkling 2 Mini",
-      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.06,
-      "outputPer1M": 0.24,
-      "blendedPer1M": 0.105,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-11-21"
-    },
-    {
       "id": "thinkingmachines/inkling-2-mini:tee",
       "slug": "thinkingmachines-inkling-2-mini-tee",
       "provider": "thinkingmachines",
@@ -1565,33 +1645,6 @@
         "text"
       ],
       "createdAt": "2024-09-25"
-    },
-    {
-      "id": "tencent/hy4-flash",
-      "slug": "tencent-hy4-flash",
-      "provider": "tencent",
-      "providerLabel": "Tencent",
-      "name": "Tencent: Hy4 flash",
-      "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.07,
-      "outputPer1M": 0.281,
-      "blendedPer1M": 0.1228,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-11-16"
     },
     {
       "id": "mistralai/mistral-5-flash",
@@ -2606,7 +2659,7 @@
       "name": "Meta: Muse Ember",
       "description": "Muse Ember is the smallest and most efficient model from Meta that’s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,...",
       "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
+      "maxCompletionTokens": 524288,
       "inputPer1M": 0.1,
       "outputPer1M": 0.5,
       "blendedPer1M": 0.2,
@@ -3668,10 +3721,10 @@
       "name": "Qwen: Qwen3.5-35B-A3B",
       "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
       "contextLength": 262144,
-      "maxCompletionTokens": 235929,
-      "inputPer1M": 0.15,
+      "maxCompletionTokens": 81920,
+      "inputPer1M": 0.14,
       "outputPer1M": 1,
-      "blendedPer1M": 0.3625,
+      "blendedPer1M": 0.355,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,
@@ -4065,6 +4118,87 @@
         "text"
       ],
       "createdAt": "2025-07-25"
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "slug": "deepseek-deepseek-flash-latest-tee",
+      "provider": "~deepseek",
+      "providerLabel": "~deepseek",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.21,
+      "outputPer1M": 1.1,
+      "blendedPer1M": 0.4325,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "slug": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.21,
+      "outputPer1M": 1.1,
+      "blendedPer1M": 0.4325,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-17"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-tee",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.21,
+      "outputPer1M": 1.1,
+      "blendedPer1M": 0.4325,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-14"
     },
     {
       "id": "deepseek/deepseek-chat-v3-0324",
@@ -4580,33 +4714,6 @@
         "text"
       ],
       "createdAt": "2026-08-18"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
-      "slug": "deepseek-deepseek-v4-1-flash-1017-tee",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.3,
-      "outputPer1M": 1.2,
-      "blendedPer1M": 0.525,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-10-17"
     },
     {
       "id": "meta/muse-glimmer-1.5",
@@ -5409,32 +5516,6 @@
       "createdAt": "2026-04-27"
     },
     {
-      "id": "amazon/ergo-1.0:batch",
-      "slug": "amazon-ergo-1-0-batch",
-      "provider": "amazon",
-      "providerLabel": "Amazon",
-      "name": "Amazon Ergo (batch)",
-      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 131072,
-      "inputPer1M": 0.448,
-      "outputPer1M": 1.357,
-      "blendedPer1M": 0.6753,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-01"
-    },
-    {
       "id": "bytedance-seed/seed-2.0-lite",
       "slug": "bytedance-seed-seed-2-0-lite",
       "provider": "bytedance-seed",
@@ -5598,6 +5679,32 @@
         "text"
       ],
       "createdAt": "2024-07-23"
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "slug": "amazon-ergo-1-0-batch",
+      "provider": "amazon",
+      "providerLabel": "Amazon",
+      "name": "Amazon Ergo (batch)",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 131072,
+      "inputPer1M": 0.485,
+      "outputPer1M": 1.466,
+      "blendedPer1M": 0.7303,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-01"
     },
     {
       "id": "qwen/qwen3.6-plus",
@@ -5796,60 +5903,6 @@
         "text"
       ],
       "createdAt": "2025-12-01"
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest:tee",
-      "slug": "deepseek-deepseek-flash-latest-tee",
-      "provider": "~deepseek",
-      "providerLabel": "~deepseek",
-      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 393216,
-      "inputPer1M": 0.55,
-      "outputPer1M": 1.4,
-      "blendedPer1M": 0.7625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-14"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
-      "slug": "deepseek-deepseek-v4-1-flash-1214-tee",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 393216,
-      "inputPer1M": 0.55,
-      "outputPer1M": 1.4,
-      "blendedPer1M": 0.7625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-14"
     },
     {
       "id": "radixark/daisyrose-27b",
@@ -6536,9 +6589,9 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "contextLength": 1048576,
       "maxCompletionTokens": 393216,
-      "inputPer1M": 0.8882,
-      "outputPer1M": 1.5082,
-      "blendedPer1M": 1.0432,
+      "inputPer1M": 0.89,
+      "outputPer1M": 1.5016,
+      "blendedPer1M": 1.0429,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": false,
@@ -11169,33 +11222,6 @@
       "createdAt": "2026-09-23"
     },
     {
-      "id": "juice/juice-1",
-      "slug": "juice-juice-1",
-      "provider": "juice",
-      "providerLabel": "Juice",
-      "name": "MagicPath: Juice 1",
-      "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
-      "contextLength": 32000,
-      "maxCompletionTokens": 28800,
-      "inputPer1M": 3.2,
-      "outputPer1M": 17.6,
-      "blendedPer1M": 6.8,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": false,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-15"
-    },
-    {
       "id": "openai/gpt-4o-2024-05-13",
       "slug": "openai-gpt-4o-2024-05-13",
       "provider": "openai",
@@ -11625,6 +11651,33 @@
         "text"
       ],
       "createdAt": "2026-12-11"
+    },
+    {
+      "id": "juice/juice-1",
+      "slug": "juice-juice-1",
+      "provider": "juice",
+      "providerLabel": "Juice",
+      "name": "MagicPath: Juice 1",
+      "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+      "contextLength": 32000,
+      "maxCompletionTokens": 28800,
+      "inputPer1M": 4,
+      "outputPer1M": 22,
+      "blendedPer1M": 8.5,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": false,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-15"
     },
     {
       "id": "openai/gpt-5.4-image-2",

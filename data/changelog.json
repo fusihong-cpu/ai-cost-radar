@@ -1,6 +1,194 @@
 {
-  "updatedAt": "2026-12-23T11:57:08.257Z",
+  "updatedAt": "2026-12-24T12:02:00.794Z",
   "entries": [
+    {
+      "timestamp": "2026-12-24T12:02:00.794Z",
+      "isInitialBaseline": false,
+      "totalModels": 481,
+      "addedCount": 2,
+      "removedCount": 0,
+      "priceDropCount": 10,
+      "priceIncreaseCount": 4,
+      "added": [
+        {
+          "id": "scaledown/toolcall-fast",
+          "name": "ScaleDown: Toolcall Fast",
+          "provider": "scaledown",
+          "providerLabel": "Scaledown",
+          "inputPer1M": 0.04,
+          "outputPer1M": 0,
+          "isFree": false
+        },
+        {
+          "id": "tencent/hy4.1-flash",
+          "name": "Tencent: Hy4.1 flash",
+          "provider": "tencent",
+          "providerLabel": "Tencent",
+          "inputPer1M": 0.035,
+          "outputPer1M": 0.1405,
+          "isFree": false
+        }
+      ],
+      "removed": [],
+      "priceDrops": [
+        {
+          "id": "meta-llama/llama-3.1-8b-instruct",
+          "name": "Meta: Llama 3.1 8B Instruct",
+          "provider": "meta-llama",
+          "providerLabel": "Meta Llama",
+          "prevInputPer1M": 0.05,
+          "inputPer1M": 0.02,
+          "prevOutputPer1M": 0.08,
+          "outputPer1M": 0.04,
+          "pctChange": -56.5
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.019,
+          "inputPer1M": 0.02,
+          "prevOutputPer1M": 0.13,
+          "outputPer1M": 0.1,
+          "pctChange": -14.5
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.019,
+          "inputPer1M": 0.02,
+          "prevOutputPer1M": 0.13,
+          "outputPer1M": 0.1,
+          "pctChange": -14.5
+        },
+        {
+          "id": "thinkingmachines/inkling-2-mini",
+          "name": "Thinking Machines: Inkling 2 Mini",
+          "provider": "thinkingmachines",
+          "providerLabel": "Thinkingmachines",
+          "prevInputPer1M": 0.06,
+          "inputPer1M": 0.0248,
+          "prevOutputPer1M": 0.24,
+          "outputPer1M": 0.099,
+          "pctChange": -58.7
+        },
+        {
+          "id": "tencent/hy4-flash",
+          "name": "Tencent: Hy4 flash",
+          "provider": "tencent",
+          "providerLabel": "Tencent",
+          "prevInputPer1M": 0.07,
+          "inputPer1M": 0.035,
+          "prevOutputPer1M": 0.281,
+          "outputPer1M": 0.1405,
+          "pctChange": -50
+        },
+        {
+          "id": "qwen/qwen3.5-35b-a3b",
+          "name": "Qwen: Qwen3.5-35B-A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.15,
+          "inputPer1M": 0.14,
+          "prevOutputPer1M": 1,
+          "outputPer1M": 1,
+          "pctChange": -2.1
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest:tee",
+          "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.55,
+          "inputPer1M": 0.21,
+          "prevOutputPer1M": 1.4,
+          "outputPer1M": 1.1,
+          "pctChange": -43.3
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.3,
+          "inputPer1M": 0.21,
+          "prevOutputPer1M": 1.2,
+          "outputPer1M": 1.1,
+          "pctChange": -17.6
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.55,
+          "inputPer1M": 0.21,
+          "prevOutputPer1M": 1.4,
+          "outputPer1M": 1.1,
+          "pctChange": -43.3
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.8882,
+          "inputPer1M": 0.89,
+          "prevOutputPer1M": 1.5082,
+          "outputPer1M": 1.5016,
+          "pctChange": 0
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.026,
+          "inputPer1M": 0.035,
+          "prevOutputPer1M": 0.098,
+          "outputPer1M": 0.133,
+          "pctChange": 35.2
+        },
+        {
+          "id": "google/gemma-3-4b-it",
+          "name": "Google: Gemma 3 4B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.04,
+          "inputPer1M": 0.05,
+          "prevOutputPer1M": 0.05,
+          "outputPer1M": 0.1,
+          "pctChange": 47.1
+        },
+        {
+          "id": "amazon/ergo-1.0:batch",
+          "name": "Amazon Ergo (batch)",
+          "provider": "amazon",
+          "providerLabel": "Amazon",
+          "prevInputPer1M": 0.448,
+          "inputPer1M": 0.485,
+          "prevOutputPer1M": 1.357,
+          "outputPer1M": 1.466,
+          "pctChange": 8.1
+        },
+        {
+          "id": "juice/juice-1",
+          "name": "MagicPath: Juice 1",
+          "provider": "juice",
+          "providerLabel": "Juice",
+          "prevInputPer1M": 3.2,
+          "inputPer1M": 4,
+          "prevOutputPer1M": 17.6,
+          "outputPer1M": 22,
+          "pctChange": 25
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-23T11:57:08.257Z",
       "isInitialBaseline": false,

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-24T12:02:00.794Z",
+  "fetchedAt": "2026-12-25T11:53:17.509Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "rawCount": 490,
+  "rawCount": 489,
   "skippedCount": 9,
-  "modelCount": 481,
+  "modelCount": 480,
   "models": [
     {
       "id": "meta-llama/llama-3.1-8b-instruct",
@@ -167,60 +167,6 @@
         "text"
       ],
       "createdAt": "2026-08-26"
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest",
-      "slug": "deepseek-deepseek-flash-latest",
-      "provider": "~deepseek",
-      "providerLabel": "~deepseek",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.1,
-      "blendedPer1M": 0.04,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-14"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "slug": "deepseek-deepseek-v4-1-flash-1214",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.1,
-      "blendedPer1M": 0.04,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-14"
     },
     {
       "id": "sao10k/l3-lunaris-8b",
@@ -524,9 +470,9 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "contextLength": 1048576,
       "maxCompletionTokens": 943718,
-      "inputPer1M": 0.035,
-      "outputPer1M": 0.133,
-      "blendedPer1M": 0.0595,
+      "inputPer1M": 0.027,
+      "outputPer1M": 0.159,
+      "blendedPer1M": 0.06,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,
@@ -674,6 +620,60 @@
         "text"
       ],
       "createdAt": "2026-12-17"
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "slug": "deepseek-deepseek-flash-latest",
+      "provider": "~deepseek",
+      "providerLabel": "~deepseek",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 262144,
+      "inputPer1M": 0.013,
+      "outputPer1M": 0.21,
+      "blendedPer1M": 0.0623,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 262144,
+      "inputPer1M": 0.013,
+      "outputPer1M": 0.21,
+      "blendedPer1M": 0.0623,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-14"
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -943,6 +943,34 @@
         "text"
       ],
       "createdAt": "2026-08-20"
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "slug": "google-gemma-4-31b-it",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemma 4 31B",
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.069,
+      "outputPer1M": 0.115,
+      "blendedPer1M": 0.0805,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-02"
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -3093,34 +3121,6 @@
       "createdAt": "2026-09-10"
     },
     {
-      "id": "google/gemma-4-31b-it",
-      "slug": "google-gemma-4-31b-it",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemma 4 31B",
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 16384,
-      "inputPer1M": 0.2,
-      "outputPer1M": 0.4,
-      "blendedPer1M": 0.25,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-02"
-    },
-    {
       "id": "cohere/command-r-08-2024",
       "slug": "cohere-command-r-08-2024",
       "provider": "cohere",
@@ -4255,32 +4255,6 @@
       "createdAt": "2026-05-28"
     },
     {
-      "id": "z-ai/glm-5.3",
-      "slug": "z-ai-glm-5-3",
-      "provider": "z-ai",
-      "providerLabel": "Z.ai",
-      "name": "Z.ai: GLM 5.3",
-      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.0774,
-      "outputPer1M": 1.554,
-      "blendedPer1M": 0.4466,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-18"
-    },
-    {
       "id": "inclusionai/ling-3.2-flash",
       "slug": "inclusionai-ling-3-2-flash",
       "provider": "inclusionai",
@@ -5380,34 +5354,6 @@
       "createdAt": "2025-09-23"
     },
     {
-      "id": "thinkingmachines/inkling-small",
-      "slug": "thinkingmachines-inkling-small",
-      "provider": "thinkingmachines",
-      "providerLabel": "Thinkingmachines",
-      "name": "Thinking Machines: Inkling Small",
-      "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
-      "contextLength": 524288,
-      "maxCompletionTokens": 262144,
-      "inputPer1M": 0.45,
-      "outputPer1M": 1.2,
-      "blendedPer1M": 0.6375,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": true,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-07-30"
-    },
-    {
       "id": "qwen/qwen3.5-27b:tee",
       "slug": "qwen-qwen3-5-27b-tee",
       "provider": "qwen",
@@ -5932,6 +5878,32 @@
       "createdAt": "2026-11-21"
     },
     {
+      "id": "z-ai/glm-5.3",
+      "slug": "z-ai-glm-5-3",
+      "provider": "z-ai",
+      "providerLabel": "Z.ai",
+      "name": "Z.ai: GLM 5.3",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.45,
+      "outputPer1M": 2,
+      "blendedPer1M": 0.8375,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-18"
+    },
+    {
       "id": "openai/gpt-5.4-mini:batch",
       "slug": "openai-gpt-5-4-mini-batch",
       "provider": "openai",
@@ -6310,58 +6282,6 @@
       "createdAt": "2025-09-26"
     },
     {
-      "id": "~deepseek/deepseek-pro-latest",
-      "slug": "deepseek-deepseek-pro-latest",
-      "provider": "~deepseek",
-      "providerLabel": "~deepseek",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 393216,
-      "inputPer1M": 0.66,
-      "outputPer1M": 1.98,
-      "blendedPer1M": 0.99,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-14"
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "slug": "deepseek-deepseek-v4-pro-0813",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 393216,
-      "inputPer1M": 0.66,
-      "outputPer1M": 1.98,
-      "blendedPer1M": 0.99,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-12"
-    },
-    {
       "id": "qwen/qwen3.6-27b:tee",
       "slug": "qwen-qwen3-6-27b-tee",
       "provider": "qwen",
@@ -6590,8 +6510,8 @@
       "contextLength": 1048576,
       "maxCompletionTokens": 393216,
       "inputPer1M": 0.89,
-      "outputPer1M": 1.5016,
-      "blendedPer1M": 1.0429,
+      "outputPer1M": 1.5069,
+      "blendedPer1M": 1.0442,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": false,
@@ -7053,7 +6973,7 @@
       "name": "MiniMax: MiniMax M4",
       "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
       "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
+      "maxCompletionTokens": 524288,
       "inputPer1M": 0.8,
       "outputPer1M": 3.1,
       "blendedPer1M": 1.375,
@@ -7853,6 +7773,58 @@
         "text"
       ],
       "createdAt": "2026-01-21"
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "slug": "deepseek-deepseek-pro-latest",
+      "provider": "~deepseek",
+      "providerLabel": "~deepseek",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 393216,
+      "inputPer1M": 1.32,
+      "outputPer1M": 3.96,
+      "blendedPer1M": 1.98,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 393216,
+      "inputPer1M": 1.32,
+      "outputPer1M": 3.96,
+      "blendedPer1M": 1.98,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-12"
     },
     {
       "id": "~openai/gpt-terra-latest",
@@ -9705,62 +9677,6 @@
       "createdAt": "2026-09-23"
     },
     {
-      "id": "~moonshotai/kimi-latest:tee",
-      "slug": "moonshotai-kimi-latest-tee",
-      "provider": "~moonshotai",
-      "providerLabel": "~moonshotai",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "description": "This model always redirects to the latest model in the Kimi family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65535,
-      "inputPer1M": 1.85,
-      "outputPer1M": 9.5,
-      "blendedPer1M": 3.7625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-27"
-    },
-    {
-      "id": "moonshotai/kimi-k3:tee",
-      "slug": "moonshotai-kimi-k3-tee",
-      "provider": "moonshotai",
-      "providerLabel": "Moonshot AI",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65535,
-      "inputPer1M": 1.85,
-      "outputPer1M": 9.5,
-      "blendedPer1M": 3.7625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-07-16"
-    },
-    {
       "id": "~anthropic/claude-sonnet-latest",
       "slug": "anthropic-claude-sonnet-latest",
       "provider": "~anthropic",
@@ -10588,6 +10504,62 @@
       "inputPer1M": 2.28,
       "outputPer1M": 11.4,
       "blendedPer1M": 4.56,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-07-16"
+    },
+    {
+      "id": "~moonshotai/kimi-latest:tee",
+      "slug": "moonshotai-kimi-latest-tee",
+      "provider": "~moonshotai",
+      "providerLabel": "~moonshotai",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "description": "This model always redirects to the latest model in the Kimi family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65535,
+      "inputPer1M": 2.3,
+      "outputPer1M": 12,
+      "blendedPer1M": 4.725,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-27"
+    },
+    {
+      "id": "moonshotai/kimi-k3:tee",
+      "slug": "moonshotai-kimi-k3-tee",
+      "provider": "moonshotai",
+      "providerLabel": "Moonshot AI",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65535,
+      "inputPer1M": 2.3,
+      "outputPer1M": 12,
+      "blendedPer1M": 4.725,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,

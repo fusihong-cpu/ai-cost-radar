@@ -1,6 +1,137 @@
 {
-  "updatedAt": "2026-12-24T12:02:00.794Z",
+  "updatedAt": "2026-12-25T11:53:17.509Z",
   "entries": [
+    {
+      "timestamp": "2026-12-25T11:53:17.509Z",
+      "isInitialBaseline": false,
+      "totalModels": 480,
+      "addedCount": 0,
+      "removedCount": 1,
+      "priceDropCount": 1,
+      "priceIncreaseCount": 9,
+      "added": [],
+      "removed": [
+        {
+          "id": "thinkingmachines/inkling-small",
+          "name": "Thinking Machines: Inkling Small",
+          "provider": "thinkingmachines"
+        }
+      ],
+      "priceDrops": [
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.2,
+          "inputPer1M": 0.069,
+          "prevOutputPer1M": 0.4,
+          "outputPer1M": 0.115,
+          "pctChange": -67.8
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.035,
+          "inputPer1M": 0.027,
+          "prevOutputPer1M": 0.133,
+          "outputPer1M": 0.159,
+          "pctChange": 0.8
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.02,
+          "inputPer1M": 0.013,
+          "prevOutputPer1M": 0.1,
+          "outputPer1M": 0.21,
+          "pctChange": 55.8
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.02,
+          "inputPer1M": 0.013,
+          "prevOutputPer1M": 0.1,
+          "outputPer1M": 0.21,
+          "pctChange": 55.8
+        },
+        {
+          "id": "z-ai/glm-5.3",
+          "name": "Z.ai: GLM 5.3",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 0.0774,
+          "inputPer1M": 0.45,
+          "prevOutputPer1M": 1.554,
+          "outputPer1M": 2,
+          "pctChange": 87.5
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.89,
+          "inputPer1M": 0.89,
+          "prevOutputPer1M": 1.5016,
+          "outputPer1M": 1.5069,
+          "pctChange": 0.1
+        },
+        {
+          "id": "~deepseek/deepseek-pro-latest",
+          "name": "DeepSeek: DeepSeek Pro Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.66,
+          "inputPer1M": 1.32,
+          "prevOutputPer1M": 1.98,
+          "outputPer1M": 3.96,
+          "pctChange": 100
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro-0813",
+          "name": "DeepSeek: DeepSeek V4 Pro 0813",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.66,
+          "inputPer1M": 1.32,
+          "prevOutputPer1M": 1.98,
+          "outputPer1M": 3.96,
+          "pctChange": 100
+        },
+        {
+          "id": "~moonshotai/kimi-latest:tee",
+          "name": "MoonshotAI: Kimi Latest (TEE)",
+          "provider": "~moonshotai",
+          "providerLabel": "~moonshotai",
+          "prevInputPer1M": 1.85,
+          "inputPer1M": 2.3,
+          "prevOutputPer1M": 9.5,
+          "outputPer1M": 12,
+          "pctChange": 25.6
+        },
+        {
+          "id": "moonshotai/kimi-k3:tee",
+          "name": "MoonshotAI: Kimi K3 (TEE)",
+          "provider": "moonshotai",
+          "providerLabel": "Moonshot AI",
+          "prevInputPer1M": 1.85,
+          "inputPer1M": 2.3,
+          "prevOutputPer1M": 9.5,
+          "outputPer1M": 12,
+          "pctChange": 25.6
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-24T12:02:00.794Z",
       "isInitialBaseline": false,

@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-25T11:53:17.509Z",
+  "updatedAt": "2026-12-26T11:23:24.181Z",
   "entries": [
+    {
+      "timestamp": "2026-12-26T11:23:24.181Z",
+      "isInitialBaseline": false,
+      "totalModels": 482,
+      "addedCount": 2,
+      "removedCount": 0,
+      "priceDropCount": 6,
+      "priceIncreaseCount": 2,
+      "added": [
+        {
+          "id": "tencent/hy4.1-flash:tee",
+          "name": "Tencent: Hy4.1 flash (TEE)",
+          "provider": "tencent",
+          "providerLabel": "Tencent",
+          "inputPer1M": 0.15,
+          "outputPer1M": 0.6,
+          "isFree": false
+        },
+        {
+          "id": "moonshotai/kimi-k3.2-flash",
+          "name": "MoonshotAI: Kimi K3.2 Flash",
+          "provider": "moonshotai",
+          "providerLabel": "Moonshot AI",
+          "inputPer1M": 0.3,
+          "outputPer1M": 1.2,
+          "isFree": false
+        }
+      ],
+      "removed": [],
+      "priceDrops": [
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.013,
+          "inputPer1M": 0.02,
+          "prevOutputPer1M": 0.21,
+          "outputPer1M": 0.1,
+          "pctChange": -35.8
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.013,
+          "inputPer1M": 0.02,
+          "prevOutputPer1M": 0.21,
+          "outputPer1M": 0.1,
+          "pctChange": -35.8
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.027,
+          "inputPer1M": 0.026,
+          "prevOutputPer1M": 0.159,
+          "outputPer1M": 0.151,
+          "pctChange": -4.5
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "name": "Google: Gemma 4 26B A4B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.075,
+          "inputPer1M": 0.0563,
+          "prevOutputPer1M": 0.225,
+          "outputPer1M": 0.1688,
+          "pctChange": -25
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.098,
+          "inputPer1M": 0.045,
+          "prevOutputPer1M": 0.294,
+          "outputPer1M": 0.25,
+          "pctChange": -34.5
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "name": "DeepSeek: DeepSeek V4.1 Flash",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.13,
+          "inputPer1M": 0.05,
+          "prevOutputPer1M": 0.59,
+          "outputPer1M": 0.24,
+          "pctChange": -60.2
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.069,
+          "inputPer1M": 0.069,
+          "prevOutputPer1M": 0.115,
+          "outputPer1M": 0.116,
+          "pctChange": 0.4
+        },
+        {
+          "id": "qwen/qwen3.5-397b-a17b",
+          "name": "Qwen: Qwen3.5 397B A17B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.45,
+          "inputPer1M": 0.5,
+          "prevOutputPer1M": 3,
+          "outputPer1M": 3.6,
+          "pctChange": 17.2
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-25T11:53:17.509Z",
       "isInitialBaseline": false,

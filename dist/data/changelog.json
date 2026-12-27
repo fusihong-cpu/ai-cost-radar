@@ -1,6 +1,250 @@
 {
-  "updatedAt": "2026-12-26T11:23:24.181Z",
+  "updatedAt": "2026-12-27T11:31:42.199Z",
   "entries": [
+    {
+      "timestamp": "2026-12-27T11:31:42.199Z",
+      "isInitialBaseline": false,
+      "totalModels": 487,
+      "addedCount": 7,
+      "removedCount": 2,
+      "priceDropCount": 6,
+      "priceIncreaseCount": 8,
+      "added": [
+        {
+          "id": "mistralai/mistral-nemo:tee",
+          "name": "Mistral: Mistral Nemo (TEE)",
+          "provider": "mistralai",
+          "providerLabel": "Mistral AI",
+          "inputPer1M": 0.03,
+          "outputPer1M": 0.03,
+          "isFree": false
+        },
+        {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "inputPer1M": 0.1,
+          "outputPer1M": 0.32,
+          "isFree": false
+        },
+        {
+          "id": "openai/gpt-oss-120b:tee",
+          "name": "OpenAI: gpt-oss-120b (TEE)",
+          "provider": "openai",
+          "providerLabel": "OpenAI",
+          "inputPer1M": 0.12,
+          "outputPer1M": 0.5,
+          "isFree": false
+        },
+        {
+          "id": "qwen/qwen3-coder-next:tee",
+          "name": "Qwen: Qwen3 Coder Next (TEE)",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "inputPer1M": 0.11,
+          "outputPer1M": 0.8,
+          "isFree": false
+        },
+        {
+          "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+          "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "inputPer1M": 0.17,
+          "outputPer1M": 0.65,
+          "isFree": false
+        },
+        {
+          "id": "meta/muse-glimmer-1.5:tee",
+          "name": "Meta: Muse Glimmer 1.5 (TEE)",
+          "provider": "meta",
+          "providerLabel": "Meta",
+          "inputPer1M": 0.3,
+          "outputPer1M": 1.2,
+          "isFree": false
+        },
+        {
+          "id": "deepseek/deepseek-v3.2:tee",
+          "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "inputPer1M": 1.42,
+          "outputPer1M": 4.7,
+          "isFree": false
+        }
+      ],
+      "removed": [
+        {
+          "id": "~moonshotai/kimi-latest:tee",
+          "name": "MoonshotAI: Kimi Latest (TEE)",
+          "provider": "~moonshotai"
+        },
+        {
+          "id": "moonshotai/kimi-k3:tee",
+          "name": "MoonshotAI: Kimi K3 (TEE)",
+          "provider": "moonshotai"
+        }
+      ],
+      "priceDrops": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.026,
+          "inputPer1M": 0.02,
+          "prevOutputPer1M": 0.151,
+          "outputPer1M": 0.115,
+          "pctChange": -23.6
+        },
+        {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507",
+          "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.1,
+          "inputPer1M": 0.09,
+          "prevOutputPer1M": 0.3,
+          "outputPer1M": 0.3,
+          "pctChange": -5
+        },
+        {
+          "id": "google/gemma-4-31b-it:tee",
+          "name": "Google: Gemma 4 31B (TEE)",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.096,
+          "inputPer1M": 0.095,
+          "prevOutputPer1M": 0.296,
+          "outputPer1M": 0.29,
+          "pctChange": -1.5
+        },
+        {
+          "id": "meta/muse-glimmer-1.5",
+          "name": "Meta: Muse Glimmer 1.5",
+          "provider": "meta",
+          "providerLabel": "Meta",
+          "prevInputPer1M": 0.3,
+          "inputPer1M": 0.29,
+          "prevOutputPer1M": 1.2,
+          "outputPer1M": 1.2,
+          "pctChange": -1.4
+        },
+        {
+          "id": "~moonshotai/kimi-pro-latest:tee",
+          "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+          "provider": "~moonshotai",
+          "providerLabel": "~moonshotai",
+          "prevInputPer1M": 4,
+          "inputPer1M": 2.7,
+          "prevOutputPer1M": 20,
+          "outputPer1M": 13.5,
+          "pctChange": -32.5
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro:tee",
+          "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+          "provider": "moonshotai",
+          "providerLabel": "Moonshot AI",
+          "prevInputPer1M": 4,
+          "inputPer1M": 2.7,
+          "prevOutputPer1M": 20,
+          "outputPer1M": 13.5,
+          "pctChange": -32.5
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.045,
+          "inputPer1M": 0.04,
+          "prevOutputPer1M": 0.25,
+          "outputPer1M": 0.3,
+          "pctChange": 9
+        },
+        {
+          "id": "google/gemma-3-27b-it",
+          "name": "Google: Gemma 3 27B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.08,
+          "inputPer1M": 0.08,
+          "prevOutputPer1M": 0.16,
+          "outputPer1M": 0.45,
+          "pctChange": 72.5
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.21,
+          "inputPer1M": 0.3,
+          "prevOutputPer1M": 1.1,
+          "outputPer1M": 1.2,
+          "pctChange": 21.4
+        },
+        {
+          "id": "qwen/qwen3.8-27b",
+          "name": "Qwen: Qwen3.8 27B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.06,
+          "inputPer1M": 0.04,
+          "prevOutputPer1M": 1.96,
+          "outputPer1M": 2.3,
+          "pctChange": 13.1
+        },
+        {
+          "id": "tencent/hy4.1-flash:tee",
+          "name": "Tencent: Hy4.1 flash (TEE)",
+          "provider": "tencent",
+          "providerLabel": "Tencent",
+          "prevInputPer1M": 0.15,
+          "inputPer1M": 0.6,
+          "prevOutputPer1M": 0.6,
+          "outputPer1M": 2.4,
+          "pctChange": 300
+        },
+        {
+          "id": "amazon/ergo-1.0:tee",
+          "name": "Amazon Ergo (TEE)",
+          "provider": "amazon",
+          "providerLabel": "Amazon",
+          "prevInputPer1M": 0.85,
+          "inputPer1M": 1.6,
+          "prevOutputPer1M": 2.65,
+          "outputPer1M": 5.05,
+          "pctChange": 89.4
+        },
+        {
+          "id": "z-ai/glm-5.1",
+          "name": "Z.ai: GLM 5.1",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 0.966,
+          "inputPer1M": 1.95,
+          "prevOutputPer1M": 3.036,
+          "outputPer1M": 6.2,
+          "pctChange": 103.1
+        },
+        {
+          "id": "z-ai/glm-5.1:tee",
+          "name": "Z.ai: GLM 5.1 (TEE)",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 1.25,
+          "inputPer1M": 1.95,
+          "prevOutputPer1M": 4,
+          "outputPer1M": 6.2,
+          "pctChange": 55.5
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-26T11:23:24.181Z",
       "isInitialBaseline": false,

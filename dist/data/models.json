@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-26T11:23:24.181Z",
+  "fetchedAt": "2026-12-27T11:31:42.199Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "rawCount": 491,
+  "rawCount": 496,
   "skippedCount": 9,
-  "modelCount": 482,
+  "modelCount": 487,
   "models": [
     {
       "id": "meta-llama/llama-3.1-8b-instruct",
@@ -44,6 +44,32 @@
       "inputPer1M": 0.029,
       "outputPer1M": 0.03,
       "blendedPer1M": 0.0293,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2024-07-19"
+    },
+    {
+      "id": "mistralai/mistral-nemo:tee",
+      "slug": "mistralai-mistral-nemo-tee",
+      "provider": "mistralai",
+      "providerLabel": "Mistral AI",
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.03,
+      "outputPer1M": 0.03,
+      "blendedPer1M": 0.03,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": false,
@@ -276,6 +302,33 @@
       "createdAt": "2026-11-21"
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.115,
+      "blendedPer1M": 0.0438,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-14"
+    },
+    {
       "id": "nvidia/nemotron-3.5-lightning",
       "slug": "nvidia-nemotron-3-5-lightning",
       "provider": "nvidia",
@@ -488,33 +541,6 @@
         "text"
       ],
       "createdAt": "2025-08-05"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.026,
-      "outputPer1M": 0.151,
-      "blendedPer1M": 0.0573,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-14"
     },
     {
       "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -1212,33 +1238,6 @@
       "createdAt": "2026-03-10"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "slug": "deepseek-deepseek-v4-1-flash-1017",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.045,
-      "outputPer1M": 0.25,
-      "blendedPer1M": 0.0963,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-10-17"
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash",
       "slug": "deepseek-deepseek-v4-1-flash",
       "provider": "deepseek",
@@ -1292,33 +1291,6 @@
         "text"
       ],
       "createdAt": "2026-10-07"
-    },
-    {
-      "id": "google/gemma-3-27b-it",
-      "slug": "google-gemma-3-27b-it",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemma 3 27B",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 16384,
-      "inputPer1M": 0.08,
-      "outputPer1M": 0.16,
-      "blendedPer1M": 0.1,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-03-12"
     },
     {
       "id": "mistralai/ministral-3b-2512",
@@ -1485,6 +1457,33 @@
         "text"
       ],
       "createdAt": "2024-12-05"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "slug": "deepseek-deepseek-v4-1-flash-1017",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.04,
+      "outputPer1M": 0.3,
+      "blendedPer1M": 0.105,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-17"
     },
     {
       "id": "thinkingmachines/inkling-2-mini:tee",
@@ -2000,6 +1999,60 @@
       "createdAt": "2026-12-08"
     },
     {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "slug": "qwen-qwen3-30b-a3b-instruct-2507",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+      "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 235929,
+      "inputPer1M": 0.09,
+      "outputPer1M": 0.3,
+      "blendedPer1M": 0.1425,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-07-29"
+    },
+    {
+      "id": "google/gemma-4-31b-it:tee",
+      "slug": "google-gemma-4-31b-it-tee",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.095,
+      "outputPer1M": 0.29,
+      "blendedPer1M": 0.1438,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-02"
+    },
+    {
       "id": "z-ai/glm-4.7-flash",
       "slug": "z-ai-glm-4-7-flash",
       "provider": "z-ai",
@@ -2024,34 +2077,6 @@
         "text"
       ],
       "createdAt": "2026-01-19"
-    },
-    {
-      "id": "google/gemma-4-31b-it:tee",
-      "slug": "google-gemma-4-31b-it-tee",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemma 4 31B (TEE)",
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 235929,
-      "inputPer1M": 0.096,
-      "outputPer1M": 0.296,
-      "blendedPer1M": 0.146,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-02"
     },
     {
       "id": "meta-llama/llama-4-scout",
@@ -2162,17 +2187,17 @@
       "createdAt": "2025-04-28"
     },
     {
-      "id": "qwen/qwen3-30b-a3b-instruct-2507",
-      "slug": "qwen-qwen3-30b-a3b-instruct-2507",
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "slug": "qwen-qwen3-30b-a3b-instruct-2507-tee",
       "provider": "qwen",
       "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
       "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
       "contextLength": 262144,
-      "maxCompletionTokens": 235929,
+      "maxCompletionTokens": 65536,
       "inputPer1M": 0.1,
-      "outputPer1M": 0.3,
-      "blendedPer1M": 0.15,
+      "outputPer1M": 0.32,
+      "blendedPer1M": 0.155,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": false,
@@ -2264,6 +2289,33 @@
         "text"
       ],
       "createdAt": "2026-11-24"
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "slug": "google-gemma-3-27b-it",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemma 3 27B",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 117964,
+      "inputPer1M": 0.08,
+      "outputPer1M": 0.45,
+      "blendedPer1M": 0.1725,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-03-12"
     },
     {
       "id": "bytedance-seed/seed-2.0-mini",
@@ -2846,6 +2898,32 @@
       "createdAt": "2026-10-13"
     },
     {
+      "id": "openai/gpt-oss-120b:tee",
+      "slug": "openai-gpt-oss-120b-tee",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "name": "OpenAI: gpt-oss-120b (TEE)",
+      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.12,
+      "outputPer1M": 0.5,
+      "blendedPer1M": 0.215,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-08-05"
+    },
+    {
       "id": "qwen/qwen3-30b-a3b",
       "slug": "qwen-qwen3-30b-a3b",
       "provider": "qwen",
@@ -3311,33 +3389,6 @@
       "createdAt": "2025-10-06"
     },
     {
-      "id": "tencent/hy4.1-flash:tee",
-      "slug": "tencent-hy4-1-flash-tee",
-      "provider": "tencent",
-      "providerLabel": "Tencent",
-      "name": "Tencent: Hy4.1 flash (TEE)",
-      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.6,
-      "blendedPer1M": 0.2625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-24"
-    },
-    {
       "id": "upstage/solar-pro4",
       "slug": "upstage-solar-pro4",
       "provider": "upstage",
@@ -3422,6 +3473,32 @@
       "createdAt": "2026-05-07"
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "slug": "qwen-qwen3-coder-next-tee",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.11,
+      "outputPer1M": 0.8,
+      "blendedPer1M": 0.2825,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-02-04"
+    },
+    {
       "id": "deepseek/deepseek-v3.2",
       "slug": "deepseek-deepseek-v3-2",
       "provider": "deepseek",
@@ -3472,6 +3549,33 @@
         "text"
       ],
       "createdAt": "2026-02-04"
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "slug": "qwen-qwen3-vl-30b-a3b-instruct-tee",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.17,
+      "outputPer1M": 0.65,
+      "blendedPer1M": 0.29,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-10-06"
     },
     {
       "id": "ricursiveai/ripple-65b-preview",
@@ -4174,33 +4278,6 @@
       "createdAt": "2026-09-14"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
-      "slug": "deepseek-deepseek-v4-1-flash-1017-tee",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.21,
-      "outputPer1M": 1.1,
-      "blendedPer1M": 0.4325,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-10-17"
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
       "slug": "deepseek-deepseek-v4-1-flash-1214-tee",
       "provider": "deepseek",
@@ -4691,6 +4768,34 @@
       "createdAt": "2025-04-05"
     },
     {
+      "id": "meta/muse-glimmer-1.5",
+      "slug": "meta-muse-glimmer-1-5",
+      "provider": "meta",
+      "providerLabel": "Meta",
+      "name": "Meta: Muse Glimmer 1.5",
+      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.29,
+      "outputPer1M": 1.2,
+      "blendedPer1M": 0.5175,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-18"
+    },
+    {
       "id": "z-ai/glm-5.3:batch",
       "slug": "z-ai-glm-5-3-batch",
       "provider": "z-ai",
@@ -4717,14 +4822,41 @@
       "createdAt": "2026-08-18"
     },
     {
-      "id": "meta/muse-glimmer-1.5",
-      "slug": "meta-muse-glimmer-1-5",
-      "provider": "meta",
-      "providerLabel": "Meta",
-      "name": "Meta: Muse Glimmer 1.5",
-      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "slug": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "contextLength": 1048576,
       "maxCompletionTokens": 943718,
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2,
+      "blendedPer1M": 0.525,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-17"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5:tee",
+      "slug": "meta-muse-glimmer-1-5-tee",
+      "provider": "meta",
+      "providerLabel": "Meta",
+      "name": "Meta: Muse Glimmer 1.5 (TEE)",
+      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
       "inputPer1M": 0.3,
       "outputPer1M": 1.2,
       "blendedPer1M": 0.525,
@@ -4904,34 +5036,6 @@
         "text"
       ],
       "createdAt": "2026-06-04"
-    },
-    {
-      "id": "qwen/qwen3.8-27b",
-      "slug": "qwen-qwen3-8-27b",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3.8 27B",
-      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
-      "contextLength": 1024000,
-      "maxCompletionTokens": 235929,
-      "inputPer1M": 0.06,
-      "outputPer1M": 1.96,
-      "blendedPer1M": 0.535,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-14"
     },
     {
       "id": "xiaomi/mimo-v2.6-pro",
@@ -5243,6 +5347,34 @@
         "text"
       ],
       "createdAt": "2026-09-22"
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "slug": "qwen-qwen3-8-27b",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3.8 27B",
+      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
+      "contextLength": 1024000,
+      "maxCompletionTokens": 235929,
+      "inputPer1M": 0.04,
+      "outputPer1M": 2.3,
+      "blendedPer1M": 0.605,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-14"
     },
     {
       "id": "thedrummer/skyfall-36b-v2",
@@ -6664,6 +6796,33 @@
       "createdAt": "2026-01-19"
     },
     {
+      "id": "tencent/hy4.1-flash:tee",
+      "slug": "tencent-hy4-1-flash-tee",
+      "provider": "tencent",
+      "providerLabel": "Tencent",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.6,
+      "outputPer1M": 2.4,
+      "blendedPer1M": 1.05,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-24"
+    },
+    {
       "id": "z-ai/glm-5.2",
       "slug": "z-ai-glm-5-2",
       "provider": "z-ai",
@@ -6941,32 +7100,6 @@
       "createdAt": "2026-02-16"
     },
     {
-      "id": "amazon/ergo-1.0:tee",
-      "slug": "amazon-ergo-1-0-tee",
-      "provider": "amazon",
-      "providerLabel": "Amazon",
-      "name": "Amazon Ergo (TEE)",
-      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 131072,
-      "inputPer1M": 0.85,
-      "outputPer1M": 2.65,
-      "blendedPer1M": 1.3,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-01"
-    },
-    {
       "id": "moonshotai/kimi-k2.6",
       "slug": "moonshotai-kimi-k2-6",
       "provider": "moonshotai",
@@ -7128,32 +7261,6 @@
         "text"
       ],
       "createdAt": "2026-11-30"
-    },
-    {
-      "id": "z-ai/glm-5.1",
-      "slug": "z-ai-glm-5-1",
-      "provider": "z-ai",
-      "providerLabel": "Z.ai",
-      "name": "Z.ai: GLM 5.1",
-      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
-      "contextLength": 204800,
-      "maxCompletionTokens": 128000,
-      "inputPer1M": 0.966,
-      "outputPer1M": 3.036,
-      "blendedPer1M": 1.4835,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-07"
     },
     {
       "id": "amazon/ergo-1.0",
@@ -7778,32 +7885,6 @@
       "createdAt": "2026-04-01"
     },
     {
-      "id": "z-ai/glm-5.1:tee",
-      "slug": "z-ai-glm-5-1-tee",
-      "provider": "z-ai",
-      "providerLabel": "Z.ai",
-      "name": "Z.ai: GLM 5.1 (TEE)",
-      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
-      "contextLength": 202752,
-      "maxCompletionTokens": 65535,
-      "inputPer1M": 1.25,
-      "outputPer1M": 4,
-      "blendedPer1M": 1.9375,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-07"
-    },
-    {
       "id": "writer/palmyra-x5",
       "slug": "writer-palmyra-x5",
       "provider": "writer",
@@ -8116,7 +8197,7 @@
       "name": "Meta: Muse Spark Open",
       "description": "Muse Spark Open is a coding-optimized open-weight model. Trained specifically for agentic coding workflows, it delivers higher first-attempt accuracy, reliable tool calling, and deep codebase understanding across the repos developers...",
       "contextLength": 1048576,
-      "maxCompletionTokens": 262144,
+      "maxCompletionTokens": 943718,
       "inputPer1M": 1.25,
       "outputPer1M": 4.25,
       "blendedPer1M": 2,
@@ -8585,6 +8666,32 @@
       "createdAt": "2026-10-23"
     },
     {
+      "id": "deepseek/deepseek-v3.2:tee",
+      "slug": "deepseek-deepseek-v3-2-tee",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
+      "contextLength": 163840,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 1.42,
+      "outputPer1M": 4.7,
+      "blendedPer1M": 2.24,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-12-01"
+    },
+    {
       "id": "google/gemini-3.1-pro-preview:batch",
       "slug": "google-gemini-3-1-pro-preview-batch",
       "provider": "google",
@@ -8753,6 +8860,32 @@
         "text"
       ],
       "createdAt": "2025-12-10"
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "slug": "amazon-ergo-1-0-tee",
+      "provider": "amazon",
+      "providerLabel": "Amazon",
+      "name": "Amazon Ergo (TEE)",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 131072,
+      "inputPer1M": 1.6,
+      "outputPer1M": 5.05,
+      "blendedPer1M": 2.4625,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-01"
     },
     {
       "id": "z-ai/glm-5.3-prime",
@@ -9370,6 +9503,58 @@
         "text"
       ],
       "createdAt": "2026-09-21"
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "slug": "z-ai-glm-5-1",
+      "provider": "z-ai",
+      "providerLabel": "Z.ai",
+      "name": "Z.ai: GLM 5.1",
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
+      "contextLength": 204800,
+      "maxCompletionTokens": 65535,
+      "inputPer1M": 1.95,
+      "outputPer1M": 6.2,
+      "blendedPer1M": 3.0125,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-07"
+    },
+    {
+      "id": "z-ai/glm-5.1:tee",
+      "slug": "z-ai-glm-5-1-tee",
+      "provider": "z-ai",
+      "providerLabel": "Z.ai",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
+      "contextLength": 202752,
+      "maxCompletionTokens": 65535,
+      "inputPer1M": 1.95,
+      "outputPer1M": 6.2,
+      "blendedPer1M": 3.0125,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-07"
     },
     {
       "id": "google/gemini-3.5-flash",
@@ -10576,62 +10761,6 @@
       "createdAt": "2026-07-16"
     },
     {
-      "id": "~moonshotai/kimi-latest:tee",
-      "slug": "moonshotai-kimi-latest-tee",
-      "provider": "~moonshotai",
-      "providerLabel": "~moonshotai",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "description": "This model always redirects to the latest model in the Kimi family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65535,
-      "inputPer1M": 2.3,
-      "outputPer1M": 12,
-      "blendedPer1M": 4.725,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-27"
-    },
-    {
-      "id": "moonshotai/kimi-k3:tee",
-      "slug": "moonshotai-kimi-k3-tee",
-      "provider": "moonshotai",
-      "providerLabel": "Moonshot AI",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65535,
-      "inputPer1M": 2.3,
-      "outputPer1M": 12,
-      "blendedPer1M": 4.725,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-07-16"
-    },
-    {
       "id": "openai/gpt-5.2",
       "slug": "openai-gpt-5-2",
       "provider": "openai",
@@ -10881,6 +11010,62 @@
         "text"
       ],
       "createdAt": "2026-07-24"
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "slug": "moonshotai-kimi-pro-latest-tee",
+      "provider": "~moonshotai",
+      "providerLabel": "~moonshotai",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65535,
+      "inputPer1M": 2.7,
+      "outputPer1M": 13.5,
+      "blendedPer1M": 5.4,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-30"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "slug": "moonshotai-kimi-k3-1-pro-tee",
+      "provider": "moonshotai",
+      "providerLabel": "Moonshot AI",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65535,
+      "inputPer1M": 2.7,
+      "outputPer1M": 13.5,
+      "blendedPer1M": 5.4,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-10-23"
     },
     {
       "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
@@ -11365,34 +11550,6 @@
       "createdAt": "2026-04-27"
     },
     {
-      "id": "~moonshotai/kimi-pro-latest:tee",
-      "slug": "moonshotai-kimi-pro-latest-tee",
-      "provider": "~moonshotai",
-      "providerLabel": "~moonshotai",
-      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
-      "description": "This model always redirects to the latest model in the Kimi Pro family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 4,
-      "outputPer1M": 20,
-      "blendedPer1M": 8,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-11-30"
-    },
-    {
       "id": "anthropic/claude-fable-5.2:batch",
       "slug": "anthropic-claude-fable-5-2-batch",
       "provider": "anthropic",
@@ -11565,34 +11722,6 @@
         "text"
       ],
       "createdAt": "2026-10-12"
-    },
-    {
-      "id": "moonshotai/kimi-k3.1-pro:tee",
-      "slug": "moonshotai-kimi-k3-1-pro-tee",
-      "provider": "moonshotai",
-      "providerLabel": "Moonshot AI",
-      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
-      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 4,
-      "outputPer1M": 20,
-      "blendedPer1M": 8,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-10-23"
     },
     {
       "id": "openai/gpt-6.2-astra-pro:batch",

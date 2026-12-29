@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-28T13:49:38.453Z",
+  "updatedAt": "2026-12-29T13:14:18.125Z",
   "entries": [
+    {
+      "timestamp": "2026-12-29T13:14:18.125Z",
+      "isInitialBaseline": false,
+      "totalModels": 482,
+      "addedCount": 0,
+      "removedCount": 0,
+      "priceDropCount": 6,
+      "priceIncreaseCount": 2,
+      "added": [],
+      "removed": [],
+      "priceDrops": [
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.02,
+          "inputPer1M": 0.015,
+          "prevOutputPer1M": 0.1,
+          "outputPer1M": 0.06,
+          "pctChange": -34.2
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.02,
+          "inputPer1M": 0.015,
+          "prevOutputPer1M": 0.1,
+          "outputPer1M": 0.06,
+          "pctChange": -34.2
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.085,
+          "inputPer1M": 0.083,
+          "prevOutputPer1M": 0.142,
+          "outputPer1M": 0.139,
+          "pctChange": -2.3
+        },
+        {
+          "id": "qwen/qwen3-coder-30b-a3b-instruct",
+          "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.15,
+          "inputPer1M": 0.07,
+          "prevOutputPer1M": 0.6,
+          "outputPer1M": 0.28,
+          "pctChange": -53.3
+        },
+        {
+          "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+          "name": "Venice: Uncensored",
+          "provider": "cognitivecomputations",
+          "providerLabel": "Cognitivecomputations",
+          "prevInputPer1M": 0.2,
+          "inputPer1M": 0.1,
+          "prevOutputPer1M": 0.9,
+          "outputPer1M": 0.45,
+          "pctChange": -50
+        },
+        {
+          "id": "qwen/qwen3-235b-a22b-2507",
+          "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.14,
+          "inputPer1M": 0.09,
+          "prevOutputPer1M": 0.8,
+          "outputPer1M": 0.55,
+          "pctChange": -32.8
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.024,
+          "inputPer1M": 0.038,
+          "prevOutputPer1M": 0.143,
+          "outputPer1M": 0.135,
+          "pctChange": 15.8
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small",
+          "name": "Thinking Machines: Inkling 2 Small",
+          "provider": "thinkingmachines",
+          "providerLabel": "Thinkingmachines",
+          "prevInputPer1M": 0.15,
+          "inputPer1M": 0.19,
+          "prevOutputPer1M": 0.5,
+          "outputPer1M": 1.5,
+          "pctChange": 117.9
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-28T13:49:38.453Z",
       "isInitialBaseline": false,

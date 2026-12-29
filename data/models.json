@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T13:49:38.453Z",
+  "fetchedAt": "2026-12-29T13:14:18.125Z",
   "source": "https://openrouter.ai/api/v1/models",
   "rawCount": 491,
   "skippedCount": 9,
@@ -31,6 +31,60 @@
         "text"
       ],
       "createdAt": "2024-07-23"
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "slug": "deepseek-deepseek-flash-latest",
+      "provider": "~deepseek",
+      "providerLabel": "~deepseek",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 393216,
+      "inputPer1M": 0.015,
+      "outputPer1M": 0.06,
+      "blendedPer1M": 0.0263,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 393216,
+      "inputPer1M": 0.015,
+      "outputPer1M": 0.06,
+      "blendedPer1M": 0.0263,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-14"
     },
     {
       "id": "mistralai/mistral-nemo",
@@ -195,60 +249,6 @@
       "createdAt": "2026-08-26"
     },
     {
-      "id": "~deepseek/deepseek-flash-latest",
-      "slug": "deepseek-deepseek-flash-latest",
-      "provider": "~deepseek",
-      "providerLabel": "~deepseek",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.1,
-      "blendedPer1M": 0.04,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-14"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "slug": "deepseek-deepseek-v4-1-flash-1214",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.1,
-      "blendedPer1M": 0.04,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-14"
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "slug": "sao10k-l3-lunaris-8b",
       "provider": "sao10k",
@@ -408,33 +408,6 @@
         "text"
       ],
       "createdAt": "2026-04-03"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
-      "provider": "deepseek",
-      "providerLabel": "DeepSeek",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.024,
-      "outputPer1M": 0.143,
-      "blendedPer1M": 0.0538,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-14"
     },
     {
       "id": "openai/gpt-oss-20b",
@@ -674,6 +647,33 @@
         "text"
       ],
       "createdAt": "2026-12-17"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
+      "provider": "deepseek",
+      "providerLabel": "DeepSeek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 943718,
+      "inputPer1M": 0.038,
+      "outputPer1M": 0.135,
+      "blendedPer1M": 0.0623,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-14"
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -1182,6 +1182,34 @@
       "createdAt": "2026-03-10"
     },
     {
+      "id": "google/gemma-4-31b-it",
+      "slug": "google-gemma-4-31b-it",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemma 4 31B",
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.083,
+      "outputPer1M": 0.139,
+      "blendedPer1M": 0.097,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-02"
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash",
       "slug": "deepseek-deepseek-v4-1-flash",
       "provider": "deepseek",
@@ -1207,34 +1235,6 @@
         "text"
       ],
       "createdAt": "2026-09-10"
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "slug": "google-gemma-4-31b-it",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemma 4 31B",
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 16384,
-      "inputPer1M": 0.085,
-      "outputPer1M": 0.142,
-      "blendedPer1M": 0.0993,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-02"
     },
     {
       "id": "anthropic/claude-haiku-5.5:batch",
@@ -1700,6 +1700,32 @@
         "text"
       ],
       "createdAt": "2024-09-25"
+    },
+    {
+      "id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "slug": "qwen-qwen3-coder-30b-a3b-instruct",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+      "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 235929,
+      "inputPer1M": 0.07,
+      "outputPer1M": 0.28,
+      "blendedPer1M": 0.1225,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-07-31"
     },
     {
       "id": "mistralai/mistral-5-flash",
@@ -2597,6 +2623,32 @@
       "createdAt": "2026-08-26"
     },
     {
+      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
+      "provider": "cognitivecomputations",
+      "providerLabel": "Cognitivecomputations",
+      "name": "Venice: Uncensored",
+      "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
+      "contextLength": 128000,
+      "maxCompletionTokens": 8192,
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.45,
+      "blendedPer1M": 0.1875,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": false,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-07-09"
+    },
+    {
       "id": "reflection/beam-1.0-501b-a23b",
       "slug": "reflection-beam-1-0-501b-a23b",
       "provider": "reflection",
@@ -2818,6 +2870,32 @@
         "text"
       ],
       "createdAt": "2026-09-22"
+    },
+    {
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "slug": "qwen-qwen3-235b-a22b-2507",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 16384,
+      "inputPer1M": 0.09,
+      "outputPer1M": 0.55,
+      "blendedPer1M": 0.205,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": false,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-07-21"
     },
     {
       "id": "liquid/lfm-2.5-24b-a2b",
@@ -3120,33 +3198,6 @@
       "createdAt": "2026-03-17"
     },
     {
-      "id": "thinkingmachines/inkling-2-small",
-      "slug": "thinkingmachines-inkling-2-small",
-      "provider": "thinkingmachines",
-      "providerLabel": "Thinkingmachines",
-      "name": "Thinking Machines: Inkling 2 Small",
-      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.5,
-      "blendedPer1M": 0.2375,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-11-09"
-    },
-    {
       "id": "cohere/command-r-08-2024",
       "slug": "cohere-command-r-08-2024",
       "provider": "cohere",
@@ -3282,32 +3333,6 @@
         "text"
       ],
       "createdAt": "2024-07-18"
-    },
-    {
-      "id": "qwen/qwen3-coder-30b-a3b-instruct",
-      "slug": "qwen-qwen3-coder-30b-a3b-instruct",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-      "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 235929,
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.6,
-      "blendedPer1M": 0.2625,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-07-31"
     },
     {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -3578,32 +3603,6 @@
       "createdAt": "2025-09-29"
     },
     {
-      "id": "qwen/qwen3-235b-a22b-2507",
-      "slug": "qwen-qwen3-235b-a22b-2507",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 235929,
-      "inputPer1M": 0.14,
-      "outputPer1M": 0.8,
-      "blendedPer1M": 0.305,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-07-21"
-    },
-    {
       "id": "qwen/qwen3.6-35b-a3b",
       "slug": "qwen-qwen3-6-35b-a3b",
       "provider": "qwen",
@@ -3845,32 +3844,6 @@
         "text"
       ],
       "createdAt": "2024-09-19"
-    },
-    {
-      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-      "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
-      "provider": "cognitivecomputations",
-      "providerLabel": "Cognitivecomputations",
-      "name": "Venice: Uncensored",
-      "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
-      "contextLength": 128000,
-      "maxCompletionTokens": 8192,
-      "inputPer1M": 0.2,
-      "outputPer1M": 0.9,
-      "blendedPer1M": 0.375,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": false,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-07-09"
     },
     {
       "id": "mistralai/mistral-large-2512:batch",
@@ -4740,6 +4713,33 @@
         "text"
       ],
       "createdAt": "2025-04-05"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "slug": "thinkingmachines-inkling-2-small",
+      "provider": "thinkingmachines",
+      "providerLabel": "Thinkingmachines",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 40960,
+      "inputPer1M": 0.19,
+      "outputPer1M": 1.5,
+      "blendedPer1M": 0.5175,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-11-09"
     },
     {
       "id": "z-ai/glm-5.3:batch",
@@ -7184,7 +7184,7 @@
       "name": "StepFun: Step 5",
       "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
       "contextLength": 1048576,
-      "maxCompletionTokens": 64000,
+      "maxCompletionTokens": 943718,
       "inputPer1M": 1,
       "outputPer1M": 2.7,
       "blendedPer1M": 1.425,

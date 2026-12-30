@@ -1,6 +1,142 @@
 {
-  "updatedAt": "2026-12-29T13:14:18.125Z",
+  "updatedAt": "2026-12-30T12:28:28.783Z",
   "entries": [
+    {
+      "timestamp": "2026-12-30T12:28:28.783Z",
+      "isInitialBaseline": false,
+      "totalModels": 482,
+      "addedCount": 0,
+      "removedCount": 0,
+      "priceDropCount": 3,
+      "priceIncreaseCount": 8,
+      "added": [],
+      "removed": [],
+      "priceDrops": [
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.083,
+          "inputPer1M": 0.061,
+          "prevOutputPer1M": 0.139,
+          "outputPer1M": 0.103,
+          "pctChange": -26.3
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it",
+          "name": "Google: Gemma 4 26B A4B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.075,
+          "inputPer1M": 0.0455,
+          "prevOutputPer1M": 0.225,
+          "outputPer1M": 0.221,
+          "pctChange": -20.5
+        },
+        {
+          "id": "z-ai/glm-5.3",
+          "name": "Z.ai: GLM 5.3",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 0.45,
+          "inputPer1M": 0.0774,
+          "prevOutputPer1M": 2,
+          "outputPer1M": 1.554,
+          "pctChange": -46.7
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.038,
+          "inputPer1M": 0.05,
+          "prevOutputPer1M": 0.135,
+          "outputPer1M": 0.15,
+          "pctChange": 20.4
+        },
+        {
+          "id": "tencent/hy4-flash",
+          "name": "Tencent: Hy4 flash",
+          "provider": "tencent",
+          "providerLabel": "Tencent",
+          "prevInputPer1M": 0.035,
+          "inputPer1M": 0.05,
+          "prevOutputPer1M": 0.1405,
+          "outputPer1M": 0.2,
+          "pctChange": 42.5
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen: Qwen4 35B A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.02,
+          "inputPer1M": 0.06,
+          "prevOutputPer1M": 0.15,
+          "outputPer1M": 0.36,
+          "pctChange": 157.1
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest",
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "provider": "~deepseek",
+          "providerLabel": "~deepseek",
+          "prevInputPer1M": 0.015,
+          "inputPer1M": 0.15,
+          "prevOutputPer1M": 0.06,
+          "outputPer1M": 0.6,
+          "pctChange": 898.1
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.015,
+          "inputPer1M": 0.15,
+          "prevOutputPer1M": 0.06,
+          "outputPer1M": 0.6,
+          "pctChange": 898.1
+        },
+        {
+          "id": "amazon/ergo-1.0:batch",
+          "name": "Amazon Ergo (batch)",
+          "provider": "amazon",
+          "providerLabel": "Amazon",
+          "prevInputPer1M": 0.5,
+          "inputPer1M": 0.496,
+          "prevOutputPer1M": 1.337,
+          "outputPer1M": 1.451,
+          "pctChange": 3.6
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.89,
+          "inputPer1M": 0.9,
+          "prevOutputPer1M": 1.5069,
+          "outputPer1M": 1.7,
+          "pctChange": 5.3
+        },
+        {
+          "id": "z-ai/glm-5.2",
+          "name": "Z.ai: GLM 5.2",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 0.62,
+          "inputPer1M": 0.065,
+          "prevOutputPer1M": 2.42,
+          "outputPer1M": 5.2,
+          "pctChange": 26.1
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-29T13:14:18.125Z",
       "isInitialBaseline": false,

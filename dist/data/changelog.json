@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-30T12:28:28.783Z",
+  "updatedAt": "2026-12-31T12:50:11.269Z",
   "entries": [
+    {
+      "timestamp": "2026-12-31T12:50:11.269Z",
+      "isInitialBaseline": false,
+      "totalModels": 482,
+      "addedCount": 0,
+      "removedCount": 0,
+      "priceDropCount": 5,
+      "priceIncreaseCount": 3,
+      "added": [],
+      "removed": [],
+      "priceDrops": [
+        {
+          "id": "google/gemma-3-4b-it",
+          "name": "Google: Gemma 3 4B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.05,
+          "inputPer1M": 0.04,
+          "prevOutputPer1M": 0.1,
+          "outputPer1M": 0.05,
+          "pctChange": -32
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen: Qwen4 35B A3B",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.06,
+          "inputPer1M": 0.02,
+          "prevOutputPer1M": 0.36,
+          "outputPer1M": 0.15,
+          "pctChange": -61.1
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.061,
+          "inputPer1M": 0.059,
+          "prevOutputPer1M": 0.103,
+          "outputPer1M": 0.098,
+          "pctChange": -3.8
+        },
+        {
+          "id": "qwen/qwen3.8-27b:batch",
+          "name": "Qwen: Qwen3.8 27B (batch)",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.16,
+          "inputPer1M": 0.12,
+          "prevOutputPer1M": 2,
+          "outputPer1M": 1.5,
+          "pctChange": -25
+        },
+        {
+          "id": "amazon/ergo-1.0:batch",
+          "name": "Amazon Ergo (batch)",
+          "provider": "amazon",
+          "providerLabel": "Amazon",
+          "prevInputPer1M": 0.496,
+          "inputPer1M": 0.468,
+          "prevOutputPer1M": 1.451,
+          "outputPer1M": 1.403,
+          "pctChange": -4.5
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507",
+          "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.09,
+          "inputPer1M": 0.1,
+          "prevOutputPer1M": 0.3,
+          "outputPer1M": 0.32,
+          "pctChange": 8.8
+        },
+        {
+          "id": "reflection/beam-1.0-501b-a23b",
+          "name": "Reflection: Beam 1.0 501B A23B",
+          "provider": "reflection",
+          "providerLabel": "Reflection",
+          "prevInputPer1M": 0.125,
+          "inputPer1M": 0.26,
+          "prevOutputPer1M": 0.4,
+          "outputPer1M": 1,
+          "pctChange": 129.6
+        },
+        {
+          "id": "deepseek/deepseek-v4-pro",
+          "name": "DeepSeek: DeepSeek V4 Pro 0423",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.9,
+          "inputPer1M": 1.3,
+          "prevOutputPer1M": 1.7,
+          "outputPer1M": 2.6,
+          "pctChange": 47.7
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-30T12:28:28.783Z",
       "isInitialBaseline": false,

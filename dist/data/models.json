@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-31T12:50:11.269Z",
+  "fetchedAt": "2027-01-01T13:20:33.994Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "rawCount": 491,
+  "rawCount": 489,
   "skippedCount": 9,
-  "modelCount": 482,
+  "modelCount": 480,
   "models": [
     {
       "id": "meta-llama/llama-3.1-8b-instruct",
@@ -366,6 +366,34 @@
       "inputPer1M": 0.032,
       "outputPer1M": 0.117,
       "blendedPer1M": 0.0533,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-03"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemma 4 26B A4B",
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 235929,
+      "inputPer1M": 0.0329,
+      "outputPer1M": 0.1206,
+      "blendedPer1M": 0.0548,
       "requestUsd": 0,
       "isFree": false,
       "supportsVision": true,
@@ -970,32 +998,6 @@
       "createdAt": "2023-07-02"
     },
     {
-      "id": "microsoft/phi-4",
-      "slug": "microsoft-phi-4",
-      "provider": "microsoft",
-      "providerLabel": "Microsoft",
-      "name": "Microsoft: Phi 4",
-      "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
-      "contextLength": 16384,
-      "maxCompletionTokens": 14745,
-      "inputPer1M": 0.07,
-      "outputPer1M": 0.14,
-      "blendedPer1M": 0.0875,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": false,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-01-10"
-    },
-    {
       "id": "tencent/hy4-flash",
       "slug": "tencent-hy4-flash",
       "provider": "tencent",
@@ -1021,34 +1023,6 @@
         "text"
       ],
       "createdAt": "2026-11-16"
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemma 4 26B A4B",
-      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 235929,
-      "inputPer1M": 0.0455,
-      "outputPer1M": 0.221,
-      "blendedPer1M": 0.0894,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-03"
     },
     {
       "id": "~deepseek/deepseek-v4-flash-latest",
@@ -1376,6 +1350,32 @@
         "text"
       ],
       "createdAt": "2026-12-21"
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "slug": "openai-gpt-oss-safeguard-20b",
+      "provider": "openai",
+      "providerLabel": "OpenAI",
+      "name": "OpenAI: gpt-oss-safeguard-20b",
+      "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
+      "contextLength": 131072,
+      "maxCompletionTokens": 117964,
+      "inputPer1M": 0.07,
+      "outputPer1M": 0.2,
+      "blendedPer1M": 0.1025,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2025-10-29"
     },
     {
       "id": "amazon/nova-lite-v1",
@@ -2896,59 +2896,6 @@
       "createdAt": "2025-04-28"
     },
     {
-      "id": "openai/gpt-oss-safeguard-20b",
-      "slug": "openai-gpt-oss-safeguard-20b",
-      "provider": "openai",
-      "providerLabel": "OpenAI",
-      "name": "OpenAI: gpt-oss-safeguard-20b",
-      "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
-      "contextLength": 131072,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.17,
-      "outputPer1M": 0.36,
-      "blendedPer1M": 0.2175,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-10-29"
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "slug": "mistralai-codestral-2508-batch",
-      "provider": "mistralai",
-      "providerLabel": "Mistral AI",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation. [Blog Post](https://mistral.ai/news/codestral-25-08)",
-      "contextLength": 256000,
-      "maxCompletionTokens": 204800,
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.45,
-      "blendedPer1M": 0.225,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-08-01"
-    },
-    {
       "id": "openai/gpt-5.6-luna-pro:batch",
       "slug": "openai-gpt-5-6-luna-pro-batch",
       "provider": "openai",
@@ -4359,33 +4306,6 @@
       "createdAt": "2026-11-13"
     },
     {
-      "id": "mistralai/codestral-2508",
-      "slug": "mistralai-codestral-2508",
-      "provider": "mistralai",
-      "providerLabel": "Mistral AI",
-      "name": "Mistral: Codestral 2508",
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation. [Blog Post](https://mistral.ai/news/codestral-25-08)",
-      "contextLength": 256000,
-      "maxCompletionTokens": 204800,
-      "inputPer1M": 0.3,
-      "outputPer1M": 0.9,
-      "blendedPer1M": 0.45,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": false,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2025-08-01"
-    },
-    {
       "id": "openai/gpt-5.6-luna",
       "slug": "openai-gpt-5-6-luna",
       "provider": "openai",
@@ -5094,6 +5014,34 @@
       "createdAt": "2026-08-14"
     },
     {
+      "id": "qwen/qwen3.5-27b",
+      "slug": "qwen-qwen3-5-27b",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3.5-27B",
+      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.195,
+      "outputPer1M": 1.56,
+      "blendedPer1M": 0.5363,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-02-25"
+    },
+    {
       "id": "xiaomi/mimo-v2.6-pro",
       "slug": "xiaomi-mimo-v2-6-pro",
       "provider": "xiaomi",
@@ -5427,6 +5375,32 @@
       "createdAt": "2025-03-10"
     },
     {
+      "id": "amazon/ergo-1.0:batch",
+      "slug": "amazon-ergo-1-0-batch",
+      "provider": "amazon",
+      "providerLabel": "Amazon",
+      "name": "Amazon Ergo (batch)",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 131072,
+      "inputPer1M": 0.409,
+      "outputPer1M": 1.226,
+      "blendedPer1M": 0.6133,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": false,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-01"
+    },
+    {
       "id": "inclusionai/ling-3.2-air",
       "slug": "inclusionai-ling-3-2-air",
       "provider": "inclusionai",
@@ -5756,32 +5730,6 @@
       "createdAt": "2025-04-14"
     },
     {
-      "id": "amazon/ergo-1.0:batch",
-      "slug": "amazon-ergo-1-0-batch",
-      "provider": "amazon",
-      "providerLabel": "Amazon",
-      "name": "Amazon Ergo (batch)",
-      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 131072,
-      "inputPer1M": 0.468,
-      "outputPer1M": 1.403,
-      "blendedPer1M": 0.7018,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-12-01"
-    },
-    {
       "id": "qwen/qwen3.5-122b-a10b",
       "slug": "qwen-qwen3-5-122b-a10b",
       "provider": "qwen",
@@ -5916,96 +5864,6 @@
       "createdAt": "2024-11-11"
     },
     {
-      "id": "google/gemini-3.6-flash:batch",
-      "slug": "google-gemini-3-6-flash-batch",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemini 3.6 Flash (batch)",
-      "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.375,
-      "outputPer1M": 1.875,
-      "blendedPer1M": 0.75,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": true,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-07-21"
-    },
-    {
-      "id": "google/gemini-3.7-flash:batch",
-      "slug": "google-gemini-3-7-flash-batch",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemini 3.7 Flash (batch)",
-      "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.375,
-      "outputPer1M": 1.875,
-      "blendedPer1M": 0.75,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": true,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-13"
-    },
-    {
-      "id": "google/gemini-3.8-flash:batch",
-      "slug": "google-gemini-3-8-flash-batch",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemini 3.8 Flash (batch)",
-      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.375,
-      "outputPer1M": 1.875,
-      "blendedPer1M": 0.75,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": true,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-02"
-    },
-    {
       "id": "mistralai/mistral-large-2512",
       "slug": "mistralai-mistral-large-2512",
       "provider": "mistralai",
@@ -6087,34 +5945,6 @@
         "text"
       ],
       "createdAt": "2026-03-17"
-    },
-    {
-      "id": "qwen/qwen3.5-27b",
-      "slug": "qwen-qwen3-5-27b",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3.5-27B",
-      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 81920,
-      "inputPer1M": 0.26,
-      "outputPer1M": 2.6,
-      "blendedPer1M": 0.845,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-02-25"
     },
     {
       "id": "google/gemini-2.5-flash-image",
@@ -6658,6 +6488,34 @@
       "createdAt": "2025-01-27"
     },
     {
+      "id": "qwen/qwen3.6-27b",
+      "slug": "qwen-qwen3-6-27b",
+      "provider": "qwen",
+      "providerLabel": "Qwen",
+      "name": "Qwen: Qwen3.6 27B",
+      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
+      "contextLength": 262144,
+      "maxCompletionTokens": 81920,
+      "inputPer1M": 0.32,
+      "outputPer1M": 3.2,
+      "blendedPer1M": 1.04,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-04-27"
+    },
+    {
       "id": "mistralai/mistral-large-4-0",
       "slug": "mistralai-mistral-large-4-0",
       "provider": "mistralai",
@@ -6823,34 +6681,6 @@
         "text"
       ],
       "createdAt": "2026-06-18"
-    },
-    {
-      "id": "qwen/qwen3.6-27b",
-      "slug": "qwen-qwen3-6-27b",
-      "provider": "qwen",
-      "providerLabel": "Qwen",
-      "name": "Qwen: Qwen3.6 27B",
-      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
-      "contextLength": 262144,
-      "maxCompletionTokens": 32768,
-      "inputPer1M": 0.45,
-      "outputPer1M": 3.2,
-      "blendedPer1M": 1.1375,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-04-27"
     },
     {
       "id": "morph/morph-v3-large",
@@ -7205,11 +7035,11 @@
       "createdAt": "2026-12-01"
     },
     {
-      "id": "google/gemini-3.6-flash",
-      "slug": "google-gemini-3-6-flash",
+      "id": "google/gemini-3.6-flash:batch",
+      "slug": "google-gemini-3-6-flash-batch",
       "provider": "google",
       "providerLabel": "Google",
-      "name": "Google: Gemini 3.6 Flash",
+      "name": "Google: Gemini 3.6 Flash (batch)",
       "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
       "contextLength": 1048576,
       "maxCompletionTokens": 65536,
@@ -7235,11 +7065,11 @@
       "createdAt": "2026-07-21"
     },
     {
-      "id": "google/gemini-3.7-flash",
-      "slug": "google-gemini-3-7-flash",
+      "id": "google/gemini-3.7-flash:batch",
+      "slug": "google-gemini-3-7-flash-batch",
       "provider": "google",
       "providerLabel": "Google",
-      "name": "Google: Gemini 3.7 Flash",
+      "name": "Google: Gemini 3.7 Flash (batch)",
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
       "contextLength": 1048576,
       "maxCompletionTokens": 65536,
@@ -7263,6 +7093,36 @@
         "text"
       ],
       "createdAt": "2026-08-13"
+    },
+    {
+      "id": "google/gemini-3.8-flash:batch",
+      "slug": "google-gemini-3-8-flash-batch",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemini 3.8 Flash (batch)",
+      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 0.75,
+      "outputPer1M": 3.75,
+      "blendedPer1M": 1.5,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": true,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-09-02"
     },
     {
       "id": "google/gemini-4-hydrogen:batch",
@@ -7543,36 +7403,6 @@
         "text"
       ],
       "createdAt": "2026-04-24"
-    },
-    {
-      "id": "google/gemini-3.8-flash",
-      "slug": "google-gemini-3-8-flash",
-      "provider": "google",
-      "providerLabel": "Google",
-      "name": "Google: Gemini 3.8 Flash",
-      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 65536,
-      "inputPer1M": 0.825,
-      "outputPer1M": 4.125,
-      "blendedPer1M": 1.65,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": true,
-      "supportsAudio": true,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-09-02"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro:batch",
@@ -8442,6 +8272,34 @@
       "createdAt": "2026-08-19"
     },
     {
+      "id": "~z-ai/glm-latest:tee",
+      "slug": "z-ai-glm-latest-tee",
+      "provider": "~z-ai",
+      "providerLabel": "~z Ai",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "description": "This model always redirects to the latest GLM model from Z.ai.",
+      "contextLength": 262144,
+      "maxCompletionTokens": 131072,
+      "inputPer1M": 1.4,
+      "outputPer1M": 4.4,
+      "blendedPer1M": 2.15,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-19"
+    },
+    {
       "id": "thinkingmachines/inkling",
       "slug": "thinkingmachines-inkling",
       "provider": "thinkingmachines",
@@ -8478,6 +8336,34 @@
       "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
       "contextLength": 1048576,
       "maxCompletionTokens": 943718,
+      "inputPer1M": 1.4,
+      "outputPer1M": 4.4,
+      "blendedPer1M": 2.15,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": "z-ai/glm-5.4:tee",
+      "slug": "z-ai-glm-5-4-tee",
+      "provider": "z-ai",
+      "providerLabel": "Z.ai",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "contextLength": 262144,
+      "maxCompletionTokens": 131072,
       "inputPer1M": 1.4,
       "outputPer1M": 4.4,
       "blendedPer1M": 2.15,
@@ -8856,32 +8742,6 @@
       "createdAt": "2026-09-23"
     },
     {
-      "id": "~z-ai/glm-latest:tee",
-      "slug": "z-ai-glm-latest-tee",
-      "provider": "~z-ai",
-      "providerLabel": "~z Ai",
-      "name": "Z.ai: GLM Latest (TEE)",
-      "description": "This model always redirects to the latest GLM model from Z.ai.",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "inputPer1M": 1.8,
-      "outputPer1M": 5.75,
-      "blendedPer1M": 2.7875,
-      "requestUsd": 0,
-      "isFree": false,
-      "supportsVision": false,
-      "supportsAudio": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "createdAt": "2026-08-19"
-    },
-    {
       "id": "z-ai/glm-5.3:tee",
       "slug": "z-ai-glm-5-3-tee",
       "provider": "z-ai",
@@ -9078,6 +8938,66 @@
         "text"
       ],
       "createdAt": "2026-02-17"
+    },
+    {
+      "id": "google/gemini-3.6-flash",
+      "slug": "google-gemini-3-6-flash",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemini 3.6 Flash",
+      "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 1.5,
+      "outputPer1M": 7.5,
+      "blendedPer1M": 3,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": true,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-07-21"
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "slug": "google-gemini-3-7-flash",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemini 3.7 Flash",
+      "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 1.5,
+      "outputPer1M": 7.5,
+      "blendedPer1M": 3,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": true,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-08-13"
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -9497,6 +9417,36 @@
         "text"
       ],
       "createdAt": "2026-04-07"
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "slug": "google-gemini-3-8-flash",
+      "provider": "google",
+      "providerLabel": "Google",
+      "name": "Google: Gemini 3.8 Flash",
+      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
+      "contextLength": 1048576,
+      "maxCompletionTokens": 65536,
+      "inputPer1M": 1.65,
+      "outputPer1M": 8.25,
+      "blendedPer1M": 3.3,
+      "requestUsd": 0,
+      "isFree": false,
+      "supportsVision": true,
+      "supportsAudio": true,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "createdAt": "2026-09-02"
     },
     {
       "id": "google/gemini-3.5-flash",

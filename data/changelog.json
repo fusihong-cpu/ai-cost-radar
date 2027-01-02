@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2027-01-01T13:20:33.994Z",
+  "updatedAt": "2027-01-02T11:52:50.892Z",
   "entries": [
+    {
+      "timestamp": "2027-01-02T11:52:50.892Z",
+      "isInitialBaseline": false,
+      "totalModels": 482,
+      "addedCount": 2,
+      "removedCount": 0,
+      "priceDropCount": 1,
+      "priceIncreaseCount": 6,
+      "added": [
+        {
+          "id": "upstage/solar-mini4",
+          "name": "Upstage: Solar Mini 4",
+          "provider": "upstage",
+          "providerLabel": "Upstage",
+          "inputPer1M": 0.05,
+          "outputPer1M": 0.2,
+          "isFree": false
+        },
+        {
+          "id": "river/river-1-base",
+          "name": "River: River-1 Base",
+          "provider": "river",
+          "providerLabel": "River",
+          "inputPer1M": 0.5,
+          "outputPer1M": 2.5,
+          "isFree": false
+        }
+      ],
+      "removed": [],
+      "priceDrops": [
+        {
+          "id": "z-ai/glm-5.1",
+          "name": "Z.ai: GLM 5.1",
+          "provider": "z-ai",
+          "providerLabel": "Z.ai",
+          "prevInputPer1M": 1.95,
+          "inputPer1M": 1.19,
+          "prevOutputPer1M": 6.2,
+          "outputPer1M": 3.74,
+          "pctChange": -39.3
+        }
+      ],
+      "priceIncreases": [
+        {
+          "id": "meta-llama/llama-3.1-8b-instruct",
+          "name": "Meta: Llama 3.1 8B Instruct",
+          "provider": "meta-llama",
+          "providerLabel": "Meta Llama",
+          "prevInputPer1M": 0.02,
+          "inputPer1M": 0.05,
+          "prevOutputPer1M": 0.04,
+          "outputPer1M": 0.08,
+          "pctChange": 130
+        },
+        {
+          "id": "google/gemma-4-31b-it",
+          "name": "Google: Gemma 4 31B",
+          "provider": "google",
+          "providerLabel": "Google",
+          "prevInputPer1M": 0.059,
+          "inputPer1M": 0.083,
+          "prevOutputPer1M": 0.098,
+          "outputPer1M": 0.14,
+          "pctChange": 41.4
+        },
+        {
+          "id": "mistralai/mistral-5-nano",
+          "name": "Mistral: Mistral 5 Nano",
+          "provider": "mistralai",
+          "providerLabel": "Mistral AI",
+          "prevInputPer1M": 0.042,
+          "inputPer1M": 0.084,
+          "prevOutputPer1M": 0.12,
+          "outputPer1M": 0.24,
+          "pctChange": 100
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "name": "DeepSeek: DeepSeek V4.1 Flash",
+          "provider": "deepseek",
+          "providerLabel": "DeepSeek",
+          "prevInputPer1M": 0.05,
+          "inputPer1M": 0.13,
+          "prevOutputPer1M": 0.24,
+          "outputPer1M": 0.59,
+          "pctChange": 151.3
+        },
+        {
+          "id": "mistralai/mistral-5-flash",
+          "name": "Mistral: Mistral 5 Flash",
+          "provider": "mistralai",
+          "providerLabel": "Mistral AI",
+          "prevInputPer1M": 0.084,
+          "inputPer1M": 0.168,
+          "prevOutputPer1M": 0.24,
+          "outputPer1M": 0.48,
+          "pctChange": 100
+        },
+        {
+          "id": "qwen/qwen3-coder-30b-a3b-instruct",
+          "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+          "provider": "qwen",
+          "providerLabel": "Qwen",
+          "prevInputPer1M": 0.07,
+          "inputPer1M": 0.15,
+          "prevOutputPer1M": 0.28,
+          "outputPer1M": 0.6,
+          "pctChange": 114.3
+        }
+      ]
+    },
     {
       "timestamp": "2027-01-01T13:20:33.994Z",
       "isInitialBaseline": false,
